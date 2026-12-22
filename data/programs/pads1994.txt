@@ -1,0 +1,30 @@
+# PADS 1994
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Parallel proximity detection and the distribution list algorithm | Jeff S. Steinman {Jeff S. Steinman Dblphixeadc}; Frederick Wieland {Frederick Wieland Dblpjbxecge}
+A unified framework for conservative and optimistic distributed simulation | Vikas Jha {Vikas Jha Dblpiexdijc}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}
+Investigations in adaptive distributed simulation | Donald O. Hamnes {Donald O. Hamnes Dblpgixggb}; Anand Tripathi {Anand Tripathi Dblptxanandrtripathi}
+PORTS: a parallel, optimistic, real-time simulator | Kaushik Ghosh {Kaushik Ghosh Dblpgixffbe}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+A distributed memory LAPSE: parallel simulation of message-passing programs | Phillip M. Dickens {Phillip M. Dickens Dblpegxdfea}; Philip Heidelberger {Philip Heidelberger Dblphxphilipheidelberger}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Discrete-event simulation and the event horizon | Jeff S. Steinman {Jeff S. Steinman Dblphixeadc}
+A generalized carrier-null method for conservative parallel simulation | Kenneth R. Wood {Kenneth R. Wood Dblpgixbijb}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}
+Cooperative acceleration: robust conservative distributed discrete event simulation | Timothy David Blanchard {Tim Blanchard Dblpgixbibh}; Thomas W. Lake {Thomas W. Lake Dblpbgxbgdj}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}
+Stability of event synchronisation in distributed discrete event simulation | Anurag Kumar {Anurag Kumar Dblpddxchebyb}; Rajeev Shorey {Rajeev Shorey Dblpiixgfai}
+Parallel independent replicated simulation on a network of workstations | Yi-Bing Lin {Yi-Bing Lin Dblplxyibinglin}
+Understanding supercritical speedup | Michial A. Gunter {Michial A. Gunter Dblpejxegji}
+Parallel discrete event simulation: a modeling methodological perspective | Ernest H. Page {Ernest H. Page Dblpbixdgaa}; Richard E. Nance {Richard E. Nance Dblpjcxcafe}
+Cost of state saving & rollback | John G. Cleary {John G. Cleary Dblpcxjohngcleary}; Fabian Gomes {Fabian Gomes Dblpjexcji}; Brian W. Unger {Brian W. Unger Dblpuxbrianunger}; Zhonge Xiao {Zhonge Xiao Dblpgbxdfaa}; Raimar Thudt {Raimar Thudt Dblphdxhfb}
+pGVT: an algorithm for accurate GVT estimation | Loy M. D'Souza {Loy M. D'Souza Dblpdcaxgjac}; Xianzhi Fan {Xianzhi Fan Dblpehxfejc}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+Adaptive checkpointing in Time Warp | Robert Rönngren {Robert Rönngren Dblpjexhfi}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}
+Effect of communication overheads on Time Warp performance: an experimental study | Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Paul England {Paul England Dblpfbxdcfj}
+The pessimism behind optimistic simulation | George Varghese {George Varghese Dblpvxgeorgevarghese}; Roger D. Chamberlain {Roger D. Chamberlain Dblpbcxcgjg}; William E. Weihl {William E. Weihl Dblpbgxgcdh}
+Parallel simulation of a high speed LAN | Robert Rönngren {Robert Rönngren Dblpjexhfi}; Hassan Rajaei {Hassan Rajaei Dblpcbxgfbf}; Adrian Popescu {Adrian Popescu Dblpeexfhji}; Michael Liljenstam {Michael Liljenstam Dblphjxgcab}; Yuri Ismailov {Yuri Ismailov Dblpfhxcaai}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}
+Evaluating the use of pre-simulation in VLSI circuit partitioning | Roger D. Chamberlain {Roger D. Chamberlain Dblpbcxcgjg}; Cheryl D. Henderson {Cheryl D. Henderson Dblpdcaxgheb}
+An evaluation system for distributed-time VHDL simulation | Alessandra Costa {Alessandra Costa Dblpcbxgbb}; Alessandro De Gloria {Alessandro De Gloria Dblpgfxcggi}; Paolo Faraboschi {Paolo Faraboschi Dblpjjxeibi}; Mauro Olivieri {Mauro Olivieri Dblphexdehc}
+Maya: a simulation platform for distributed shared memories | Divyakant Agrawal {Divyakant Agrawal Dblpaxdivyakantagrawal}; Manhoi Choy {Manhoi Choy Dblpccxgcii}; Hong Va Leong {Hong Va Leong Dblplxhongvaleong}; Ambuj K. Singh {Ambuj K. Singh Dblpsxambujksingh}
+Improved parallel architectural simulations on shared-memory multiprocessors | Pavlos Konas {Pavlos Konas Dblpdjxbegj}; Pen-Chung Yew {Pen-Chung Yew Dblpyxpenchungyew}
+Reconfigurable technology: an innovative solution for parallel discrete event simulation support | Christophe Beaumont {Christophe Beaumont Dblpaexbdfd}; Pablo Boronat {Pablo Boronat Dblphgxbaeia}; Joël Champeau {Joël Champeau Dblpfgxdjjg}; Jean Marie Filloque {Jean Marie Filloque Dblpeixbgdc}; Bernard Pottier {Bernard Pottier Dblpgixghb}
+A static partitioning and mapping algorithm for conservative parallel simulations | Azzedine Boukerche {Azzedine Boukerche Dblpbxazzedineboukerche}; Carl Tropper {Carl Tropper Dblptxcarltropper}
+Cost/performance of a parallel computer simulator | Babak Falsafi {Babak Falsafi Dblpfxbabakfalsafi}; David A. Wood {David A. Wood Dblpwxdavidawood}
+Domain decomposition methods for circuit simulation | Uwe Kleis {Uwe Kleis Dblpadxfccb}; Olaf Wallat {Olaf Wallat Dblpbjdxbefa}; Utz Wever {Utz Wever Dblpiexfec}; Qinghua Zheng {Qinghua Zheng Dblpdcxbifi}
+Efficient massively parallel simulation of dynamic channel assignment schemes for wireless cellular communications | Albert G. Greenberg {Albert G. Greenberg Dblpgxalbertggreenberg}; Boris D. Lubachevsky {Boris D. Lubachevsky Dblpfjxfbfg}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Paul E. Wright {Paul E. Wright Dblpfixeif}

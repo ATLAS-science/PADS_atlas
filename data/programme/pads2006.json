@@ -1,0 +1,213 @@
+{
+ "year": 2006,
+ "source": "https://www.proceedings.com/content/000/000998webtoc.pdf",
+ "read": "2026-12-22",
+ "note": "the contents pages of the proceedings; the chairs of the sessions are not named there",
+ "sessions": [
+  {
+   "title": "Parallel Simulation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Aurora: An Approach to High Throughput Parallel Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Lookahead in Parallel Multiprocessor Simulation Using Dynamic Execution Path Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Distributed Open Network Emulator: Using Relativistic Time for Distributed Scalable Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Analysis",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance Analysis of Shared Data Access Algorithms for Distributed Simulation of Multi-Agent Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysing the Performance of Optimistic Synchronisation Algorithms in Simulations of Multi-Agent Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Predicting Performance of Resolution Changes in Parallel Simulations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote Presentation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "What Comes After the Semantic Web - PADS Implications for the Dynamic Web",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Advanced Techniques and Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "SOAr-DSGrid: Service-Oriented Architecture for Distributed Simulation on the Grid",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discrete-event Execution Alternatives on General Purpose Graphical Processing Units (GPGPUs)",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Progressive Time-Parallel Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Developing An Hierarchical Simulator for Beta-binders",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Virtual Environments",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Greedy Algorithms for Client Assignment in Large-Scale Distributed Virtual Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Interest Operators: Facilitating Attribute Interest Criteria for Formula-Based Interest Management in Distributed Virtual Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Abstraction in the Verification of Simulation Coercion",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Work in Progress Abstracts",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Model-Based Services for Computing Grid Performance Analyses & Tuning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The Reconfiguration Problem in Sensor Networks: An Optimization Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Generic Symbiotic Simulation Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Intelligent Management of Data Driven Simulations to Support Model Building",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards an Efficient Branching Mechanism for Simultaneous Events in Distributed Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Execution of Region-Scale Evacuation Traffic Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NBS Supply Chain Simulation using Simul8 and HLA",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote Presentation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Distributed Simulation in Manufacturing and Logistics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Simulation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Modeling Autonomous-System Relationships",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Efficient Routing Mechanism in Network Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Case Study in Understanding OSPF and BGP Interactions Using Efficient Experiment Design",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Empirical Models of TCP and UDP End-User Network Traffic from NETI@home Data Analysis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "High Level Architecture",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Evaluation of a Fault-Tolerance Mechanism for HLA-Based Distributed Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Framework for Robust HLA-based Distributed Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transparent Optimistic Synchronization in HLA via a Time-Management Converter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "COTS Simulation Package (CSP) Interoperability -A Solution to Synchronous Entity Passing",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

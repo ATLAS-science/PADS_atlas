@@ -1,0 +1,27 @@
+# PADS 1996
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Experiments in Automated Load Balancing | Linda F. Wilson {Linda F. Wilson Dblpafxcega}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Background Execution of Time Warp Programs | Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+The Dynamic Load Balancing of Clustered Time Warp for Logic Simulation | Hervé Avril {Hervé Avril Dblpgixdiei}; Carl Tropper {Carl Tropper Dblptxcarltropper}
+Conservative Parallel Simulation of ATM Networks | John G. Cleary {John G. Cleary Dblpcxjohngcleary}; Jya-Jang Tsai {Jya-Jang Tsai Dblpjgxegff}
+Massively Parallel Simulations of ATM Systems | Krishnan Kumaran {Krishnan Kumaran Dblpffxeiej}; Boris D. Lubachevsky {Boris D. Lubachevsky Dblpfjxfbfg}; Anwar Elwalid {Anwar Elwalid Dblphfxgeeg}
+Parallel Simulation of a High-Speed Wormhole Routing Network | Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}; Yuan Chen {Yuan Chen Dblpffxgjfi}; Mario Gerla {Mario Gerla Dblpgxmariogerla}; Bruce Kwan {Bruce Kwan Dblpaaxfdbg}; Jay Martin {Jay Martin Dblpihxeecg}; Prasasth Palnati {Prasasth Palnati Dblpcbxfhge}; Simon Walton {Simon Walton Dblpadxghjg}
+Time Management in the DoD High Level Architecture | Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Richard M. Weatherly {Richard M. Weatherly Dblpgdxgdec}
+Transparent Incremental State Saving in Time Warp Parallel Discrete Event Simulation | Robert Rönngren {Robert Rönngren Dblpjexhfi}; Michael Liljenstam {Michael Liljenstam Dblphjxgcab}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}; Johan Montagnat {Johan Montagnat Dblpgexffjf}
+Automatic Incremental State Saving | Darrin West {Darrin West Dblpaexdea}; Kiran S. Panesar {Kiran S. Panesar Dblpaixigf}
+Reducing Synchronization Overhead in Parallel Simulation | Ulana Legedza {Ulana Legedza Dblpbaxfbeh}; William E. Weihl {William E. Weihl Dblpbgxgcdh}
+Concurrency Preserving Rartitioning (CPP) for Parallel Logic Simulation | Hong K. Kim {Hong K. Kim Dblpaixbcaj}; Jack S. N. Jean {Jack S. N. Jean Dblpjxjacksnjean}
+Hierarchical Strategy of Model Partitioning for VLSI-Design Using an Improved Mixture of Experts Approach | Klaus Hering {Klaus Hering Dblpaixgacb}; Reiner Haupt {Reiner Haupt Dblpajxgccj}; Thomas Villmann {Thomas Villmann Dblpdjxeacf}
+The APOSTLE Simulation Language: Granularity Control and Performance Data | Paul Wonnacott {Paul Wonnacott Dblpjexehhb}; David Bruce {David Bruce Dblpeexcejd}
+Conservative Circuit Simulation on Shared-Memory Multiprocessors | Jörg Keller {Jörg Keller Dblpkxjorgkellerb}; Thomas Rauber {Thomas Rauber Dblprxthomasrauber}; Bernd Rederlechner {Bernd Rederlechner Dblpijxcdff}
+Actor Based Parallel VHDL Simulation Using Time Warp | Venkatram Krishnaswamy {Venkatram Krishnaswamy Dblphcxdibc}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}
+Optimistic Simulation of Parallel Architectures Using Program Executables | Sashikanth Chandrasekaran {Sashikanth Chandrasekaran Dblpefxgic}; Mark D. Hill {Mark D. Hill Dblphxmarkdhill}
+Design of High Level Modelling / High Performance Simulation Environments | Bernard P. Zeigler {Bernard P. Zeigler Dblpzxbernardpzeigler}; Doohwan Kim {Doohwan Kim Dblpiexdhjyb}
+Queueing Models and Stability of Message Flows in Distributed Simulators of Open Queueing Networks | Manish Gupta {Manish Gupta Dblpgxmanishguptah}; Anurag Kumar {Anurag Kumar Dblpddxchebyb}; Rajeev Shorey {Rajeev Shorey Dblpiixgfai}
+Discrete-Event Simulation and the Event Horizon Part 2: Event List Management | Jeffrey S. Steinman {Jeff S. Steinman Dblphixeadc}
+A Performance Evaluation Methodology for Parallel Simulation Protocols | Vikas Jha {Vikas Jha Dblpiexdijc}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}
+Estimating the Cost of Throttled Execution in Time Warp | Samir R. Das {Samir R. Das Dblpjaxebhe}
+Parallel Simulation of Billiard Balls Using Shared Variables | Peter A. MacKenzie {Peter A. MacKenzie Dblpbfxdigg}; Carl Tropper {Carl Tropper Dblptxcarltropper}
+Improving Conservative VHDL Simulation Performance by Reduction of Feedback | Joel F. Hurford {Joel F. Hurford Dblpehxeigj}; Thomas C. Hartrum {Thomas C. Hartrum Dblpffxfbcd}
+On Extending More Parallelism to Serial Simulators | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Philip Heidelberger {Philip Heidelberger Dblphxphilipheidelberger}

@@ -1,0 +1,25 @@
+{
+ "year": 2011,
+ "source": "https://dblp.org/db/conf/pads/",
+ "read": "2026-12-22",
+ "note": "only the invited talks printed in the proceedings are known; the sessions are not found yet",
+ "sessions": [
+  {
+   "title": "Invited Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Distribution of Random Streams in Stochastic Models in the Age of Multi-Core and Manycore Processors",
+     "authors": []
+    },
+    {
+     "kind": "invited",
+     "title": "Realising Parallel and Distributed Simulation in Industry: A Roadmap",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

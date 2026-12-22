@@ -1,0 +1,44 @@
+# PADS 2006
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://www.proceedings.com/content/000/000998webtoc.pdf (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 30 papers of the proceedings placed in their sessions, 0 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the contents pages of the proceedings; the chairs of the sessions are not named there
+@session Parallel Simulation | 
+Aurora: An Approach to High Throughput Parallel Simulation | Alfred Park {Alfred Park Dblpdexbefb}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Improving Lookahead in Parallel Multiprocessor Simulation Using Dynamic Execution Path Prediction | Moo-Kyoung Chung {Moo-Kyoung Chung Dblpgexejfg}; Chong-Min Kyung {Chong-Min Kyung Dblpdaxcgib}
+The Distributed Open Network Emulator: Using Relativistic Time for Distributed Scalable Simulation | Craig Bergstrom {Craig Bergstrom Dblpiaxjea}; Srinidhi Varadarajan {Srinidhi Varadarajan Dblpdjxceji}; Godmar Back {Godmar Back Dblpehxcgde}
+@session Performance Analysis | 
+Performance Analysis of Shared Data Access Algorithms for Distributed Simulation of Multi-Agent Systems | Roland Ewald {Roland Ewald Dblpdaxfaec}; Dan Chen {Dan Chen Dblpiaxbadfyb}; Georgios K. Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}; Michael Lees {Michael Lees Dblpjhxbaej}; Brian S. Logan {Brian S. Logan Dblpibxgibd}; Ton Oguara {Ton Oguara Dblphaxdihc}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+Analysing the Performance of Optimistic Synchronisation Algorithms in Simulations of Multi-Agent Systems | Michael Lees {Michael Lees Dblpjhxbaej}; Brian S. Logan {Brian S. Logan Dblpibxgibd}; Dan Chen {Dan Chen Dblpiaxbadfyb}; Ton Oguara {Ton Oguara Dblphaxdihc}; Georgios Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}
+Predicting Performance of Resolution Changes in Parallel Simulations | Dhananjai Madhava Rao {Dhananjai Madhava Rao Dblpjdxjecb}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+@session Keynote Presentation | 
+@keynote What Comes After the Semantic Web - PADS Implications for the Dynamic Web | Andreas Tolk {Andreas Tolk Dblptxatolk}
+@session Advanced Techniques and Applications | 
+SOAr-DSGrid: Service-Oriented Architecture for Distributed Simulation on the Grid | Xinjun Chen {Xinjun Chen Dblpchxdhda}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Yong Wang {Yong Wang Dblpiexcgje}
+Discrete-event Execution Alternatives on General Purpose Graphical Processing Units (GPGPUs) | Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+Progressive Time-Parallel Simulation | Tobias Kiesling {Tobias Kiesling Dblpcixiii}
+Developing An Hierarchical Simulator for Beta-binders | Jan Himmelspach {Jan Himmelspach Dblpbhxdbab}; Paola Lecca {Paola Lecca Dblpbjxdijg}; Davide Prandi {Davide Prandi Dblpgaxdaih}; Corrado Priami {Corrado Priami Dblpcaxhie}; Paola Quaglia {Paola Quaglia Dblpifxdhab}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+@session Distributed Virtual Environments | 
+Greedy Algorithms for Client Assignment in Large-Scale Distributed Virtual Environments | Ta Nguyen Binh Duong {Ta Nguyen Binh Duong Dblphbxdcfg}; Suiping Zhou {Suiping Zhou Dblpccxcdid}; Haifeng Shen {Haifeng Shen Dblpdjxeiif}
+Interest Operators: Facilitating Attribute Interest Criteria for Formula-Based Interest Management in Distributed Virtual Environments | Robert Bartlett {Robert Bartlett Dblpbjxdjff}
+Using Abstraction in the Verification of Simulation Coercion | Xinyu Liu {Xinyu Liu Dblpjixhdi}; Paul F. Reynolds Jr. {Paul F. Reynolds Jr. Dblpfjxfgja}; David C. Brogan {David C. Brogan Dblpbxdavidcbrogan}
+@session Work in Progress Abstracts | 
+@poster Model-Based Services for Computing Grid Performance Analyses & Tuning | Rob Simmonds {Rob Simmonds Dblpdbxcdec}; Brian W. Unger {Brian W. Unger Dblpuxbrianunger}
+@poster The Reconfiguration Problem in Sensor Networks: An Optimization Approach | ElMoustapha Ould-Ahmed-Vall {ElMoustapha Ould-Ahmed-Vall Dblpdhxea}; George F. Riley {George F. Riley Dblpcaxgigc}; Bonnie S. Heck {Bonnie S. Heck Dblpidxce}
+@poster A Generic Symbiotic Simulation Framework | Shell-Ying Huang {Shell-Ying Huang Dblpgbxdbbj}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Wen-Jing Hsu {Wen-Jing Hsu Dblpcgxeifa}; Suiping Zhou {Suiping Zhou Dblpccxcdid}; Malcolm Yoke Hean Low {Yoke-Hean Low Dblplxmalcolmyokeheanlow}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}
+@poster Intelligent Management of Data Driven Simulations to Support Model Building | Catriona M. Kennedy {Catriona M. Kennedy Dblpajxjbhj}; Georgios Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}
+@poster Towards an Efficient Branching Mechanism for Simultaneous Events in Distributed Simulation | Patrick Peschlow {Patrick Peschlow Dblpdcxdhhg}; Peter Martini {Peter Martini Dblpmxpmartini}
+@poster Parallel Execution of Region-Scale Evacuation Traffic Models | Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+@poster NBS Supply Chain Simulation using Simul8 and HLA | Navonil Mustafee {Navonil Mustafee Dblpaexdgdd}; Simon J. E. Taylor {Simon J. E. Taylor Dblpeixgiei}; Korina Katsaliaki {Korina Katsaliaki Dblpffxfjic}; Sally C. Brailsford {Sally C. Brailsford Dblpbxsallycbrailsford}
+@session Keynote Presentation | 
+@keynote Distributed Simulation in Manufacturing and Logistics | Peter Lendermann {Peter Lendermann Dblpbjxcaae}
+@session Network Simulation | 
+Modeling Autonomous-System Relationships | Xenofontas A. Dimitropoulos {Xenofontas A. Dimitropoulos Dblpiixdaia}; George F. Riley {George F. Riley Dblpcaxgigc}
+An Efficient Routing Mechanism in Network Simulation | Zhiyu Hao {Zhiyu Hao Dblpfdxfiij}; Xiao-chun Yun {Xiao-chun Yun Dblpcbxdjci}; Hongli Zhang {Hongli Zhang Dblpbibxcheg}
+A Case Study in Understanding OSPF and BGP Interactions Using Efficient Experiment Design | David W. Bauer {David W. Bauer Dblpecxfcib}; Murat Yuksel {Murat Yuksel Dblpfixcijb}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Shivkumar Kalyanaraman {Shivkumar Kalyanaraman Dblpkxshivkumarkalyanaraman}
+Empirical Models of TCP and UDP End-User Network Traffic from NETI@home Data Analysis | Charles R. Simpson {Charles R. Simpson Dblpddxbdbf}; Dheeraj Reddy {Dheeraj Reddy Dblpjgxbcdg}; George F. Riley {George F. Riley Dblpcaxgigc}
+@session High Level Architecture | 
+Evaluation of a Fault-Tolerance Mechanism for HLA-Based Distributed Simulations | Martin Eklöf {Martin Eklöf Dblpgjxbfif}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}; Farshad Moradi {Farshad Moradi Dblpgexffjg}
+A Framework for Robust HLA-based Distributed Simulations | Dan Chen {Dan Chen Dblpiaxbadfyb}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Wentong Cai {Wentong Cai Dblpidxdbhj}
+Transparent Optimistic Synchronization in HLA via a Time-Management Converter | Andrea Santoro {Andrea Santoro Dblpiexegie}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+COTS Simulation Package (CSP) Interoperability -A Solution to Synchronous Entity Passing | Xiaoguang Wang {Xiaoguang Wang Dblpdixcecjyc}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Simon J. E. Taylor {Simon J. E. Taylor Dblpeixgiei}

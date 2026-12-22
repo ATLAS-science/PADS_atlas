@@ -1,0 +1,46 @@
+# PADS 2023
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://sigsim.acm.org/conf/pads/2023/ (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 27 papers of the proceedings placed in their sessions, 5 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote | Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}
+@keynote Research Opportunities in Simulation and Artificial Intelligence (AI) | Kalyan Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+@session Simulation Methodology | Steffen Strassburger {Steffen Strassburger Dblpecxbgbe}
+Zero Lookahead? Zero Problem. The Window Racer Algorithm | Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}; Till Köster {Till Köster Dblpcaaxdadf}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+Towards Discrete-Event, Aggregating, and Relational Control Interfaces for Traffic Simulation | Zhuoxiao Meng {Zhuoxiao Meng Dblpdeixjdgf}; Anibal Siguenza-Torres {Anibal Siguenza-Torres Dblpdeixjdgh}; Mingyue Gao {Mingyue Gao Dblpcdbxcchb}; Margherita Grossi {Margherita Grossi Dblpdabxgchf}; Alexander Wieder {Alexander Wieder Dblpgaxidbj}; Xiaorui Du {Xiaorui Du Dblpdbbxejge}; Stefano Bortoli {Stefano Bortoli Dblpiixeifj}; Christoph Sommer {Christoph Sommer Dblpahxfdfcyb}; Alois C. Knoll {Alois C. Knoll Dblpkxaloisknoll}
+@session Network Simulation | Jason Liu {Jason Liu Dblpahxgibjyb}
+Workload Interference Prevention with Intelligent Routing and Flexible Job Placement on Dragonfly | Yao Kang {Yao Kang Dblpcebxiebi}; Xin Wang {Xin Wang Dblpbaxfgdaybbf}; Zhiling Lan {Zhiling Lan Dblpahxcaah}
+Enhancing Fidelity of P4-Based Network Emulation with a Lightweight Virtual Time System | Gong Chen {Gong Chen Dblpejxeffdybb}; Zheng Hu {Zheng Hu Dblpaexbhcjyd}; Dong Jin {Dong Jin Dblpggxdgayd}
+@session Ph.D. Colloquium | Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}
+@poster Towards a Performance-Aware Partitioning Algorithm for Cloud-Based Microscopic Vehicle Traffic Simulations | Anibal Siguenza-Torres {Anibal Siguenza-Torres Dblpdeixjdgh}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Alois Knoll {Alois C. Knoll Dblpkxaloisknoll}
+@poster Efficient Execution for Domain Specific Languages: Comparing Two Approaches for Demography and Cellular Biology | Till Köster {Till Köster Dblpcaaxdadf}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+@poster Autonomous Agent for Beyond Visual Range Air Combat: A Deep Reinforcement Learning Approach | Joao P. A. Dantas {Joao P. A. Dantas Dblpdafxdfeb}; Marcos R. O. A. Máximo {Marcos R. O. A. Máximo Dblpchhxcbic}; Takashi Yoneyama {Takashi Yoneyama Dblpdixbbib}
+@poster Storage System Trace Characterization, Compression, and Synthesis using Machine Learning - An Extended Abstract | Pratik Poudel {Pratik Poudel Dblpbdjxjihf}
+@poster Combining Power Simulation and Programmable Network Emulation for Smart Grid Security Application Evaluation | Gong Chen {Gong Chen Dblpejxeffdybb}; Zheng Hu {Zheng Hu Dblpaexbhcjyd}; Yanfeng Qu {Yanfeng Qu Dblpchxchda}; Dong Jin {Dong Jin Dblpggxdgayd}
+@poster DeepSim: A Transformer Based Model For Fast Simulation And Exploring Computer System Design Space | Hamed Najafi {Hamed Najafi Dblpcdaxdefe}; Xiaoyang Lu {Xiaoyang Lu Dblpiaxieii}
+@poster Exploring Machine Learning Models with Spatial-Temporal Information for Interconnect Network Traffic Forecasting | Xiongxiao Xu {Xiongxiao Xu Dblpdcexfacd}
+@poster A Study of Simulating Heterogeneous Workloads on Large-scale Interconnect Network | Xin Wang {Xin Wang Dblpbaxfgdaybbf}
+@poster Towards accessible Parallel Discrete Event Simulation of Spiking Neural Networks | Adriano Pimpini {Adriano Pimpini Dblpdccxjjii}
+@session Cyber-Physical System Simulation | Zhiling Lan {Zhiling Lan Dblpahxcaah}
+Equipment-centric Data-driven Reliability Assessment of Complex Manufacturing Systems | Jonas Friederich {Jonas Friederich Dblpchaxecah}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Boon Ping Gan {Boon-Ping Gan Dblpcaxeeca}; Sanja Lazarova-Molnar {Sanja Lazarova-Molnar Dblpecxdejg}
+Automatic Model Generation and Data Assimilation Framework for Cyber-Physical Production Systems | Wen Jun Tan {Wen Jun Tan Dblpbbhxgjih}; Moon Gi Seok {Moon Gi Seok Dblpajxjcib}; Wentong Cai {Wentong Cai Dblpidxdbhj}
+@session Tutorial | Kevin Jin {Dong Jin Dblpggxdgayd}
+@talk Tutorial: Introduction to SeQUeNCe, a Customizable Discrete-Event Simulator of Quantum Networks | Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}; Alexander Kolar {Alexander Kolar Dblpcfhxhdbc}
+@session Simulation from Theory to Practice | Georgios Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}
+Hybrid Speculative Synchronisation for Parallel Discrete Event Simulation | Andrea Piccione {Andrea Piccione Dblpcebxiddf}; Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}
+From Explainable AI to Explainable Simulation: Using Machine Learning and XAI to understand System Robustness | Niclas Feldkamp {Niclas Feldkamp Dblpbfjxbabd}; Steffen Strassburger {Steffen Strassburger Dblpecxbgbe}
+Effective Access to the Committed Global State in Speculative Parallel Discrete Event Simulation on Multi-core Machines | Romolo Marotta {Romolo Marotta Dblpbcjxbcdi}; Federica Montesano {Federica Montesano Dblpdccxjief}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+SymBChainSim: A Novel Simulation Tool for Dynamic and Adaptive Blockchain Management and its Trilemma Tradeoff | Georgios Diamantopoulos {Georgios Diamantopoulos Dblpjbxcdjj}; Rami Bahsoon {Rami Bahsoon Dblpgbxeega}; Nikos Tziritas {Nikos Tziritas Dblpjhxfgii}; Georgios Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}
+@session Best of TOMACS | Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}
+@journal A General Framework to Simulate Diffusions with Discontinuous Coefficients and Local Times | Kailin Ding {Kailin Ding Dblpchexgegg}; Zhenyu Cui {Zhenyu Cui Dblpjgxiedh}
+@journal Simulating the Impact of Dynamic Rerouting on Metropolitan-Scale Traffic Systems | Cy P. Chan {Cy P. Chan Dblpfaxhagc}; Anu Kuncheria {Anu Kuncheria Dblpcjbxcgbc}; Jane MacFarlane {Jane MacFarlane Dblphgxbhii}
+@journal Virtual Time III: Unification of Conservative and Optimistic Synchronization | David R. Jefferson {David R. Jefferson Dblpcbxffhj}; Peter D. Barnes Jr. {Peter D. Barnes Jr. Dblpbedxjdaa}
+@session Short Papers | Hui Lin {Hui Lin Dblplxhuilinf}
+Hybrid PDES Simulation of HPC Networks Using Zombie Packets | Elkin Cruz-Camacho {Elkin Cruz-Camacho Dblpchixdaee}; Kevin A. Brown {Kevin A. Brown Dblpbfaxjjci}; Xin Wang {Xin Wang Dblpbaxfgdaybbf}; Xiongxiao Xu {Xiongxiao Xu Dblpdcexfacd}; Kai Shu {Kai Shu Dblpbfdxfcgf}; Zhiling Lan {Zhiling Lan Dblpahxcaah}; Robert B. Ross {Robert B. Ross Dblprxrbross}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}
+Machine Learning for Interconnect Network Traffic Forecasting: Investigation and Exploitation | Xiongxiao Xu {Xiongxiao Xu Dblpdcexfacd}; Xin Wang {Xin Wang Dblpbaxfgdaybbf}; Elkin Cruz-Camacho {Elkin Cruz-Camacho Dblpchixdaee}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Kevin A. Brown {Kevin A. Brown Dblpbfaxjjci}; Robert B. Ross {Robert B. Ross Dblprxrbross}; Zhiling Lan {Zhiling Lan Dblpahxcaah}; Kai Shu {Kai Shu Dblpbfdxfcgf}
+HELICSAuto: Automating the Development of Cyber-Physical Co-Simulation Framework for Smart Grids | Sayeb Mohammad Tadvin {Sayeb Mohammad Tadvin Dblpdeixjdgg}; Dong Jin {Dong Jin Dblpggxdgayd}; Hui Lin {Hui Lin Dblplxhuilinf}
+Learning to Calibrate Hybrid Hyperparameters: a Study on Traffic Simulation | Wanpeng Xu {Wanpeng Xu Dblpcjdxdjhf}; Hua Wei {Hua Wei Dblpabxgjgbyb}
+@session Reproducibility Reports | 
+Reproducibility Report for the Paper: "Hybrid PDES Simulation of HPC Networks Using Zombie Packets" | Wen Jun Tan {Wen Jun Tan Dblpbbhxgjih}
+Reproducibility Report for the Paper: "Workload Interference Prevention with Intelligent Routing and Flexible Job Placement on Dragonfly" | Till Köster {Till Köster Dblpcaaxdadf}
+Reproducibility Report for the Paper: "Hybrid Speculative Synchronisation for Parallel Discrete Event Simulation" | Elsa Gonsiorowski {Elsa Gonsiorowski Dblpbbjxbgaj}
+RCR Report of "Zero Lookahead? Zero Problem. The Window Racer Algorithm" | Romolo Marotta {Romolo Marotta Dblpbcjxbcdi}

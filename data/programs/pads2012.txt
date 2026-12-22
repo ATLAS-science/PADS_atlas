@@ -1,0 +1,56 @@
+# PADS 2012
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://www.proceedings.com/content/015/015983webtoc.pdf (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 40 papers of the proceedings placed in their sessions, 2 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the contents pages of the proceedings; the keynote speakers come from Crossref (https://doi.org/10.1109/PADS.2012.52); the chairs of the sessions and the titles of the keynotes are not named there
+@session Keynotes | 
+@keynote Keynote 1 | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+@keynote Keynote 2 | Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+@session Parallel Simulation Methods | 
+Hierarchical Composite Synchronization | Jason Liu {Jason Liu Dblpahxgibjyb}; Rong Rong {Rong Rong Dblpddxcfgc}
+Fair and Efficient Dead Reckoning-Based Update Dissemination for Distributed Virtual Environments | Zengxiang Li {Zengxiang Li Dblpjfxgibc}; Xueyan Tang {Xueyan Tang Dblpcdxcega}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}
+Multi-level Parallelism for Time- and Cost-Efficient Parallel Discrete Event Simulation on GPUs | Georg Kunz {Georg Kunz Dblpbbxhfef}; Daniel Schemmel {Daniel Schemmel Dblpbbjxajhf}; James Gross {James Gross Dblpgxjamesgross}; Klaus Wehrle {Klaus Wehrle Dblpwxklauswehrle}
+@session Multi-Core | 
+Dynamically Adjusting Core Frequencies to Accelerate Time Warp Simulations in Many-Core Processors | Ryan Child {Ryan Child Dblpbbjxaicj}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+A New Approach to Zero-Copy Message Passing with Reversible Memory Allocation in Multi-core Architectures | Brian Paul Swenson {Brian Paul Swenson Dblpbbjxbaci}; George F. Riley {George F. Riley Dblpcaxgigc}
+Characterizing and Understanding PDES Behavior on Tilera Architecture | Deepak Jagtap {Deepak Jagtap Dblpcexjcib}; Ketan Bahulkar {Ketan Bahulkar Dblpedxjcib}; Dmitry V. Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}; Nael B. Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}
+@session Short Papers and Emerging Research I | 
+HLA-Based Parallel Simulation: A Case Study | Buquan Liu {Buquan Liu Dblpadxbefb}; Yiping Yao {Yiping Yao Dblpdgxfeeh}; Zhiwen Jiang {Zhiwen Jiang Dblpbbjxaifg}; Laibin Yan {Laibin Yan Dblpbhxhhba}; Qingjun Qu {Qingjun Qu Dblpbbjxbacd}; Shaoliang Peng {Shaoliang Peng Dblpahxehca}
+Discrete Event Simulation for Antisubmarine Searching | Jinshu Wang {Jinshu Wang Dblpejxbahfi}; Bin Xiao {Bin Xiao Dblpedxfbde}
+Cloud-Based Simulation: The State-of-the-Art Computer Simulation Paradigm | Xiaocheng Liu {Xiaocheng Liu Dblpbbgxaifd}; Xiaogang Qiu {Xiaogang Qiu Dblpfexbhhb}; Bin Chen {Bin Chen Dblpccxffcdyd}; Kedi Huang {Kedi Huang Dblpggxedda}
+SafeBTW: A Scalable Optimistic Yet Non-risky Synchronization Algorithm | Yaocheng Zhang {Yaocheng Zhang Dblpgcxcjgd}; Ge Li {Ge Li Dblpcexhbc}
+Vector Time Management Based on Topology Information for HLA/RTI | Chunpeng Chen {Chunpeng Chen Dblphaxhdjb}; Hongjin Jia {Hongjin Jia Dblpbbjxaidg}
+A Bug Locating Method for the Debugging of Parallel Discrete Event Simulation | Feng Zhu {Feng Zhu Dblphbxchjbyj}; Yiping Yao {Yiping Yao Dblpdgxfeeh}
+Research on GPU-Based Computation Method for Line-of-Sight Queries | Bin Liu {Bin Liu Dblpdfxidh}; Yiping Yao {Yiping Yao Dblpdgxfeeh}; Wenjie Tang {Wenjie Tang Dblpihxhihj}; Yang Lu {Yang Lu Dblpbgxgdbh}
+A Simplified Belonging Tree for Optimizing Information Transmission on Large-Scale Distributed Simulations | Chen Liu {Chen Liu Dblpbaxcgdj}; Jihong Cai {Jihong Cai Dblpgexcaee}; Kai Yang {Kai Yang Dblpbhxcceh}; Duzheng Qing {Duzheng Qing Dblpbbjxajfd}; Mingwen Chen {Mingwen Chen Dblpdhxidcg}
+Offline Road Network Partitioning in Distributed Transportation Simulation | Xu Yan {Xu Yan Dblpeaixhaha}; Gary Tan {Gary S. H. Tan Dblphhxbfaa}
+Performance Analysis of a Multithreaded PDES Simulator on Multicore Clusters | Jingjing Wang {Jingjing Wang Dblpgcxcgdb}; Dmitry V. Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}; Nael B. Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}
+Feasibility Study on Distributed Simulations of BGP | David Coudert {David Coudert Dblpcxdavidcoudert}; Luc Hogie {Luc Hogie Dblpdaxejbg}; Aurélien Lancin {Aurélien Lancin Dblpbbjxaidf}; Dimitri Papadimitriou {Dimitri Papadimitriou Dblpcjxbicf}; Stéphane Pérennes {Stéphane Pérennes Dblppxstephaneperennes}; Issam Tahiri {Issam Tahiri Dblpddxbaaif}
+@session Network Simulation | 
+Open Network Emulator: A Parallel Direct Code Execution Network Simulator | Vedavyas Duggirala {Vedavyas Duggirala Dblpbbjxbabf}; Srinidhi Varadarajan {Srinidhi Varadarajan Dblpdjxceji}
+Hybrid Simulation of Packet-Level Networks and Functional-Level Routers | Mirko Stoffers {Mirko Stoffers Dblpgdxbbagc}; George F. Riley {George F. Riley Dblpcaxgigc}
+Realizing Large-Scale Interactive Network Simulation via Model Splitting | Nathanael Van Vorst {Nathanael Van Vorst Dblpgcxdefj}; Jason Liu {Jason Liu Dblpahxgibjyb}
+@session Interest Management and Miscellaneous | 
+Measuring Information Exposure Attacks on Interest Management | Jianan Hao {Jianan Hao Dblpajxidhj}; Wentong Cai {Wentong Cai Dblpidxdbhj}
+Enhancement of Collaborative Interest Management Mechanism for P2P Networked Virtual Environment | Cheng Liu {Cheng Liu Dblpbfxccii}; Wentong Cai {Wentong Cai Dblpidxdbhj}
+An Objective-Based Approach for Semantic Validation of Emergence in Component-Based Simulation Models | Claudia Szabo {Claudia Szabo Dblpbbxbdcf}; Yong Meng Teo {Yong Meng Teo Dblpchxdcia}
+@session Short Papers and Emerging Research II | 
+Knowledge-Based Simulation Experiment Data Integrative Analysis Technology | Song Jiao {Song Jiao Dblpbbjxaiff}; Wei Li {Wei Li Dblpgexgacfybfe}; Ping Ma {Ping Ma Dblpchxffgfyd}; Ming Yang {Ming Yang Dblpjixcgaeybf}
+Sensing-Based Modeling and Service for Conditional Connection of EDEVS Component | Yang Lu {Yang Lu Dblpbgxgdbh}; Yiping Yao {Yiping Yao Dblpdgxfeeh}; Gang Liu {Gang Liu Dblpdhxcbaj}; Longchen Qi {Longchen Qi Dblpbbjxaigd}
+A Simulation System Based on OGRE and PhysX for Flexible Aircraft Assembly | Dong Wang {Dong Wang Dblpeaxdjde}; Linxuan Zhang {Linxuan Zhang Dblpbgxbcca}; Mian Wang {Mian Wang Dblpbcxbadgh}; Tianyuan Xiao {Tianyuan Xiao Dblpaexfhhb}; Zhixia Hou {Zhixia Hou Dblpbbjxajid}; Fang Zou {Fang Zou Dblpfixhceg}
+Parallel Simulation of Large-Scale Artificial Society on CPU/GPU Mixed Architecture | Gang Guo {Gang Guo Dblphexggdj}; Bin Chen {Bin Chen Dblpccxffcdyd}; Xiaogang Qiu {Xiaogang Qiu Dblpfexbhhb}; Zhen Li {Zhen Li Dblphexcdjhyj}
+SEMSim: A Distributed Architecture for Multi-scale Traffic Simulation | Yadong Xu {Yadong Xu Dblpbbjxaigb}; Heiko Aydt {Heiko Aydt Dblpagxficc}; Michael Lees {Michael Lees Dblpjhxbaej}
+Research on a Method of Combat Simulation Creditability Evaluation Based on Event Logic Analysis | Ming Sun {Ming Sun Dblpdjxbehb}; Hui-xian Tao {Hui-xian Tao Dblpbbjxbada}; Lei Zhang {Lei Zhang Dblpjhxihae}
+A Two-Tier Parallel Architecture for Artificial Society Simulation | Bin Chen {Bin Chen Dblpccxffcd}; Gang Guo {Gang Guo Dblphexggdj}
+A Latency-Hiding Algorithm for ABMS on Parallel/Distributed Computing Environment | Lili Chen {Lili Chen Dblpjcxbgj}; Jian-xin Huang {Jian-xin Huang Dblpbbjxajff}; Jing Zhang {Jing Zhang Dblpafxdejj}
+A Radio-Driven Time Synchronization Protocol in Hybrid Simulation Systems | Zhiyu Huang {Zhiyu Huang Dblpaixbaaid}
+Research on Quality-Based Data Creditability Evaluating Method in Complex Systems Simulation | Ying-Chao Zhang {Ying-Chao Zhang Dblpajxbjce}; Jing Zhang {Jing Zhang Dblpafxdejj}; Wei Li {Wei Li Dblpgexgacf}; Feng Ye {Feng Ye Dblphaxgbfe}
+Data-Driven 4D Visualization for Simulating Highway Construction Processes | Guojun Chen {Guojun Chen Dblpjixhig}; Yan Liu {Yan Liu Dblplxyanliubf}; Jingxiang Chen {Jingxiang Chen Dblpghxiebe}; Wei Wu {Wei Wu Dblpjfxgjifyi}
+@session Parallel Simulation | 
+Virtual Time Integration of Emulation and Parallel Simulation | Dong (Kevin) Jin {Dong (Kevin) Jin Dblpbbixiabc}; Yuhao Zheng {Yuhao Zheng Dblpbbjxajef}; Huaiyu Zhu {Huaiyu Zhu Dblpbhxfjbdyc}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Lenhard Winterrowd {Lenhard Winterrowd Dblpbbjxaieg}
+Towards Symmetric Multi-threaded Optimistic Simulation Kernels | Roberto Vitali {Roberto Vitali Dblpijxhdja}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Partitioning on Dynamic Behavior for Parallel Discrete Event Simulation | Ketan Bahulkar {Ketan Bahulkar Dblpedxjcib}; Jingjing Wang {Jingjing Wang Dblpgcxcgdb}; Nael B. Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}; Dmitry V. Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}
+@session Miscellaneous | 
+A New Opportunity to Urban Evacuation Analysis: Very Large Scale Simulations of Social Agent Systems in Repast HPC | Kashif Zia {Kashif Zia Dblpjcxbhec}; Andreas Riener {Andreas Riener Dblpefxchcg}; Katayoun Farrahi {Katayoun Farrahi Dblpcgxebji}; Alois Ferscha {Alois Ferscha Dblpfxaloisferscha}
+Exploiting Sensor Spatial Correlation for Dynamic Data Driven Simulation of Wildfire | Haidong Xue {Haidong Xue Dblpdexbafej}; Xiaolin Hu {Xiaolin Hu Dblpgaxgaci}
+Verifying Dynamic Semantic Composability of BOM-Based Composed Models Using Colored Petri Nets | Imran Mahmood {Imran Mahmood Dblpeixhdjc}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}; Vladimir Vlassov {Vladimir Vlassov Dblpehxbdig}; Farshad Moradi {Farshad Moradi Dblpgexffjg}

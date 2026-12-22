@@ -1,0 +1,37 @@
+# PADS 2002
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://listserver.risc.jku.at/pipermail/acpc-l/2002-March/000381.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 19 papers of the proceedings placed in their sessions, 3 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the preliminary programme sent out in March 2002; the chairs of the sessions, the title of the opening keynote and the second keynote speaker are not named there
+@session Tutorial | 
+@talk Tutorial on PADS | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+@session Keynote | 
+@keynote Opening keynote | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+@session Conservative Simulation | 
+Conservative simulation using distributed-shared memory | Yong Meng Teo {Yong Meng Teo Dblpchxdcia}; Y. K. Ng {Y. K. Ng Dblpeexdjjf}; Bhakti S. S. Onggo {Bhakti S. S. Onggo Dblpeexbih}
+The lookahead in a user-transparent conservative parallel simulator | Viliam Solcany {Viliam Solcany Dblpgaxbdih}; Jirí Safarík {Jirí Safarík Dblpecxbbbei}
+Addressing blocking and scalability in critical channel traversing | Rob Simmonds {Rob Simmonds Dblpdbxcdec}; Cameron Kiddle {Cameron Kiddle Dblpdcxccgi}; Brian W. Unger {Brian W. Unger Dblpuxbrianunger}
+@session Optimistic Simulation I | 
+XSim: real-time analytic parallel simulations | Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}
+Pal: a new fossil collector for time warp | Voon-Yee Vee {Voon-Yee Vee Dblpaixgccd}; Wen-Jing Hsu {Wen-Jing Hsu Dblpcgxeifa}
+Early cancellation: an active NIC optimization for time-warp | Ranjit Noronha {Ranjit Noronha Dblpjhxgebf}; Nael B. Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}
+@session Virtual Environments and HLA | 
+Critical causality in distributed virtual environments | Suiping Zhou {Suiping Zhou Dblpccxcdid}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Francis B. S. Lee {Francis B. S. Lee Dblpjbxejc}
+A scalable architecture for supporting interactive games on the internet | Wentong Cai {Wentong Cai Dblpidxdbhj}; Percival Xavier {Percival Xavier Dblpaexgigd}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Bu-Sung Lee {Bu-Sung Lee Dblplxbusunglee}
+Evaluation of a sort-based matching algorithm for DDM | Jun Yu {Jun Yu Dblpfaxfhfe}; Come Raczy {Come Raczy Dblpejxbcfh}; Gary S. H. Tan {Gary S. H. Tan Dblphhxbfaa}
+@session Network Simulation | 
+Lookahead revisited in wireless network simulations | Jason Liu {Jason Liu Dblpahxgibjyb}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Genesis: a system for large-scale parallel network simulation | Boleslaw K. Szymanski {Boleslaw K. Szymanski Dblpsxbkszymanski}; Adnan Saifee {Adnan Saifee Dblpahxeh}; Anand Sastry {Anand Sastry Dblpafxbabc}; Yu Liu {Yu Liu Dblpjhxcche}; Kiran Madnani {Kiran Madnani Dblpadxefja}
+Experiences applying parallel and interoperable network simulation techniques in on-line simulations of military networks | Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Thom McLean {Thom McLean Dblpddxeajh}; George F. Riley {George F. Riley Dblpcaxgigc}
+@session Miscellaneous I | 
+Updateable simulation of communication networks | Steve L. Ferenci {Steve L. Ferenci Dblpagxghf}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Mostafa H. Ammar {Mostafa H. Ammar Dblpaxmhammar}; Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}; George F. Riley {George F. Riley Dblpcaxgigc}
+Analysis of composite synchronization | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Stone axes and warhammers: a decade of distributed simulation in aviation research | Frank M. Sogandares {Frank M. Sogandares Dblpgbxidb}
+@session Panel Discussion | 
+@panel Panel discussion | Ernest H. Page {Ernest H. Page Dblpbixdgaa} [moderator]; Wendell H. Lunceford {Wendell H. Lunceford Dblpbbxdcg} [moderator]
+@session Optimistic Simulation II | 
+Software control systems for parallel simulation | Radharamanan Radhakrishnan {Radharamanan Radhakrishnan Dblpbhxfgif}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+Conditional checkpoint abort: an alternative semantic for re-synchronization in CCL | Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}; Andrea Santoro {Andrea Santoro Dblpiexegie}; Bruno Ciciani {Bruno Ciciani Dblpcxbrunociciani}
+@session Miscellaneous II | 
+Lookback: a new way of exploiting parallelism in discrete event simulation | Gilbert Chen {Gilbert Chen Dblpffxbiga}; Boleslaw K. Szymanski {Boleslaw K. Szymanski Dblpsxbkszymanski}
+Experiment scheduling in faster-than-real-time simulation | Dimosthenis Anagnostopoulos {Dimosthenis Anagnostopoulos Dblpcjxiag}

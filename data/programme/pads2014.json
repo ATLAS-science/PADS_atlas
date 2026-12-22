@@ -1,0 +1,276 @@
+{
+ "year": 2014,
+ "source": "https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2014-Program.htm",
+ "read": "2026-12-22",
+ "note": "the chairs of the keynotes come from the proceedings (Crossref)",
+ "sessions": [
+  {
+   "title": "Ph.D. Colloquium",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote of the Ph.D. Colloquium",
+     "authors": [
+      "Paul Fishwick {Paul A. Fishwick Dblpccxccda}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "A Trio of Interactive Representations of a Predator Prey Dynamic System",
+     "authors": [
+      "Karen Doore {Karen Doore Dblpbdcxihdd}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Equivalent Source Model of Low-Frequency Sounds over a Soft Undulating Surface",
+     "authors": [
+      "Daniel Ocansey"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Using Parallel Simulation for Extreme-Scale Network Co-design",
+     "authors": [
+      "Misbah Mubarak {Misbah Mubarak Dblpdixbged}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Entropy-based Evaluation Framework of Information Exposure Attacks in Network Games",
+     "authors": [
+      "Jianan Hao {Jianan Hao Dblpajxidhj}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorial",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Parallel Discrete Event Simulation using Supercomputers, Cloud/VM, and Accelerators",
+     "authors": [
+      "Kalyan Perumalla {Kalyan S. Perumalla Dblpbfxeacg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "George Riley {George F. Riley Dblpcaxgigc}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The earth system modeling framework: interoperability infrastructure for high performance weather and climate models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimistic Simulation Methods",
+   "chairs": [
+    "Jason Liu {Jason Liu Dblpahxgibjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LORAIN: a step closer to the PDES 'holy grail'",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lock-free pending event set management in time warp",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A case study in using massively parallel simulation for extreme-scale torus network codesign",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Traffic Simulation",
+   "chairs": [
+    "Wentong Cai {Wentong Cai Dblpidxdbhj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mesoscopic traffic simulation on CPU/GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sim-Tree: indexing moving objects in large-scale parallel microscopic traffic simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GPU-assisted hybrid network traffic model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Miscellaneous",
+   "chairs": [
+    "Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Modeling and simulation of data center networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A stream-based architecture for the management and on-line analysis of unbounded amounts of simulation data",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Applying modeling and simulation for development of embedded systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multi-Core",
+   "chairs": [
+    "Danhua Peng {Danhua Peng Dblpbfbxegac}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exploring many-core architecture design space for parallel discrete event simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transparent multi-core speculative parallelization of DES models with event and cross-state dependencies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synchronisation for dynamic load balancing of decentralised conservative distributed simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Simulation Methods",
+   "chairs": [
+    "Phil Wilsey {Philip A. Wilsey Dblpibxgceb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Accelerating parallel agent-based epidemiological simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-fidelity modeling & simulation methodology for simulation speed up",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards semantic model composition via experiments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Work-in-Progress",
+   "chairs": [
+    "Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Phold performance for distributed network simulation under conservative synchronization methods in ns-3",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Securing industrial control systems with a simulation-based verification system",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Time Management and Miscellaneous",
+   "chairs": [
+    "Paul Fishwick {Paul A. Fishwick Dblpccxccda}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Integrated simulation and emulation using adaptive time dilation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "TimeKeeper: a lightweight virtual time system for linux",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hierarchical resource management for enhancing performance of large-scale simulations on data centers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Miscellaneous II",
+   "chairs": [
+    "Zengxiang Li {Zengxiang Li Dblpjfxgibc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Power consumption of data distribution management for on-line simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Computing as model-based empirical science",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpccxccda": "22/2230",
+  "Dblpbdcxihdd": "132/8733",
+  "Dblpdixbged": "38/1643",
+  "Dblpajxidhj": "09/8379",
+  "Dblpbfxeacg": "15/4026",
+  "Dblpcaxgigc": "20/6862",
+  "Dblpahxgibjyb": "07/6819-1",
+  "Dblpidxdbhj": "83/3179",
+  "Dblpbfxcije": "15/2894",
+  "Dblpfxrichardmfujimoto": "f/RichardMFujimoto",
+  "Dblpbfbxegac": "151/4602",
+  "Dblpibxgceb": "81/6241",
+  "Dblpjfxgibc": "95/6812"
+ }
+}

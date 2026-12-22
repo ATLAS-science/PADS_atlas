@@ -1,0 +1,30 @@
+# PADS 1995
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Parallel and distributed simulation of free choice Petri nets | François Baccelli {François Baccelli Dblpbxfrancoisbaccelli}; Nathalie Furmento {Nathalie Furmento Dblpdcxejch}; Bruno Gaujal {Bruno Gaujal Dblpghxbbjh}
+An algorithm for speculative parallel execution of rendezvous-synchronized simulation | Bruno R. Preiss {Bruno R. Preiss Dblppxbrunorpreiss}
+Performance predictions for parallel diagonal-implicitly iterated Runge-Kutta methods | Thomas Rauber {Thomas Rauber Dblprxthomasrauber}; Gudula Rünger {Gudula Rünger Dblprxgudularunger}
+Memory management techniques for time warp on a distributed memory machine | Bruno R. Preiss {Bruno R. Preiss Dblppxbrunorpreiss}; Wayne M. Loucks {Wayne M. Loucks Dblpcbxgjif}
+The treatment of state in optimistic systems | David Bruce {David Bruce Dblpeexcejd}
+Comparative analysis of periodic state saving techniques in time warp simulators | Josef Fleischmann {Josef Fleischmann Dblpghxghab}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+On extending parallelism to serial simulators | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Philip Heidelberger {Philip Heidelberger Dblphxphilipheidelberger}
+SGTNE: semi-global time of the next event algorithm | Azzedine Boukerche {Azzedine Boukerche Dblpbxazzedineboukerche}; Carl Tropper {Carl Tropper Dblptxcarltropper}
+An improved cost function for static partitioning of parallel circuit simulations using a conservative synchronization protocol | Kevin L. Kapp {Kevin L. Kapp Dblpbbjxajji}; Thomas C. Hartrum {Thomas C. Hartrum Dblpffxfbcd}; Tom S. Wailes {Tom S. Wailes Dblpbfxeijd}
+A case study in simulating PCS networks using time warp | Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Yi-Bing Lin {Yi-Bing Lin Dblplxyibinglin}
+The ultimate bead counter: efficient massively parallel simulation of ballistic deposition | Boris D. Lubachevsky {Boris D. Lubachevsky Dblpfjxfbfg}; Vladimir Privman {Vladimir Privman Dblpdjxgcci}; Subhas C. Roy {Subhas C. Roy Dblpbcxgdcg}
+Parallel discrete-event simulation (PDES): a case study in design, development, and performance using SPEEDES | Frederick Wieland {Frederick Wieland Dblpjbxecge}; Eric L. Blair {Eric L. Blair Dblpijxdcbb}; Anthony E. Zukas {Anthony E. Zukas Dblphhxjca}
+Clustered time warp and logic simulation | Hervé Avril {Hervé Avril Dblpgixdiei}; Carl Tropper {Carl Tropper Dblptxcarltropper}
+Probabilistic adaptive direct optimism control in time warp | Alois Ferscha {Alois Ferscha Dblpfxaloisferscha}
+Super-criticality revisited | Sudhir Srinivasan {Sudhir Srinivasan Dblpjjxcfdb}; Paul F. Reynolds Jr. {Paul F. Reynolds Jr. Dblpfjxfgja}
+Global virtual time and distributed synchronization | Jeff S. Steinman {Jeff S. Steinman Dblphixeadc}; Craig A. Lee {Craig A. Lee Dblpijxcche}; Linda F. Wilson {Linda F. Wilson Dblpafxcega}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Buffer management in shared-memory time warp systems | Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Kiran S. Panesar {Kiran S. Panesar Dblpaixigf}
+Predicting the future: resource requirements and predictive optimism | Bradley L. Noble {Bradley L. Noble Dblpgjxbbcc}; Roger D. Chamberlain {Roger D. Chamberlain Dblpbcxcgjg}
+Empirical study of parallel trace-driven LRU cache simulators | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Eric Carr {Eric Carr Dblpbbjxaife}
+Parallel gate-level circuit simulation on shared memory architectures | Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}; Yuan Chen {Yuan Chen Dblpffxgjfi}; Vikas Jha {Vikas Jha Dblpiexdijc}; Nicki Sonpar {Nicki Sonpar Dblpbbjxajhg}
+Dynamic load balancing of a multi-cluster simulator on a network of workstations | Rolf Schlagenhaft {Rolf Schlagenhaft Dblpigxbbi}; Martin K. Ruhwandl {Martin K. Ruhwandl Dblpbbjxaide}; Christian Sporrer {Christian Sporrer Dblphexdhjh}; Herbert Bauer {Herbert Bauer Dblpdfxehhe}
+Partitioning for synchronous parallel simulation | Pavlos Konas {Pavlos Konas Dblpdjxbegj}; Pen-Chung Yew {Pen-Chung Yew Dblpyxpenchungyew}
+Effectiveness of global event queues in rollback reduction and load balancing | Sushil K. Prasad {Sushil K. Prasad Dblpgcxbhji}; Basem Naqib {Basem Naqib Dblpbbjxajbf}
+XTracker, a graphical tool for parallel simulations | Steve Bellenot {Steve Bellenot Dblpiexbdeg}; Li Duty {Li Duty Dblpbbjxaihf}
+Distributed simulation with locality | Tim Blanchard {Tim Blanchard Dblpgixbibh}; Tom Lake {Thomas W. Lake Dblpbgxbgdj}
+Prediction of memory consumption in conservative parallel simulation | Yung-Chang Wong {Yung-Chang Wong Dblpbjxeadi}; Shu-Yuen Hwang {Shu-Yuen Hwang Dblpfcxdaee}
+A fast asynchronous GVT algorithm for shared memory multiprocessor architectures | Zhonge Xiao {Zhonge Xiao Dblpgbxdfaa}; Fabian Gomes {Fabian Gomes Dblpjexcji}; Brian W. Unger {Brian W. Unger Dblpuxbrianunger}; John G. Cleary {John G. Cleary Dblpcxjohngcleary}

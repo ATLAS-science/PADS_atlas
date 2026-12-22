@@ -1,0 +1,57 @@
+# PADS 2022
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://sigsim.acm.org/conf/pads/2022 (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 24 papers of the proceedings placed in their sessions, 12 talks only in the programme, 1 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+Resource-Mediated Consensus Formation | Omar Malik {Omar Malik Dblpcfexehgg}; James Flamino {James Flamino Dblpcacxcegb}; Boleslaw K. Szymanski {Boleslaw K. Szymanski Dblpsxbkszymanski}
+@session Keynote 1 | Kalyan Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+@keynote Community Research Priorities for Next-Generation Scientific Computing and Parallel Discrete Event Simulation | Hal Finkel {Hal Finkel Dblpbcbxcbhf}
+@session Paper Session 1 | Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}
+Temporally synchronized emulation of devices with simulation of networks | Vignesh Babu {Vignesh Babu Dblpbhhxgfef}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Adaptive Partitioning for Distributed Multi-Agent Simulations | Daniel Glake {Daniel Glake Dblpcbaxibhf}; Florian Ocker {Florian Ocker Dblpcjixgaba}; Ulfia Lenfers {Ulfia A. Lenfers Dblpbjbxcchi}; Thomas Clemen {Thomas Clemen Dblpbidxicdj}
+@session TOMACS Session 1 | Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+@journal Modeling Resources to Simulate Business Process Reliability | Paolo Bocciarelli {Paolo Bocciarelli Dblpchxedfc}; Andrea D'Ambrogio {Andrea D'Ambrogio Dblpjfxfbdc}; Andrea Giglio {Andrea Giglio Dblpbedxahcd}; Emiliano Paglia {Emiliano Paglia Dblpjgxjbhb}
+@journal Reflective Nested Simulations Supporting Optimizations within Sequential Railway Traffic Simulators | Roman Divis {Roman Divis Dblpccfxagfh}; Antonín Kavicka {Antonín Kavicka Dblpbgbxgjca}
+@session Tutorial 1 | Kevin Jin {Dong Jin Dblpggxdgayd}
+@talk Tutorial: Introduction to SeQUeNCe, a Customizable Discrete-Event Simulator of Quantum Networks | Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}; Joaquin Chung {Joaquin Chung Dblpbcdxddef}; Alexander Kolar {Alexander Kolar Dblpcfhxhdbc}
+@session Ph.D. Colloquium Keynote | Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}
+@keynote Leveraging Discrete-event Simulations in Advanced Network and Storage Systems Co-Design | Misbah Mubarak {Misbah Mubarak Dblpdixbged}
+@session Ph.D. Colloquium 1 | Neil McGlohon {Neil McGlohon Dblpbfgxabhj}
+@poster Addressing White-box Modeling and Simulation Challenges in Parallel Computing | Ayesha Afzal {Ayesha Afzal Dblpccaxcdha}; Gerhard Wellein {Gerhard Wellein Dblpaaxdhba}; Georg Hager {Georg Hager Dblpidxgcac}
+@poster Explainable Artificial Intelligence: Requirements for Explainability | Gayane Grigoryan {Gayane Grigoryan Dblpiaxbajaj}
+@poster Data Assimilation of Opinion Dynamics Based on Particle Filter | Jiefan Zhu {Jiefan Zhu Dblpdccxjgef}; Wenjie Tang {Wenjie Tang Dblpihxhihj}; Haoming Zhang {Haoming Zhang Dblpbfixjbabyb}
+@poster Towards an Open Repository for Reproducible Performance Comparison of Parallel and Distributed Discrete-Event Simulators | Till Köster {Till Köster Dblpcaaxdadf}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}; Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}
+@session Keynote 2 | Kalyan Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+@keynote Modeling and Simulating Social Systems | Boleslaw K. Szymanski {Boleslaw K. Szymanski Dblpsxbkszymanski}
+@session Paper Session 2 | Till Köster {Till Köster Dblpcaaxdadf}
+A Data-Driven Approach for Pedestrian Intention Prediction in Large Public Places | Bo Zhang {Bo Zhang Dblpdgxccfjybbi}; Jinghui Zhong {Jinghui Zhong Dblpfgxeed}; Wentong Cai {Wentong Cai Dblpidxdbhj}
+Integrating I/O Time to Virtual Time System for High Fidelity Container-based Network Emulation | Gong Chen {Gong Chen Dblpejxeffdybb}; Zheng Hu {Zheng Hu Dblpaexbhcjyd}; Dong Jin {Dong Jin Dblpggxdgayd}
+@session Tutorial 2 | Peter Barnes {Peter D. Barnes Jr. Dblpbedxjdaa}
+@talk Tutorial: Introduction to the HELICS Co-Simulation Platform for Multi-System Modeling and Simulation | Trevor Hardy {Trevor Hardy Dblpbgaxjcde}; Dheepak Krishnamurthy {Dheepak Krishnamurthy Dblpbgexefjf}
+@session CPS Panel | Kalyan Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+@panel M&S for Industrial Cyber-Physical Systems | Juan Lopez Jr. {Juan Lopez Jr. Dblphbxiicd} [moderator]; Kenneth Carnes; Pini Huber; Donald Reising {Donald R. Reising Dblpafxhiib}
+@session Ph.D. Colloquium 2 | Neil McGlohon {Neil McGlohon Dblpbfgxabhj}
+@poster ACESO: A 3D Agent-Based Simulation of the Interaction Between Immune and Tumor Cells | Alexander R. Webber {Alexander R. Webber Dblpcfjxeaie}; Simon R. Phillpot {Simon R. Phillpot Dblpbgdxaijj}; Duy T. Nguyen {Duy T. Nguyen Dblpbfixdfae}; Eric O. McGhee {Eric O. McGhee Dblpdcdxaajb}; W. Gregory Sawyer {W. Gregory Sawyer Dblpbbixigji}; Paul D. Gader {Paul D. Gader Dblpggxeahh}
+@poster Effective simulation of on-demand mobility services | Grace O. Kagho {Grace O. Kagho Dblpcgfxhgaf}
+@poster Simulation of Entanglement Generation and Distribution - Towards Practical Quantum Networks | Allen Zang {Allen Zang Dblpdcdxabgb}
+@poster Comparing Different Event Set Management Strategies in Speculative PDES | Andrea Piccione {Andrea Piccione Dblpcebxiddf}
+@poster Formal Methods for Modeling and Simulation of Emergent Behavior in Complex Adaptive Systems | Daniel Foguelman {Daniel Foguelman Dblpbiaxihic}
+@poster Cyber-Physical Simulation Testbed for MadIoT Attack Detection and Mitigation | Gong Chen {Gong Chen Dblpejxeffdybb}; Yanfeng Qu {Yanfeng Qu Dblpchxchda}; Dong Jin {Dong Jin Dblpggxdgayd}
+@session Paper Session 3 | Dhananjai Rao {Dhananjai Madhava Rao Dblpjdxjecb}
+Hyperparameter Tunning in Simulation-based Optimization for Adaptive Digital-Twin Abstraction Control of Smart Manufacturing System | Moon Gi Seok {Moon Gi Seok Dblpajxjcib}; Wen Jun Tan {Wen Jun Tan Dblpbbhxgjih}; Boyi Su {Boyi Su Dblpcdfxeddj}; Wentong Cai {Wentong Cai Dblpidxdbhj}
+Evaluating Performance of Spintronics-Based Spiking Neural Network Chips using Parallel Discrete Event Simulation | Elkin Cruz-Camacho {Elkin Cruz-Camacho Dblpchixdaee}; Siyuan Qian {Siyuan Qian Dblpbidxeehi}; Ankit Shukla {Ankit Shukla Dblpcbixfhaiyc}; Neil McGlohon {Neil McGlohon Dblpbfgxabhj}; Shaloo Rakheja {Shaloo Rakheja Dblpfexjgbb}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}
+Spatial/Temporal Locality-based Load-sharing in Speculative Discrete Event Simulation on Multi-core Machines | Federica Montesano {Federica Montesano Dblpdccxjief}; Romolo Marotta {Romolo Marotta Dblpbcjxbcdi}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Speculative Distributed Simulation of Very Large Spiking Neural Networks | Adriano Pimpini {Adriano Pimpini Dblpdccxjjii}; Andrea Piccione {Andrea Piccione Dblpcebxiddf}; Bruno Ciciani {Bruno Ciciani Dblpcxbrunociciani}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}
+@session Invited Papers | Margaret Loper {Margaret L. Loper Dblpebxbgd}
+Applying AI Deep Learning to the DOD's big simulation and training projects | Roger Smith {Roger Smith Dblpgbxecai}
+Challenges in Simulating Communication Systems: State of the art and open challenges in simulating network and communications systems | Peter D. Barnes Jr. {Peter D. Barnes Jr. Dblpbedxjdaa}
+Applied Mathematics Challenge: Simulation of Power Electronics in Future Power Grid | Suman Debnath {Suman Debnath Dblpbggxiidb}; Phani R. V. Marthi {Phani R. V. Marthi Dblpcgfxfbfi}; Jongchan Choi {Jongchan Choi Dblpfaxejd}
+@session Tutorial 3 | Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}
+@talk Tutorial: Introduction to AIHWKIT, a Simulation Platform for Next Generation Analog AI Hardware Acceleration | Kaoutar El Maghraoui {Kaoutar El Maghraoui Dblpbjxcgfi}
+@session TOMACS Session 2 | Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+@journal ChunkedTejas: A Chunking-based Approach to Parallelizing a Trace-Driven Architectural Simulator | Rajshekar Kalayappan {Rajshekar Kalayappan Dblpbdexhcde}; Avantika Chhabra {Avantika Chhabra Dblpchbxfhbh}; Smruti R. Sarangi {Smruti R. Sarangi Dblpsxsmrutirsarangi}
+@journal Inhomogeneous CTMC Birth-and-Death Models Solved by Uniformization with Steady-State Detection | Maciej Rafal Burak {Maciej Rafal Burak Dblpbgbxjjgb}; Przemyslaw Korytkowski {Przemyslaw Korytkowski Dblpbaxbdeb}
+@journal A Language for Agent-based Discrete-event Modeling and Simulation of Linked Lives | Oliver Reinhardt {Oliver Reinhardt Dblpbhexjbbf}; Tom Warnke {Tom Warnke Dblpbgdxigag}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+@session Reproducibility Reports | 
+Reproducibility Report for the Paper: "Spatial/Temporal Locality-based Load-sharing in Speculative Discrete Event Simulation on Multi-core Machines" | Till Köster {Till Köster Dblpcaaxdadf}
+Reproducibility Report for the Paper: "Evaluating Performance of Spintronics-Based Spiking Neural Network Chips using Parallel Discrete Event Simulation" | Adriano Pimpini {Adriano Pimpini Dblpdccxjjii}
+Reproducibility Report for the Paper: "Speculative Distributed Simulation of Very Large Spiking Neural Networks" | Till Köster {Till Köster Dblpcaaxdadf}

@@ -1,0 +1,280 @@
+{
+ "year": 2020,
+ "source": "https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2020-Program.htm",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Simulations and Artificial Intelligence",
+   "chairs": [
+    "Piper Jackson {Piper J. Jackson Dblpgexigai}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Method for Robustness Optimization Using Generative Adversarial Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ABIDES: Towards High-Fidelity Multi-Agent Market Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Discrete Event Simulations",
+   "chairs": [
+    "Dhananjai Rao {Dhananjai Madhava Rao Dblpjdxjecb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Approximated Rollbacks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Demand-Driven PDES: Exploiting Locality in Simulation Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Inter-Processor-Interrupts for Virtual-Time Coordination in Speculative Parallel Discrete Event Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Simon Taylor {Simon J. E. Taylor Dblpeixgiei}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "System and Application Performance Modeling and Simulation in the AI Era",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Accelerating Simulations",
+   "chairs": [
+    "Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fast-Forwarding of Vehicle Clusters in Microscopic Traffic Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Discrete Simulations of the Spread of HIV-1 to Handle Billions of Cells on a Workstation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Runtime Abstraction-Level Conversion of Discrete-Event Wafer-fabrication Models for Simulation Acceleration",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Large-Scale and Energy-Efficient Computing",
+   "chairs": [
+    "Jason Liu {Jason Liu Dblpahxgibjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Autonomic Power Management in Speculative Simulation Runtime Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulation of Auction Mechanism Model for Energy-Efficient High Performance Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of Link Failure Resilience in Multirail Dragonfly-Class Networks through Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Agent-Based Models",
+   "chairs": [
+    "Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pedal to the Bare Metal: Road Traffic Simulation on FPGAs Using High-Level Synthesis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Direct Agent Interaction in Optimistic Distributed Multi-Agent-System Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Agent-Based Model of Crowd Evacuation: Combining Individual, Social and Technological Aspects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Probing the Performance of the Edinburgh Bike Sharing System using SSTL",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2 and Panel",
+   "chairs": [
+    "Philippe J. Giabbanelli {Philippe J. Giabbanelli Dblpaaxbagih}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "High Performance Simulations to Support Real-time COVID19 Response",
+     "authors": []
+    },
+    {
+     "kind": "panel",
+     "title": "How will the Coronavirus (SARS-CoV-2) Change Modeling & Simulation?",
+     "authors": [
+      "Paul Fishwick {Paul A. Fishwick Dblpccxccda} [moderator]",
+      "Madhav Marathe {Madhav V. Marathe Dblpfcxjjb}",
+      "David Fishwick",
+      "Nigel Gilbert {G. Nigel Gilbert Dblpgxgnigelgilbert}",
+      "Andreas Tolk {Andreas Tolk Dblptxatolk}",
+      "David Bell {David Bell Dblpjexdeag}",
+      "Navonil Mustafee {Navonil Mustafee Dblpaexdgdd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium",
+   "chairs": [
+    "Kevin Jin {Dong Jin Dblpggxdgayd}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote of the Ph.D. Colloquium",
+     "authors": [
+      "Adelinde Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "Simulations in Health Behavior Research and Interventions",
+     "authors": [
+      "Samvel Mkhitaryan {Samvel Mkhitaryan Dblpdahxfbdd}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "NorthCOVID-19: A Comprehensive Model for Thunder Bay Regional Health Sciences Centre, Ontario",
+     "authors": [
+      "Andrew Fisher {Andrew Fisher Dblpffxfjecyc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Investigating Cloud-Based Distributed Simulation for Large-Scale Systems",
+     "authors": [
+      "Nura Tijjani Abubakar {Nura Tijjani Abubakar Dblpcfixjfgg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Real-time Decision Making for Manufacturing Processes Using Deep Reinforcement Learning",
+     "authors": [
+      "Timo P. Gros {Timo P. Gros Dblpcghxaefd}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Network Models and Emulation",
+   "chairs": [
+    "Kishwar Ahmed {Kishwar Ahmed Dblpbedxahfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Partial Evaluation via Code Generation for Static Stochastic Reaction Network Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Precise Virtual Time Advancement for Network Emulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Simulation of Quantum Key Distribution Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reproducibility Reports",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: Approximated Rollbacks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: : Optimizing DiscreteSimulations of the Spread of HIV-1 to Handle Billions of Cells ona Workstation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: Probing the Performance of the Edinburgh Bike Sharing System using SSTL",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: Partial Evaluation via Code Generation for Static Stochastic Reaction Network Models",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpgexigai": "64/8608",
+  "Dblpjdxjecb": "93/9421",
+  "Dblpeixgiei": "48/6848",
+  "Dblpgaxfhhb": "60/5771",
+  "Dblpahxgibjyb": "07/6819-1",
+  "Dblpbfxcije": "15/2894",
+  "Dblpccxccda": "22/2230",
+  "Dblpfcxjjb": "52/991",
+  "Dblpgxgnigelgilbert": "g/GNigelGilbert",
+  "Dblptxatolk": "t/ATolk",
+  "Dblpjexdeag": "94/3406",
+  "Dblpaexdgdd": "04/3633",
+  "Dblpaaxbagih": "00/10687",
+  "Dblpuxadelindeuhrmacher": "u/AdelindeUhrmacher",
+  "Dblpdahxfbdd": "307/5133",
+  "Dblpffxfjecyc": "55/5942-2",
+  "Dblpcfixjfgg": "258/9566",
+  "Dblpcghxaefd": "267/0453",
+  "Dblpggxdgayd": "66/360-3",
+  "Dblpbedxahfe": "143/0754"
+ }
+}

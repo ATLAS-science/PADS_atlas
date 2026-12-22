@@ -1,0 +1,21 @@
+# PADS 2009
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+An Approach for Validation of Semantic Composability in Simulation Models | Claudia Szabo {Claudia Szabo Dblpbbxbdcf}; Yong Meng Teo {Yong Meng Teo Dblpchxdcia}
+Symbiotic Simulation Model Validation for Radiation Detection Applications | Heiko Aydt {Heiko Aydt Dblpagxficc}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Malcolm Yoke Hean Low {Yoke-Hean Low Dblplxmalcolmyokeheanlow}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}
+Causal Program Slicing | Ross Gore {Ross Gore Dblphaxdbff}; Paul F. Reynolds Jr. {Paul F. Reynolds Jr. Dblpfjxfgja}
+A Performance Evaluation of the Lightweight Time Warp Protocol in Optimistic Parallel Simulation of DEVS-Based Environmental Models | Qi Liu {Qi Liu Dblpjfxceegyj}; Gabriel A. Wainer {Gabriel A. Wainer Dblpwxgawainer}
+Scalable Time Warp on Blue Gene Supercomputers | David W. Bauer {David W. Bauer Dblpecxfcib}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Akintayo Holder {Akintayo Holder Dblpfexhdjd}
+Di-DyMeLoR: Logging only Dirty Chunks for Efficient Management of Dynamic Memory Based Optimistic Simulation Objects | Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Roberto Vitali {Roberto Vitali Dblpijxhdja}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Real-Time Security Exercises on a Realistic Interdomain Routing Experiment Platform | Yue Li {Yue Li Dblpgbxfaaybj}; Michael Liljenstam {Michael Liljenstam Dblphjxgcab}; Jason Liu {Jason Liu Dblpahxgibjyb}
+Modeling and Evaluation of Rescue Operations Using Mobile Communication Devices | Keisuke Nakata {Keisuke Nakata Dblpgcxhdjb}; Kumiko Maeda {Kumiko Maeda Dblpbgxbehe}; Takaaki Umedu {Takaaki Umedu Dblpbgxdeaf}; Akihito Hiromori {Akihito Hiromori Dblpbgxgddb}; Hirozumi Yamaguchi {Hirozumi Yamaguchi Dblpcgxibh}; Teruo Higashino {Teruo Higashino Dblphxteruohigashino}
+Modeling the Internet Routing Topology - In Less than 24h | Rolf Winter {Rolf Winter Dblpehxbaid}
+Parallelizing SystemC Kernel for Fast Hardware Simulation on SMP Machines | P. Ezudheen {P. Ezudheen Dblpiaxhdjc}; Priya Chandran {Priya Chandran Dblpcjxciej}; Joy Chandra {Joy Chandra Dblpbixhdjc}; Biju Puthur Simon {Biju Puthur Simon Dblpbjxhdjb}; Deepak Ravi {Deepak Ravi Dblpdaxhdjd}
+Hardware Supported Time Synchronization in Multi-core Architectures | Elizabeth Whitaker Lynch {Elizabeth Whitaker Lynch Dblpbjxhdjc}; George F. Riley {George F. Riley Dblpcaxgigc}
+GPU-based Real-Time Execution of Vehicular Mobility Models in Large-Scale Road Network Scenarios | Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}; Brandon G. Aaby {Brandon G. Aaby Dblpddxbejh}; Srikanth B. Yoginath {Srikanth B. Yoginath Dblpyxsrikanthbyoginath}; Sudip K. Seal {Sudip K. Seal Dblpdbxhdjb}
+An Efficient and Adaptive Mechanism for Parallel Simulation Replication | Roland Ewald {Roland Ewald Dblpdaxfaec}; Stefan Leye {Stefan Leye Dblpbcxejac}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+Using REST Web-Services Architecture for Distributed Simulation | Khaldoon Al-Zoubi {Khaldoon Al-Zoubi Dblpefxeghh}; Gabriel A. Wainer {Gabriel A. Wainer Dblpwxgawainer}
+On Determining How Many Computers to Use in Parallel VLSI Simulation | Qing Xu {Qing Xu Dblpjdxbjaiye}; Carl Tropper {Carl Tropper Dblptxcarltropper}
+Communication-Efficient Support for Spatial Filtering of State Updates in Distributed Virtual Environments | Xueyan Tang {Xueyan Tang Dblpcdxcega}; Wentong Cai {Wentong Cai Dblpidxdbhj}
+Efficient Zone Mapping Algorithms for Distributed Virtual Environments | Ta Nguyen Binh Duong {Ta Nguyen Binh Duong Dblphbxdcfg}; Suiping Zhou {Suiping Zhou Dblpccxcdid}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Xueyan Tang {Xueyan Tang Dblpcdxcega}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}
+Efficient Master/Worker Parallel Discrete Event Simulation | Alfred Park {Alfred Park Dblpdexbefb}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}

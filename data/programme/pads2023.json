@@ -1,0 +1,285 @@
+{
+ "year": 2023,
+ "source": "https://sigsim.acm.org/conf/pads/2023/",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Research Opportunities in Simulation and Artificial Intelligence (AI)",
+     "authors": [
+      "Kalyan Perumalla {Kalyan S. Perumalla Dblpbfxeacg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Simulation Methodology",
+   "chairs": [
+    "Steffen Strassburger {Steffen Strassburger Dblpecxbgbe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Zero Lookahead? Zero Problem. The Window Racer Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Discrete-Event, Aggregating, and Relational Control Interfaces for Traffic Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Simulation",
+   "chairs": [
+    "Jason Liu {Jason Liu Dblpahxgibjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Workload Interference Prevention with Intelligent Routing and Flexible Job Placement on Dragonfly",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancing Fidelity of P4-Based Network Emulation with a Lightweight Virtual Time System",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium",
+   "chairs": [
+    "Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards a Performance-Aware Partitioning Algorithm for Cloud-Based Microscopic Vehicle Traffic Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Execution for Domain Specific Languages: Comparing Two Approaches for Demography and Cellular Biology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Autonomous Agent for Beyond Visual Range Air Combat: A Deep Reinforcement Learning Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Storage System Trace Characterization, Compression, and Synthesis using Machine Learning - An Extended Abstract",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Combining Power Simulation and Programmable Network Emulation for Smart Grid Security Application Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "DeepSim: A Transformer Based Model For Fast Simulation And Exploring Computer System Design Space",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploring Machine Learning Models with Spatial-Temporal Information for Interconnect Network Traffic Forecasting",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Study of Simulating Heterogeneous Workloads on Large-scale Interconnect Network",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards accessible Parallel Discrete Event Simulation of Spiking Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cyber-Physical System Simulation",
+   "chairs": [
+    "Zhiling Lan {Zhiling Lan Dblpahxcaah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Equipment-centric Data-driven Reliability Assessment of Complex Manufacturing Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Model Generation and Data Assimilation Framework for Cyber-Physical Production Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorial",
+   "chairs": [
+    "Kevin Jin {Dong Jin Dblpggxdgayd}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Introduction to SeQUeNCe, a Customizable Discrete-Event Simulator of Quantum Networks",
+     "authors": [
+      "Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}",
+      "Alexander Kolar {Alexander Kolar Dblpcfhxhdbc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Simulation from Theory to Practice",
+   "chairs": [
+    "Georgios Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hybrid Speculative Synchronisation for Parallel Discrete Event Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "From Explainable AI to Explainable Simulation: Using Machine Learning and XAI to understand System Robustness",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effective Access to the Committed Global State in Speculative Parallel Discrete Event Simulation on Multi-core Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SymBChainSim: A Novel Simulation Tool for Dynamic and Adaptive Blockchain Management and its Trilemma Tradeoff",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Best of TOMACS",
+   "chairs": [
+    "Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "A General Framework to Simulate Diffusions with Discontinuous Coefficients and Local Times",
+     "authors": [
+      "Kailin Ding {Kailin Ding Dblpchexgegg}",
+      "Zhenyu Cui {Zhenyu Cui Dblpjgxiedh}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Simulating the Impact of Dynamic Rerouting on Metropolitan-Scale Traffic Systems",
+     "authors": [
+      "Cy P. Chan {Cy P. Chan Dblpfaxhagc}",
+      "Anu Kuncheria {Anu Kuncheria Dblpcjbxcgbc}",
+      "Jane MacFarlane {Jane MacFarlane Dblphgxbhii}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Virtual Time III: Unification of Conservative and Optimistic Synchronization",
+     "authors": [
+      "David R. Jefferson {David R. Jefferson Dblpcbxffhj}",
+      "Peter D. Barnes Jr. {Peter D. Barnes Jr. Dblpbedxjdaa}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Short Papers",
+   "chairs": [
+    "Hui Lin {Hui Lin Dblplxhuilinf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hybrid PDES Simulation of HPC Networks Using Zombie Packets",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Machine Learning for Interconnect Network Traffic Forecasting: Investigation and Exploitation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HELICSAuto: Automating the Development of Cyber-Physical Co-Simulation Framework for Smart Grids",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning to Calibrate Hybrid Hyperparameters: a Study on Traffic Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reproducibility Reports",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Hybrid PDES Simulation of HPC Networks Using Zombie Packets\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Workload Interference Prevention with Intelligent Routing and Flexible Job Placement on Dragonfly\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Hybrid Speculative Synchronisation for Parallel Discrete Event Simulation\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RCR Report of \"Zero Lookahead? Zero Problem. The Window Racer Algorithm\"",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbfxeacg": "15/4026",
+  "Dblpgaxfhhb": "60/5771",
+  "Dblpecxbgbe": "42/1614",
+  "Dblpahxgibjyb": "07/6819-1",
+  "Dblpbfxcije": "15/2894",
+  "Dblpahxcaah": "07/2007",
+  "Dblpjdxhfg": "93/756",
+  "Dblpcfhxhdbc": "257/7312",
+  "Dblpggxdgayd": "66/360-3",
+  "Dblpfbxhfbeyb": "51/7514-1",
+  "Dblpchexgegg": "274/6466",
+  "Dblpjgxiedh": "96/8437",
+  "Dblpfaxhagc": "50/7062",
+  "Dblpcjbxcgbc": "291/2612",
+  "Dblphgxbhii": "76/1788",
+  "Dblpcbxffhj": "21/5579",
+  "Dblpbedxjdaa": "143/9300",
+  "Dblpbhxiehc": "17/8472",
+  "Dblplxhuilinf": "l/HuiLin5"
+ }
+}

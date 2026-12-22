@@ -1,0 +1,47 @@
+# PADS 2021
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2021-Program.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 17 papers of the proceedings placed in their sessions, 13 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Machine Learning and Simulation | Nathalie Japkowicz {Nathalie Japkowicz Dblpjxnjapkowicz}
+Data-driven Microscopic Traffic Modelling and Simulation using Dynamic LSTM | Htet Naing {Htet Naing Dblpcjixgece}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Nan Hu {Nan Hu Dblpcfxdeeeybb}; Tiantian Wu {Tiantian Wu Dblpbidxfbch}; Liang Yu {Liang Yu Dblpcixbeddyf}
+Comparing Implementations of Cellular Automata as Images: A Novel Approach to Verification by Combining Image Processing and Machine Learning | Maciej K. Wozniak {Maciej K. Wozniak Dblpbegxbbffyb}; Philippe J. Giabbanelli {Philippe J. Giabbanelli Dblpaaxbagih}
+Differentiable Agent-Based Simulation for Gradient-Guided Simulation-Based Optimization | Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}
+@session Agent-Based Models | Derek Groen {Derek Groen Dblpejxcbdf}
+Multi-Agent Systems and Digital Twins for Smarter Cities | Thomas Clemen {Thomas Clemen Dblpbidxicdj}; Nima Ahmady-Moghaddam {Nima Ahmady-Moghaddam Dblpcjixfgce}; Ulfia A. Lenfers {Ulfia A. Lenfers Dblpbjbxcchi}; Florian Ocker {Florian Ocker Dblpcjixgaba}; Daniel Osterholz {Daniel Osterholz Dblpcjixfjfe}; Jonathan Ströbele {Jonathan Ströbele Dblpcjixfhii}; Daniel Glake {Daniel Glake Dblpcbaxibhf}
+Causality and Consistency of State Update Schemes in Synchronous Agent-based Simulations | Wen Jun Tan {Wen Jun Tan Dblpbbhxgjih}; Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}; David Eckhoff {David Eckhoff Dblpecxjifb}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Alois C. Knoll {Alois C. Knoll Dblpkxaloisknoll}
+When the Wisdom of Crowd is Able to Overturn an Unpopular Norm? Lessons Learned from an Agent-Based Simulation | Kashif Zia {Kashif Zia Dblpjcxbhec}; Umar Farooq {Umar Farooq Dblpgixbhchyh}; Alois Ferscha {Alois Ferscha Dblpfxaloisferscha}
+@session Keynote 1 | Saikou Diallo {Saikou Y. Diallo Dblpihxddac}
+@keynote Music, Biology, and Math: An Evolutionary Play in the Ecological Theater | Jon C. Cline {Jon C. Cline Dblpcjixgfai}
+@session Ph.D. Colloquium: Parallel Computing | Hamdi Kavak {Hamdi Kavak Dblpbfbxagjd}
+@poster Threading Event Scheduling in Discrete Event Simulations | Brandon Waddell {Brandon Waddell Dblpcfixjhbj}; Jim Leathrum {James Leathrum Dblpaaxbabcj}
+@poster Towards Parallel DEVS Simulation Executions on Heterogeneous Platforms | Guillermo Trabes {Guillermo G. Trabes Dblpcfexdddf}; Veronica Gil Costa {Veronica Gil-Costa Dblpijxggcd}; Gabriel Wainer {Gabriel A. Wainer Dblpwxgawainer}
+@poster Integrating I/O Time to Virtual Time System for High Fidelity Container-Based Network Emulation | Gong Chen {Gong Chen Dblpejxeffdybb}; Dong Jin {Dong Jin Dblpggxdgayd}
+@session Ph.D. Colloquium: Agent-Based Modeling | Hamdi Kavak {Hamdi Kavak Dblpbfbxagjd}
+@poster Simulating Urban Shrinkage in Detroit via Agent-Based Modeling | Na Jiang {Na Jiang Dblpjbxifhi}; Andrew Crooks {Andrew T. Crooks Dblpbccxfbah}; Wenjing Wang; Yichun Xie {Yichun Xie Dblpiixcdhf}
+@poster BEAUT: An Explainable Deep Learning Model for Agent-Based Populations with Poor Data | Andrew Fisher {Andrew Fisher Dblpffxfjecyc}; Bart Gajderowicz {Bart Gajderowicz Dblpaexhbig}; Eric Latimer {Eric Latimer Dblpbdexjfja}; Tim Aubry {Tim Aubry Dblpdccxehej}; Vijay Mago {Vijay Kumar Mago Dblpgbxgdj}
+@poster Explainable models with feature selection and cooperative game theory | Gayane Grigoryan {Gayane Grigoryan Dblpiaxbajaj}; Andrew Collins {Andrew J. Collins Dblpbcaxifaf}
+@poster Computational Modeling of the Social Complexity in Göbekli Tepe | Niloofar Bagheri-Jebelli
+@session Ph.D. Colloquium: Advanced Techniques in Modeling & Simulation | Hamdi Kavak {Hamdi Kavak Dblpbfbxagjd}
+@poster 5G New Radio Wireless Channel Sounding using Machine Learning | Ben Earle {Ben Earle Dblpcecxjfie}; Ala'A Al-Habashna {Ala'a Al-Habashna Dblpbexijgi}; Gabriel Wainer {Gabriel A. Wainer Dblpwxgawainer}
+@poster Epistemology and Ontology using Experimental Frames | Talal Qamar; Gabriel Wainer {Gabriel A. Wainer Dblpwxgawainer}
+@poster Natural Language Understanding in Support of Semi-Automatic Model Development | David Shuttleworth {David Shuttleworth Dblpbjbxcchf}; Jose Padilla {Jose J. Padilla Dblpfdxijeb}
+@poster Increasing speed and granularity of product-based scenario development through Fuzzy Cognitive system modeling and Machine Learning | Christopher Davis {Christopher W. H. Davis Dblpcfixjchc}
+@session Breakfast with the Editor 1 | Philippe J. Giabbanelli {Philippe J. Giabbanelli Dblpaaxbagih}
+@invited Breakfast with the editor 1 | Anthony Chang
+@session Breakfast with the Editor 2 | Krzysztof J. Rechowicz {Krzysztof J. Rechowicz Dblpihxbagbf}
+@invited Breakfast with the editor 2 | Navonil Mustafee {Navonil Mustafee Dblpaexdgdd}
+@session Advances in Simulation Execution | Dhananjai Rao {Dhananjai Madhava Rao Dblpjdxjecb}
+Speculative Parallel Execution for Local Timestepping | Maximilian H. Bremer {Maximilian H. Bremer Dblpcdfxheif}; John Bachan {John Bachan Dblpbfhxdijd}; Cy P. Chan {Cy P. Chan Dblpfaxhagc}; Clint Dawson {Clint Dawson Dblpdfxdeif}
+Load-Aware Dynamic Time Synchronization in Parallel Discrete Event Simulation | Ali Eker {Ali Eker Dblpcddxafig}; Yehia Arafa {Yehia Arafa Dblpccdxbghh}; Abdel-Hameed A. Badawy {Abdel-Hameed A. Badawy Dblpigxghdh}; Nandakishore Santhi {Nandakishore Santhi Dblpdjxcec}; Stephan J. Eidenbenz {Stephan J. Eidenbenz Dblpfexfjcj}; Dmitry Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}
+A Parallel Hierarchical Sort-based Interest Matching Algorithm | Wenjie Tang {Wenjie Tang Dblpihxhihj}; Yiping Yao {Yiping Yao Dblpdgxfeeh}; Feng Zhu {Feng Zhu Dblphbxchjbyj}; Bin Chen {Bin Chen Dblpccxffcdyd}; Wentong Cai {Wentong Cai Dblpidxdbhj}
+@session Distributed Environments | Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}
+An IoT-oriented Multiple Data Replicas Placement Strategy in Hybrid Fog-Cloud Environment | Noura Ben Salah {Noura Ben Salah Dblpcahxbcae}; Narjès Bellamine Ben Saoud {Narjès Bellamine Ben Saoud Dblpeaxjegh}
+Hot Area Targeting Dead Reckoning for Distributed Virtual Environments | Youfu Chen {Youfu Chen Dblpbhfxfecf}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Elvis S. Liu {Elvis S. Liu Dblpefxbida}
+@session Keynote 2 | Andreas Tolk {Andreas Tolk Dblptxatolk}
+@keynote The Digital Patient and the Digital Neighborhood: Implications for Modeling and Simulation in Healthcare | C. Donald Combs {C. Donald Combs Dblpedxjjhj}
+@session Discrete Event Simulations | Rhys Goldstein {Rhys Goldstein Dblpiixehbh}
+DEVS-based Evaluation of UAVs-based Target-search Strategies in Realistically-modeled Missions | Juan Bautista Bordón-Ruiz {Juan Bautista Bordón-Ruiz Dblpcjixfjgi}; Eva Besada-Portas {Eva Besada-Portas Dblphaxbiij}; José Luis Risco-Martín {José Luis Risco-Martín Dblprxjoseluisriscomartin}; José Antonio López Orozco {José Antonio López Orozco Dblpjhxeejg}
+High-Performance PDES on Manycore Clusters | Barry Williams {Barry Williams Dblpcaaxdbad}; Ali Eker {Ali Eker Dblpcddxafig}; Kenneth Chiu {Kenneth Chiu Dblpgfxecdi}; Dmitry Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}
+COSIDIA: An Approach for Real-Time Parallel Discrete Event Simulations Tailored for Wireless Networks | Christina Obermaier {Christina Obermaier Dblpcaexdjfc}; Raphael Riebl {Raphael Riebl Dblpbghxebba}; Christian Facchi {Christian Facchi Dblpajxgifi}; Ali H. Al-Bayatti {Ali H. Al-Bayatti Dblpbgxhhbj}; Sarmad Ullah Khan {Sarmad Ullah Khan Dblpjixbafdc}
+@session Reproducibility Reports | 
+Reproducibility Report for the Paper: "Differentiable Agent-Based Simulation for Gradient-Guided Simulation-Based Optimization" | Emilio Incerto {Emilio Incerto Dblpbgixdbdh}; Matteo Principe {Matteo Principe Dblpcbjxfdja}

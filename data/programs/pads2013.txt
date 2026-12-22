@@ -1,0 +1,80 @@
+# PADS 2013
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2013-Program.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 43 papers of the proceedings placed in their sessions, 14 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the chairs of two sessions differ in the proceedings (Distributed Simulation: George Riley; Logistics: Richard Fujimoto); the programme of the conference is followed here
+@session Ph.D. Colloquium | 
+@keynote Keynote of the Ph.D. Colloquium | Gabriel A. Wainer {Gabriel A. Wainer Dblpwxgawainer}
+@poster A Forthcoming Useful Tool: Enhancing Understanding of Models through Analysis | Kara Olson {Kara A. Olson Dblpffxbage}; Michael Overstreet {C. Michael Overstreet Dblpoxcmichaeloverstreet}
+@poster Capacity Planning Methodology for Web Search Engines | Alonso Inostrosa Psijas {Alonso Inostrosa-Psijas Dblpabxbbeih}; Veronica Gil-Costa {Veronica Gil-Costa Dblpijxggcd}; Mauricio Marin {Mauricio Marín Dblpedxbeda}
+@poster Parallel simulation of large population dynamics | Cristina Montañola-Sales {Cristina Montañola-Sales Dblpbfixfcii}; Josep Casanovas-Garcia {Josep Casanovas Dblpifxbcjf}; Jose Maria Cela-Espín {José María Cela Dblpibxhcca}; Adriana Kaplan-Marcusán {Adriana Kaplan-Marcusán Dblpbijxgddj}; Stephan Onggo {Bhakti S. S. Onggo Dblpeexbih}
+@poster Using DEVS models to define fluid based uTP model | Damian Vicino {Damián Vicino Dblpbfbxdcjb}; Olivier Dalle {Olivier Dalle Dblpdhxgjii}; Gabriel Wainer {Gabriel A. Wainer Dblpwxgawainer}
+@poster Parallelization and GPU-Acceleration for FEM Simulations of High Velocity Impacts | Arash Ramezani {Arash Ramezani Dblpbijxbcgb}; Daniel Huber; Hendrik Rothe {Hendrik Rothe Dblpcfxgdch}
+@poster Integrating Building Information Modeling, Remote DEVS Simulation and 3D Visualization | Sixuan Wang {Sixuan Wang Dblpbcexgahi}; Gabriel Wainer {Gabriel A. Wainer Dblpwxgawainer}
+@poster A Method for the Distributed Simulation of Cyber-Physical Systems | Dylan Pfeifer {Dylan Pfeifer Dblpahxbadej}; Andreas Gerstlauer {Andreas Gerstlauer Dblpjgxcjfb}; Jonathan Valvano {Jonathan Valvano Dblpbdixahfc}
+@poster Event-flow stability demonstration for a hybrid GPU-CPU scheduling in large scale network | Bilel Ben Romdhanne {Bilel Ben Romdhanne Dblpbedxjdae}; Navid Nikaein {Navid Nikaein Dblphjxi}
+@poster Validation for Campaign-Level Simulations | John Young
+@poster DEVS-based Modeling of Coordinated Multipoint Techniques for LTE-Advanced | Misagh Tavanpour {Misagh Tavanpour Dblpgaxidhi}; Gabriel Wainer {Gabriel A. Wainer Dblpwxgawainer}; Gary Boudreau {Gary Boudreau Dblpacxbabaa}; Ronald Casselman {Ronald Casselman Dblpbdexjfii}
+@session Keynote | 
+@keynote Keynote | Pierre L'Ecuyer {Pierre L'Ecuyer Dblpigxjie}
+@session Automated Simulation Methods | Qi Liu
+Semi-automatic extraction of software skeletons for benchmarking large-scale parallel applications | Matthew J. Sottile {Matthew J. Sottile Dblpjcxeajh}; Amruth Rudraiah Dakshinamurthy {Amruth Rudraiah Dakshinamurthy Dblpadxjhai}; Gilbert Hendry {Gilbert Hendry Dblpdexhjdj}; Damian Dechev {Damian Dechev Dblpfcxgcic}
+A generic adaptive simulation algorithm for component-based simulation systems | Tobias Helms {Tobias Helms Dblpbcexgacg}; Roland Ewald {Roland Ewald Dblpdaxfaec}; Stefan Rybacki {Stefan Rybacki Dblpcdxijeb}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+Supporting robust system analysis with the test matrix tool framework | Edward Clarkson {Edward Clarkson Dblpcfxjie}; Jennifer Hurt {Jennifer Hurt Dblpbfbxefji}; Jason Zutty {Jason Zutty Dblpbfbxegai}; Christopher Skeels {Christopher Skeels Dblpggxbdbi}; Brian Parise {Brian Parise Dblpfjxjdhj}; Greg Rohling {Greg Rohling Dblpgdxegfg}
+@session Heterogeneous Parallel Simulation | Jason Liu {Jason Liu Dblpahxgibjyb}
+Can PDES scale in environments with heterogeneous delays? | Jingjing Wang {Jingjing Wang Dblpgcxcgdb}; Ketan Bahulkar {Ketan Bahulkar Dblpedxjcib}; Dmitry Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}; Nael B. Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}
+Hybrid scheduling for event-driven simulation over heterogeneous computers | Bilel Ben Romdhanne {Bilel Ben Romdhanne Dblpbedxjdae}; Mohamed Said Mosli Bouksiaa {Mohamed Said Mosli Bouksiaa Dblpbccxdjgd}; Navid Nikaein {Navid Nikaein Dblphjxi}; Christian Bonnet {Christian Bonnet Dblpjdxefga}
+GPU accelerated three-stage execution model for event-parallel simulation | Xiaosong Li {Xiaosong Li Dblpfdxegj}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}
+@session Networking and Communication | Philip Wilsey {Philip A. Wilsey Dblpibxgceb}
+Modeling communication software execution for accurate simulation of distributed systems | Stein Kristiansen {Stein Kristiansen Dblpiaxbejd}; Thomas Plagemann {Thomas Plagemann Dblppxtplagemann}; Vera Goebel {Vera Goebel Dblpgxveragoebel}
+Leveraging symbiotic relationship between simulation and emulation for scalable network experimentation | Miguel A. Erazo {Miguel A. Erazo Dblpifxbbage}; Jason Liu {Jason Liu Dblpahxgibjyb}
+Parallel simulation of software defined networks | Dong (Kevin) Jin {Dong (Kevin) Jin Dblpbbixiabc}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+@session Parallel Simulation in Multicore Architectures | Wentong Cai {Wentong Cai Dblpidxdbhj}
+Event pool structures for PDES on many-core Beowulf clusters | Tom Dickman {Tom Dickman Dblpbfbxegbf}; Sounak Gupta {Sounak Gupta Dblpaexhehj}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+Interference resilient PDES on multi-core systems: towards proportional slowdown | Jingjing Wang {Jingjing Wang Dblpgcxcgdb}; Nael B. Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}; Dmitry Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}
+Optimizing parallel simulation of multicore systems using domain-specific knowledge | Jun Wang {Jun Wang Dblpbcfxibijyhh}; Zhenjiang Dong {Zhenjiang Dong Dblpbeaxjfab}; Sudhakar Yalamanchili {Sudhakar Yalamanchili Dblpbexfcda}; George F. Riley {George F. Riley Dblpcaxgigc}
+@session Activity Management | Yiping Yao {Yiping Yao Dblpdgxfeeh}
+Hierarchical interest management for distributed virtual environments | Ke Pan {Ke Pan Dblpjfxfcfh}; Xueyan Tang {Xueyan Tang Dblpcdxcega}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Suiping Zhou {Suiping Zhou Dblpccxcdid}; Hanying Zheng {Hanying Zheng Dblpbcexghicyb}
+Bayesian-based scenario generation method for human activities | Yunsick Sung {Yunsick Sung Dblpccxhgfc}; Abdelsalam Helal {Abdelsalam Helal Dblphxahelal}; Jaewoong Lee {Jaewoong Lee Dblpidxigbb}; Kyungeun Cho {Kyungeun Cho Dblpicxecfh}
+Modeling and simulation of crowd using cellular discrete event systems theory | Ronnie Farrell {Ronnie Farrell Dblpbfbxegbc}; Mohammad Moallemi {Mohammad Moallemi Dblpcaxjig}; Sixuan Wang {Sixuan Wang Dblpbcexgahi}; Wang Xiang {Wang Xiang Dblpeexeiaf}; Gabriel A. Wainer {Gabriel A. Wainer Dblpwxgawainer}
+@session Parallel Simulation Algorithms | Chris Carothers {Christopher D. Carothers Dblpgaxfhhb}
+Parallel stepwise stochastic simulation: harnessing GPUs to explore possible futures states of a chromosome folding model thanks to the possible futures algorithm (PFA) | Jonathan Passerat-Palmbach {Jonathan Passerat-Palmbach Dblphaxbbcah}; Jonathan Caux {Jonathan Caux Dblpdjxjiaf}; Yannick Le Pennec {Yannick Le Pennec Dblpbfbxegba}; Romain Reuillon {Romain Reuillon Dblpaaxggbg}; Ivan Junier {Ivan Junier Dblpeexffcc}; François Képès {François Képès Dblpfexeddc}; David R. C. Hill {David R. C. Hill Dblpfbxcbdh}
+On the parallel simulation of scale-free networks | Robert S. Pienta {Robert S. Pienta Dblpbbhxhada}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Approximate parallel simulation of web search engines | Mauricio Marín {Mauricio Marín Dblpedxbeda}; Veronica Gil-Costa {Veronica Gil-Costa Dblpijxggcd}; Carolina Bonacic {Carolina Bonacic Dblpgcxffdj}; Roberto Solar {Roberto Solar Dblpejxffc}
+@session Invited Talk | 
+@invited Invited talk | Aran Hegarty
+@session Distributed Simulation | Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Empirical evaluation of conservative and optimistic discrete event execution on cloud and VM platforms | Srikanth B. Yoginath {Srikanth B. Yoginath Dblpyxsrikanthbyoginath}; Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+Accelerating optimistic HLA-based simulations in virtual execution environments | Zengxiang Li {Zengxiang Li Dblpjfxgibc}; Xiaorong Li {Xiaorong Li Dblpbdxdfhi}; Ta Nguyen Binh Duong {Ta Nguyen Binh Duong Dblphbxdcfg}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}
+Towards performance evaluation of conservative distributed discrete-event network simulations using second-order simulation | Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}; Hannes Hartenstein {Hannes Hartenstein Dblpcfxcbbc}
+@session Theoretical Aspects and Emergent Behavior | Gabriel Wainer {Gabriel A. Wainer Dblpwxgawainer}
+Formalization of emergence in multi-agent systems | Yong Meng Teo {Yong Meng Teo Dblpchxdcia}; Ba Linh Luong {Ba Linh Luong Dblpbfbxegag}; Claudia Szabo {Claudia Szabo Dblpbbxbdcf}
+Post-mortem analysis of emergent behavior in complex simulation models | Claudia Szabo {Claudia Szabo Dblpbbxbdcf}; Yong Meng Teo {Yong Meng Teo Dblpchxdcia}
+Simulation-based verification of hybrid automata stochastic logic formulas for stochastic symmetric nets | Elvio Gilberto Amparore {Elvio Gilberto Amparore Dblphaxigbb}; Benoît Barbot {Benoît Barbot Dblphgxjcji}; Marco Beccuti {Marco Beccuti Dblpjixeceb}; Susanna Donatelli {Susanna Donatelli Dblpdxsdonatelli}; Giuliana Franceschinis {Giuliana Franceschinis Dblpfxgfranceschinis}
+@session Hardware-in-the-loop Simulation | Kalyan Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+A time management optimization framework for large-scale distributed hardware-in-the-loop simulation | Wei Dong {Wei Dong Dblpjcxheiybc}
+Dynamic resolution in distributed cyber-physical system simulation | Dylan Pfeifer {Dylan Pfeifer Dblpahxbadej}; Andreas Gerstlauer {Andreas Gerstlauer Dblpjgxcjfb}; Jonathan Valvano {Jonathan Valvano Dblpbdixahfc}
+CoAP-mediated hybrid simulation and visualisation environment for specknets | Diana Alexandra Crisan {Diana Alexandra Crisan Dblpbfbxegbb}; Ion Emilian Radoi {Ion Emilian Radoi Dblpbfbxegbg}; D. K. Arvind {D. K. Arvind Dblpiaxbghj}
+@session Work-in-Progress 1: Theoretical Aspects | Olivier Michel {Olivier Michel Dblpfexccjayb}
+Topological computation of activity regions | Martin Potier {Martin Potier Dblpbfbxegbi}; Antoine Spicher {Antoine Spicher Dblpbexdaha}; Olivier Michel {Olivier Michel Dblpfexccjayb}
+Software test automation using DEVSimPy environment | Laurent Capocchi {Laurent Capocchi Dblpahxedde}; Jean François Santucci {Jean François Santucci Dblpfaxgdhd}; Timothée Ville {Timothée Ville Dblpbfbxegbe}
+Discrete event design patterns | Maâmar El-Amine Hamri {Maâmar El-Amine Hamri Dblpehxdeia}; Rabah Messouci {Rabah Messouci Dblpijxcffi}; Claudia S. Frydman {Claudia S. Frydman Dblpaexcgf}
+@session Work-in-Progress 2: Parallel Simulation | Jean-François Santucci {Jean François Santucci Dblpfaxgdhd}
+A flexible simulation framework for multicore schedulers: work in progress paper | Alex A. Aravind {Alex A. Aravind Dblpeixbchb}; Viswanathan Manickam {Viswanathan Manickam Dblpeaxbajib}
+TerraME HPA: parallel simulation of multi-agent systems over SMPs | Saulo Cabral Silva {Saulo Cabral Silva Dblpbfbxegab}; Tiago G. S. Carneiro {Tiago G. S. Carneiro Dblpahxeggc}; Joubert de Castro Lima {Joubert de Castro Lima Dblplxjdclima}; Rodrigo Reis Pereira {Rodrigo Reis Pereira Dblpbfbxegcc}
+An expansion-aided synchronous conservative time management algorithm on GPU | Wenjie Tang {Wenjie Tang Dblpihxhihj}; Yiping Yao {Yiping Yao Dblpdgxfeeh}; Feng Zhu {Feng Zhu Dblphbxchjbyj}
+@session Applications: Logistics and Optimistic PDES | George Riley {George F. Riley Dblpcaxgigc}
+A marine traffic simulation system for hub ports | Shell-Ying Huang {Shell-Ying Huang Dblpgbxdbbj}; Wen Jing Hsu {Wen Jing Hsu Dblpbcexgbaj}; Hui Fang {Hui Fang Dblpadxcfbb}; Tiancheng Song {Tiancheng Song Dblpdhxgcej}
+Reducing simulation costs of embedded simulation in yard crane dispatching in container terminals | Shell-Ying Huang {Shell-Ying Huang Dblpgbxdbbj}; Xi Guo {Xi Guo Dblpdexdcbbyc}
+Consistent and efficient output-streams management in optimistic simulation platforms | Francesco Antonacci {Francesco Antonacci Dblpddxdgbi}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Warp speed: executing time warp on 1, 966, 080 cores | Peter D. Barnes Jr. {Peter D. Barnes Jr. Dblpbedxjdaa}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; David R. Jefferson {David R. Jefferson Dblpcbxffhj}; Justin M. LaPre {Justin M. LaPre Dblpfgxgjcc}
+@session Work-in-Progress 3: Agent-based Simulation | Alex Aravind {Alex A. Aravind Dblpeixbchb}
+A context-driven approach to scalable human activity simulation | Jaewoong Lee {Jaewoong Lee Dblpidxigbb}; Abdelsalam Helal {Abdelsalam Helal Dblphxahelal}; Yunsick Sung {Yunsick Sung Dblpccxhgfc}; Kyungeun Cho {Kyungeun Cho Dblpicxecfh}
+Data assimilation in agent based simulation of smart environment | Minghao Wang {Minghao Wang Dblpdixjgjh}; Xiaolin Hu {Xiaolin Hu Dblpgaxgaciyc}
+@session Work-in-Progress 4: Distributed Simulation | Kevin Jin {Dong Jin Dblpggxdgayd}
+Designing computational steering facilities for distributed agent based simulations | Gennaro Cordasco {Gennaro Cordasco Dblpcgxeabj}; Rosario De Chiara {Rosario De Chiara Dblphaxghif}; Francesco Raia {Francesco Raia Dblpbbixbifh}; Vittorio Scarano {Vittorio Scarano Dblpdcxgggi}; Carmine Spagnuolo {Carmine Spagnuolo Dblphbxbbbee}; Luca Vicidomini {Luca Vicidomini Dblpbeexceha}
+Research and application on ontology-based layered cloud simulation service description framework | Tan Li {Tan Li Dblpjdxjchjyd}; Xudong Chai {Xudong Chai Dblpjexdjhd}; Baocun Hou {Baocun Hou Dblpgcxbcgh}; Bohu Li {Bohu Li Dblpddxdaei}
+Supporting end-to-end internet QoS for DDS-based large-scale distributed simulation | Akram Hakiri {Akram Hakiri Dblpdhxidjg}; Pascal Berthou {Pascal Berthou Dblpiaxfejb}; Slim Abdellatif {Slim Abdellatif Dblpjexbaca}; Michel Diaz {Michel Diaz Dblpdfxejdf}; Thierry Gayraud {Thierry Gayraud Dblpeixfceh}
+@session Grand Challenges Panel | 
+Grand challenges in modeling and simulation: expanding our horizons | Simon J. E. Taylor {Simon J. E. Taylor Dblpeixgiei}; Osman Balci {Osman Balci Dblpcdxdif}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Margaret L. Loper {Margaret L. Loper Dblpebxbgd}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; George F. Riley {George F. Riley Dblpcaxgigc}
+@panel Grand Challenges Panel | Simon J. E. Taylor {Simon J. E. Taylor Dblpeixgiei} [moderator]; Osman Balci {Osman Balci Dblpcdxdif}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Margaret L. Loper {Margaret L. Loper Dblpebxbgd}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; George Riley {George F. Riley Dblpcaxgigc}

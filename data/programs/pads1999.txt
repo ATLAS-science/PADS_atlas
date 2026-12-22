@@ -1,0 +1,27 @@
+# PADS 1999
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: http://www.thesimguy.com/epcv.pdf (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 1 papers of the proceedings placed in their sessions, 0 talks only in the programme, 20 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   only the keynote is known; the list of sessions is not found yet
+Path Lookahead: A Data Flow view of PDES Models | Richard A. Meyer {Richard A. Meyer Dblpijxgahf}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}
+Scheduling Critical Channels in Conservative Parallel Discrete Event Simulation | Xiao Zhonge {Zhonge Xiao Dblpgbxdfaa}; Brian W. Unger {Brian W. Unger Dblpuxbrianunger}; Rob Simmonds {Rob Simmonds Dblpdbxcdec}; John G. Cleary {John G. Cleary Dblpcxjohngcleary}
+Case Study: Parallelizing a Sequential Simulation Model | Lokesh Bajaj {Lokesh Bajaj Dblpdixjec}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}; Richard A. Meyer {Richard A. Meyer Dblpijxgahf}
+On Event Ordering in Parallel Discrete Event Simulation | Robert Rönngren {Robert Rönngren Dblpjexhfi}; Michael Liljenstam {Michael Liljenstam Dblphjxgcab}
+Exploiting Temporal Uncertainty in Parallel and Distributed Simulations | Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+GVT and Scheduling in Space Time Memory Based Techniques | Alessandro Fabbri {Alessandro Fabbri Dblpjaxbiac}
+The High Level Architecture and Beyond: Technology Challenges | Judith S. Dahmann {Judith S. Dahmann Dblpahxgjgg}
+Experience in Retrofiting a Large Sequential Ada Simulator to Two Versions of Time Warp | Ray Smith {Ray Smith Dblpeexffjd}; Randal Andress {Randal Andress Dblpcdxgehb}; George M. Parsons {George M. Parsons Dblpeaxcjah}
+An Auto-Adaptive Dead Reckoning Algorithm for Distributed Interactive Simulation | Wentong Cai {Wentong Cai Dblpidxdbhj}; Francis B. S. Lee {Francis B. S. Lee Dblpjbxejc}; L. Chen {L. Chen Dblpjdxghij}
+Shock Resistant Time Warp | Alois Ferscha {Alois Ferscha Dblpfxaloisferscha}; James Johnson {James Johnson Dblpeaxbiji}
+On Learning Algorithms and Balancing Loads in Time Warp | Myongsu Choe {Myongsu Choe Dblpbcxcccc}; Carl Tropper {Carl Tropper Dblptxcarltropper}
+Combining Periodic and Probabilistic Checkpointing in Optimistic Simulation | Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Fast-Software-Checkpointing in Optimistic Simulation: Embedding State Saving into the Event Routine Instructions | Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Efficient Optimistic Parallel Simulations Using Reverse Computation | Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Optimism: Not Just for Event Execution Anymore | Christopher H. Young {Christopher H. Young Dblpffxbhe}; Radharamanan Radhakrishnan {Radharamanan Radhakrishnan Dblpbhxfgif}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+Performance Prediction Tools for Parallel Discrete-Event Simulation | Chu-Cheow Lim {Chu-Cheow Lim Dblpjhxehje}; Yoke-Hean Low {Yoke-Hean Low Dblplxmalcolmyokeheanlow}; Boon-Ping Gan {Boon-Ping Gan Dblpcaxeeca}; Sanjay Jain {Sanjay Jain Dblpjxsanjayjaind}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Wen-Jing Hsu {Wen-Jing Hsu Dblpcgxeifa}; Shell-Ying Huang {Shell-Ying Huang Dblpgbxdbbj}
+Performance Prediction of a Parallel Simulator | Jason Liu {Jason Liu Dblpahxgibjyb}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Brian J. Premore {Brian J. Premore Dblpchxbjff}; Anna L. Poplawski {Anna L. Poplawski Dblpigxgci}
+Exploiting Model Independence for Parallel PCS Network Simulation | Azzedine Boukerche {Azzedine Boukerche Dblpbxazzedineboukerche}; Sajal K. Das {Sajal K. Das Dblpdxsajalkdas}; Alessandro Fabbri {Alessandro Fabbri Dblpjaxbiac}; Oktay Yildiz {Oktay Yildiz Dblpibxeeej}
+Time Warp Simulation on Clumps | Girindra D. Sharma {Girindra D. Sharma Dblpefxdgjb}; Radharamanan Radhakrishnan {Radharamanan Radhakrishnan Dblpbhxfgif}; Umesh Kumar V. Rajasekaran {Umesh Kumar V. Rajasekaran Dblpgbxbij}; Nael B. Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+Active Virtual Network Management Protocol | Stephen F. Bush {Stephen F. Bush Dblpbxstephenfbush}
+@session Keynote | 
+@keynote Beyond Speedup: PADS, the HLA and Web-based Simulation | Ernest H. Page {Ernest H. Page Dblpbixdgaa}

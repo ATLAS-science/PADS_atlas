@@ -1,0 +1,36 @@
+# PADS 2008
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://dblp.org/db/conf/pads/ (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 1 papers of the proceedings placed in their sessions, 0 talks only in the programme, 29 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   only the keynote printed in the proceedings is known; the sessions are not found yet
+Time Jails: A Hybrid Approach to Scalable Network Emulation | Andreas Grau {Andreas Grau Dblpagxefab}; Steffen Maier {Steffen Maier Dblpadxgjgb}; Klaus Herrmann {Klaus Herrmann Dblpdexfiyb}; Kurt Rothermel {Kurt Rothermel Dblprxkurtrothermel}
+Adaptive Model Update Algorithms for Remote Network Emulation | Yan Gu {Yan Gu Dblpgbxcacjye}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Toward Scalable Routing Experiments with Real-Time Network Simulation | Yue Li {Yue Li Dblpgbxfaaybj}; Jason Liu {Jason Liu Dblpahxgibjyb}; Raju Rangaswami {Raju Rangaswami Dblpbdxejhh}
+Parallel Vehicular Traffic Simulation using Reverse Computation-based Optimistic Execution | Srikanth B. Yoginath {Srikanth B. Yoginath Dblpyxsrikanthbyoginath}; Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+Modelling and Simulation of Pedestrian Behaviours | Wee Lit Koh {Wee Lit Koh Dblpbfxhdjd}; Lin Lin {Lin Lin Dblpaaxddgb}; Suiping Zhou {Suiping Zhou Dblpccxcdid}
+Parallel and Distributed Spatial Simulation of Chemical Reactions | Matthias Jeschke {Matthias Jeschke Dblpfaxcij}; Alfred Park {Alfred Park Dblpdexbefb}; Roland Ewald {Roland Ewald Dblpdaxfaec}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+Secure Referee Selection for Fair and Responsive Peer-to-Peer Gaming | Steven Daniel Webb {Steven Daniel Webb Dblpicxdjjb}; Sieteng Soh {Sieteng Soh Dblpcaxebib}; Jerry L. Trahan {Jerry L. Trahan Dblpbexjh}
+Stochastic Process Models for Packet/Analytic-Based Network Simulations | Robert G. Cole {Robert G. Cole Dblphbxbjcd}; George F. Riley {George F. Riley Dblpcaxgigc}; Derya Cansever {Derya Cansever Dblpagxhdjc}; William Yurcik {William Yurcik Dblpyxwilliamyurcik}
+Performance Analysis of Real Traffic Carried with Encrypted Cover Flows | Nabil Schear {Nabil Schear Dblpajxbgfi}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+An Algorithm Selection Approach for Simulation Systems | Roland Ewald {Roland Ewald Dblpdaxfaec}; Jan Himmelspach {Jan Himmelspach Dblpbhxdbab}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+Interval Branching | Patrick Peschlow {Patrick Peschlow Dblpdcxdhhg}; Peter Martini {Peter Martini Dblpmxpmartini}; Jason Liu {Jason Liu Dblpahxgibjyb}
+Symbiotic Simulation Systems: An Extended Definition Motivated by Symbiosis in Biology | Heiko Aydt {Heiko Aydt Dblpagxficc}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Malcolm Yoke Hean Low {Yoke-Hean Low Dblplxmalcolmyokeheanlow}
+Evaluating the Performance of Real Time Videoconferencing in Ad Hoc Networks Through Emulation | Jorge Hortelano {Jorge Hortelano Dblpacxchd}; Juan-Carlos Cano {Juan-Carlos Cano Dblpadxgjh}; Carlos Miguel Tavares Calafate {Carlos Miguel Tavares Calafate Dblpjdxcjbc}; Pietro Manzoni {Pietro Manzoni Dblpccxcjgh}
+Scalable versus Accurate Physical Layer Modeling in Wireless Network Simulations | Elyes Ben Hamida {Elyes Ben Hamida Dblpdexbbch}; Guillaume Chelius {Guillaume Chelius Dblpjbxfga}; Jean-Marie Gorce {Jean-Marie Gorce Dblpgjxbbjd}
+Hybrid Testbed Enabling Run-Time Operations for Wireless Applications | Kumiko Maeda {Kumiko Maeda Dblpbgxbehe}; Keisuke Nakata {Keisuke Nakata Dblpgcxhdjb}; Takaaki Umedu {Takaaki Umedu Dblpbgxdeaf}; Hirozumi Yamaguchi {Hirozumi Yamaguchi Dblpcgxibh}; Keiichi Yasumoto {Keiichi Yasumoto Dblpggxccff}; Teruo Higashino {Teruo Higashino Dblphxteruohigashino}
+@poster Federated Agent Based Modeling and Simulation: an Approach for Complex Critical Systems Analysis | Emiliano Casalicchio {Emiliano Casalicchio Dblpbaxcedi}; Emanuele Galli {Emanuele Galli Dblpjbxcbbb}
+@poster Parallel and Distributed Simulation of Coalition Structure Generation in Cooperative Multi-agent Systems | Gabriele D'Angelo {Gabriele D'Angelo Dblpjcxbcdh}; Giovanni Rossi {Giovanni Rossi Dblpbixdhcc}
+@poster A Formal Definition of Dynamic Structure Hybrid Simulation Model | Fernando J. Barros {Fernando J. Barros Dblpicxdgbi}
+@poster A Dynamic Publish-Subscribe Network for Distributed Simulation | Patrick Crowley {Patrick Crowley Dblpjcxgjdj}
+@poster Managing Computational Complexity of Large-Scale Traffic Micro-Simulations | Tom Holvoet {Tom Holvoet Dblpbfxghhb}; Rutger Claes {Rutger Claes Dblpbhxhdjc}
+@poster A Parallel Simulator for Quantum Fault Tolerance in the Presence of Correlated Errors | Dan C. Marinescu {Dan C. Marinescu Dblpmxdancristianmarinescu}; Gabriela M. Marinescu {Gabriela M. Marinescu Dblpifxdgji}
+@poster Clarifying Interoperability: The SISO CSPI PDG Standard for Commercial Off-The-Shelf Simulation Package Interoperability Reference Models | Simon J. E. Taylor {Simon J. E. Taylor Dblpeixgiei}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Steffen Straßburger {Steffen Strassburger Dblpecxbgbe}
+@poster Efficient Execution on GPUs of Field-Based Vehicular Mobility Models | Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+A Comparison of Interest Manager Mechanisms for Agent-Based Simulations Using a Time Warp Executive | Tianhao He {Tianhao He Dblpjixbich}; Maria Hybinette {Maria Hybinette Dblphxmariahybinette}
+DyMeLoR: Dynamic Memory Logger and Restorer Library for Optimistic Simulation Objects with Generic Memory Layout | Roberto Toccaceli {Roberto Toccaceli Dblpgexhdjd}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+An Agent-Based Environment for Simulation Model Composition | Farshad Moradi {Farshad Moradi Dblpgexffjg}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}; Imran Mahmood {Imran Mahmood Dblpeixhdjc}
+Advancing the Layered Approach to Agent-Based Crowd Simulation | Bikramjit Banerjee {Bikramjit Banerjee Dblpbixggje}; Ahmed Abukmail {Ahmed Abukmail Dblpbbxgaaj}; Landon Kraemer {Landon Kraemer Dblpdgxhdjb}
+Micro-Synchronization in Conservative Parallel Network Simulation | Siming Lin {Siming Lin Dblpgaxedij}; Xueqi Cheng {Xueqi Cheng Dblpeexjbcyb}; Jianming Lv {Jianming Lv Dblpfbxdadg}
+A Hybrid HLA Time Management Algorithm Based on Both Conditional and Unconditional Information | Ke Pan {Ke Pan Dblpjfxfcfh}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Zengxiang Li {Zengxiang Li Dblpjfxgibc}
+@session Keynote | 
+@keynote Mobility Models for Wireless Networks: Challenges, Pitfalls, and Successes | Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}

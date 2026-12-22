@@ -1,0 +1,52 @@
+# PADS 2016
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2016-Program.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 29 papers of the proceedings placed in their sessions, 7 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the chairs of the sessions come from the proceedings (Crossref); the members of the panel "Challenges and Opportunities in Modeling and Simulation" are not named in the programme
+@session Ph.D. Colloquium | 
+@keynote Early Career Experiences | Kevin Jin {Dong Jin Dblpggxdgayd}
+@poster An Efficient Multi-Agent Scheduling Approach for Parallel Simulation Under Resource Constraints | Do Gyun Kim
+@poster Providing a GPU Virtualization Mechanism for Network Simulation in ns-3 with DCE | Jared Ivey {Jared S. Ivey Dblpbfbxegbh}
+@poster Cerberus: A Three-Phase Based Burst Buffering Aware Scheduler for High Performance Computing | Jiaqi Yan {Jiaqi Yan Dblphjxiaeb}
+@poster Contract-Based Emergency and Economic Demand Response Participation of Multi-Tenant Colocation Data Center | Kishwar Ahmed {Kishwar Ahmed Dblpbedxahfe}
+@poster Intelligent Realtime 3D Simulations | Patrick Lange {Patrick Lange Dblpbfjxhcjf}
+@poster Modeling and Designing a Self-Healing PMU Network | Christopher Hannon {Christopher Hannon Dblpbiaxbihf}
+@session Keynote 1 | Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+@keynote InfoSymbioticSystems/DDDAS and Large-Scale Dynamic Data and Large-Scale Big Computing for Smart Systems | Frederica Darema {Frederica Darema Dblpgfxfcbd}
+@session DDDAS | Kevin Jin {Dong Jin Dblpggxdgayd}
+An Adaptive Road Traffic Regulation with Simulation and Internet of Things | Shanthini Rajendran {Shanthini Rajendran Dblpbiaxbiib}; Suresh Rathnaraj Chelladurai {Suresh Rathnaraj Chelladurai Dblpbiaxbihi}; Alex Aravind {Alex A. Aravind Dblpeixbchb}
+Data-Driven Vehicle Trajectory Prediction | Philip Pecher {Philip Pecher Dblpbeixgdac}; Michael Hunter {Michael Hunter Dblpejxbaec}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+@session Data and Knowledge Discovery for Simulation | Shanthini Rajendran {Shanthini Rajendran Dblpbiaxbiib}
+GraphPool: A High Performance Data Management For 3D Simulations | Patrick Lange {Patrick Lange Dblpbfjxhcjf}; René Weller {René Weller Dblpdcxhgjg}; Gabriel Zachmann {Gabriel Zachmann Dblpzxgabrielzachmann}
+Knowledge Discovery for Pareto Based Multiobjective Optimization in Simulation | Patrick Lange {Patrick Lange Dblpbfjxhcjf}; René Weller {René Weller Dblpdcxhgjg}; Gabriel Zachmann {Gabriel Zachmann Dblpzxgabrielzachmann}
+Coupling Simulation with Machine Learning: A Hybrid Approach for Elderly Discharge Planning | Mahmoud Elbattah {Mahmoud Elbattah Dblpbggxejhg}; Owen Molloy {Owen Molloy Dblpigxfgjg}
+@session Crowd and Agent Models | Patrick Lange {Patrick Lange Dblpbfjxhcjf}
+Granular Time Warp Objects | Nazzareno Marziale {Nazzareno Marziale Dblpbiaxbijh}; Francesco Nobilia {Francesco Nobilia Dblpbiaxbijj}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Online Data Extraction for Large-Scale Agent-Based Simulations | Daniel Zehe {Daniel Zehe Dblpbdgxedec}; Vaisagh Viswanathan {Vaisagh Viswanathan Dblpeixjjjc}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Alois C. Knoll {Alois C. Knoll Dblpkxaloisknoll}
+A Simulator for Distributed Cache Managementin Friend-to-Friend Networks | Keynan Pratt {Keynan Pratt Dblpbiaxbiig}; Carey Williamson {Carey L. Williamson Dblpgfxcjgg}
+Agent-based Simulation Modeling of Low Fertility Trap Hypothesis | Jeongsik Kim {Jeongsik Kim Dblpbfhxadch}; Kasin Ransikarbum {Kasin Ransikarbum Dblpbiaxbiia}; Namhun Kim {Namhun Kim Dblpbixigjbyb}; Euihyun Paik {Euihyun Paik Dblpbcaxjedg}
+@session Keynote 2 | Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}
+@keynote The Future of Parallel Discrete Event Simulation | David Jefferson {David Jefferson Dblpfixfbgd}
+@session Parallel Simulation 1 | David Nicol {David M. Nicol Dblpnxdavidmnicol}
+A Role-dependent Data-driven Approach for High Density Crowd Behavior Modeling | Mingbi Zhao {Mingbi Zhao Dblpbdjxidcc}; Jinghui Zhong {Jinghui Zhong Dblpfgxeed}; Wentong Cai {Wentong Cai Dblpidxdbhj}
+Towards PDES in a Message-Driven Paradigm: A Preliminary Case Study Using Charm++ | Eric Mikida {Eric Mikida Dblpbfhxcigg}; Nikhil Jain {Nikhil Jain Dblpeexccid}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}; Elsa Gonsiorowski {Elsa Gonsiorowski Dblpbbjxbgaj}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Peter D. Barnes Jr. {Peter D. Barnes Jr. Dblpbedxjdaa}; David R. Jefferson {David R. Jefferson Dblpcbxffhj}
+Automatic Generation of Reversible C++ Code and Its Performance in a Scalable Kinetic Monte-Carlo Application | Markus Schordan {Markus Schordan Dblpgjxdcbc}; Tomas Oppelstrup {Tomas Oppelstrup Dblpehxjheh}; David R. Jefferson {David R. Jefferson Dblpcbxffhj}; Peter D. Barnes Jr. {Peter D. Barnes Jr. Dblpbedxjdaa}; Daniel J. Quinlan {Daniel J. Quinlan Dblpbdxcbhg}
+Development and Experimentation of PDES-based Analytic Simulation | Yiping Yao {Yiping Yao Dblpdgxfeeh}; Dong Meng {Dong Meng Dblpbhfxfegc}; Qingjun Qu {Qingjun Qu Dblpbbjxbacd}; Jin Li {Jin Li Dblpeixbajh}; Zhiwen Jiang {Zhiwen Jiang Dblpbbjxaifg}
+SPOCK: Exact Parallel Kinetic Monte-Carlo on 1.5 Million Tasks | Tomas Oppelstrup {Tomas Oppelstrup Dblpehxjheh}; David R. Jefferson {David R. Jefferson Dblpcbxffhj}; Vasily V. Bulatov {Vasily V. Bulatov Dblpgfxjheb}; Luis A. Zepeda-Ruiz {Luis A. Zepeda-Ruiz Dblpbiaxbijg}
+@session M&S of Software Defined Networks | Peter Barnes {Peter D. Barnes Jr. Dblpbedxjdaa}
+DSSnet: A Smart Grid Modeling Platform Combining Electrical Power Distribution System Simulation and Software Defined Networking Emulation | Christopher Hannon {Christopher Hannon Dblpbiaxbihf}; Jiaqi Yan {Jiaqi Yan Dblphjxiaeb}; Dong Jin {Dong Jin Dblpggxdga}
+Efficient Monte Carlo Evaluation of SDN Resiliency | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Rakesh Kumar {Rakesh Kumar Dblpjixedhbyc}
+Comparing a Scalable SDN Simulation Framework Built on ns-3 and DCE with Existing SDN Simulators and Emulators | Jared S. Ivey {Jared S. Ivey Dblpbfbxegbh}; Hemin Yang {Hemin Yang Dblpbdhxabeg}; Chuanji Zhang {Chuanji Zhang Dblpbhgxfibg}; George F. Riley {George F. Riley Dblpcaxgigc}
+@session Parallel Simulation 2 | George Riley {George F. Riley Dblpcaxgigc}
+Some Properties of Events Executed in Discrete-Event Simulation Models | Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+An Integrated Interconnection Network Model for Large-Scale Performance Prediction | Kishwar Ahmed {Kishwar Ahmed Dblpbedxahfe}; Mohammad Obaida {Mohammad Abu Obaida Dblpbiaxbijb}; Jason Liu {Jason Liu Dblpahxgibjyb}; Stephan J. Eidenbenz {Stephan J. Eidenbenz Dblpfexfjcj}; Nandakishore Santhi {Nandakishore Santhi Dblpdjxcec}; Guillaume Chapuis {Guillaume Chapuis Dblpbbgxhagi}
+Modeling a Million-Node Slim Fly Network Using Parallel Discrete-Event Simulation | Noah Wolfe {Noah Wolfe Dblpbgbxgghe}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Misbah Mubarak {Misbah Mubarak Dblpdixbged}; Robert B. Ross {Robert B. Ross Dblprxrbross}; Philip H. Carns {Philip H. Carns Dblphexcbdb}
+@session M&S Areas and Applications 1 | Philip Wilsey {Philip A. Wilsey Dblpibxgceb}
+Profiling Energy Consumption in Distributed Simulations | Aradhya Biswas {Aradhya Biswas Dblpbgdxigdb}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+A Case Study in Using Discrete-Event Simulation to Improve the Scalability of MG-RAST | Caitlin Ross {Caitlin J. Ross Dblpbiaxbiid}; Misbah Mubarak {Misbah Mubarak Dblpdixbged}; John Jenkins {John Jenkins Dblpefxcijd}; Philip H. Carns {Philip H. Carns Dblphexcbdb}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Robert B. Ross {Robert B. Ross Dblprxrbross}; Wei Tang {Wei Tang Dblpfixbiheyb}; Wolfgang Gerlach {Wolfgang Gerlach Dblpjcxdehg}; Folker Meyer {Folker Meyer Dblpecxgfgj}
+Automated Memoization for Parameter Studies Implemented in Impure Languages | Mirko Stoffers {Mirko Stoffers Dblpgdxbbagc}; Daniel Schemmel {Daniel Schemmel Dblpbbjxajhf}; Oscar Soria Dustmann {Oscar Soria Dustmann Dblpijxijbj}; Klaus Wehrle {Klaus Wehrle Dblpwxklauswehrle}
+@session M&S Areas and Applications 2 | Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}
+NeMo: A Massively Parallel Discrete-Event Simulation Model for Neuromorphic Architectures | Mark Plagge {Mark Plagge Dblpbdcxdijf}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Elsa Gonsiorowski {Elsa Gonsiorowski Dblpbbjxbgaj}
+Using DEv-PROMELA for Modelling and Verification of Software | Aznam Yacoub {Aznam Yacoub Dblpbgcxdbeg}; Maâmar El-Amine Hamri {Maâmar El-Amine Hamri Dblpehxdeia}; Claudia S. Frydman {Claudia S. Frydman Dblpaexcgf}
+Extended Driving Simulator for Evaluation of Cooperative Intelligent Transport Systems | Maytheewat Aramrattana {Maytheewat Aramrattana Dblpbghxddcc}; Tony Larsson {Tony Larsson Dblpdaxdfei}; Jonas Jansson {Jonas Jansson Dblpbixcahd}; Arne Nåbo {Arne Nåbo Dblpbcbxbbba}
+Toward Scalable Whole-Cell Modeling of Human Cells | Arthur P. Goldberg {Arthur P. Goldberg Dblpfbxcjec}; Yin Hoon Chew {Yin Hoon Chew Dblpbiaxbijd}; Jonathan R. Karr {Jonathan R. Karr Dblpaaxeiag}

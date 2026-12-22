@@ -1,0 +1,31 @@
+# PADS 2007
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://dblp.org/db/conf/pads/ (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 1 papers of the proceedings placed in their sessions, 0 talks only in the programme, 24 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   only the keynote printed in the proceedings is known; the sessions are not found yet
+Smallpox over San Diego: Joint Real-Time Federations of Distributed Simulations and Simulation Users under a Common Scenario | John M. Linebarger {John M. Linebarger Dblpbdxehgd}; Michael E. Goldsby {Michael E. Goldsby Dblpbjxcgch}; Daniel Fellig {Daniel Fellig Dblphcxfdj}; Marilyn F. Hawley {Marilyn F. Hawley Dblpihxgddi}; Patrick C. Moore {Patrick C. Moore Dblpafxecfi}; Timothy J. Sa {Timothy J. Sa Dblpcfxgeca}
+Ad Hoc Distributed Simulations | Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Michael Hunter {Michael Hunter Dblpejxbaec}; Jason Sirichoke {Jason Sirichoke Dblpbbxcbbf}; Mahesh Palekar {Mahesh Palekar Dblpdbxbegi}; Hoe Kyoung Kim {Hoe Kyoung Kim Dblpbfxccdh}; Wonho Suh {Wonho Suh Dblpjjxbche}
+A Second Order Accurate Adams-Bashforth Type Discrete Event Integration Scheme | James J. Nutaro {James J. Nutaro Dblpejxcffb}
+Comparing Synchronous and Asynchronous Variable Step Size Explicit ODE Solvers: A Simulation Study | Fernando J. Barros {Fernando J. Barros Dblpicxdgbi}
+Stability of Asynchronous Variational Integrators | William Fong {William Fong Dblpjgxcjfj}; Eric Darve {Eric Darve Dblpddxgccb}; Adrian Lew {Adrian Lew Dblpaaxeadd}
+A Generic Pattern for Modifying Traditional PDE Solvers to Exploit Heterogeneity in Asynchronous Behavior | Rajanikanth Jammalamadaka {Rajanikanth Jammalamadaka Dblphcxechh}; Bernard P. Zeigler {Bernard P. Zeigler Dblpzxbernardpzeigler}
+Adaptive Support of Range Queries via Push-Pull Algorithms | Rob Minson {Rob Minson Dblpicxcjbj}; Georgios Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}
+The Multi-Agent Data Collection in HLA-Based Simulation System | Hengjie Song {Hengjie Song Dblpgfxgfh}; Zhiqi Shen {Zhiqi Shen Dblpadxbffeyb}; Chunyan Miao {Chunyan Miao Dblpmxchunyanmiao}; Ah-Hwee Tan {Ah-Hwee Tan Dblpdixdgeb}; Guopeng Zhao {Guopeng Zhao Dblpiixgdg}
+An Efficient Sort-Based DDM Matching Algorithm for HLA Applications with a Large Spatial Environment | Ke Pan {Ke Pan Dblpjfxfcfh}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Zengxiang Li {Zengxiang Li Dblpjfxgibc}
+Asynchronous Event-Driven Particle Algorithms | Aleksandar Donev {Aleksandar Donev Dblpbhxcegh}
+Formal Validation of Asynchronous Interaction-Agents Algorithms for Reaction-Diffusion Problems | Pascal Redou {Pascal Redou Dblpbcxbabi}; Sébastien Kerdélo {Sébastien Kerdélo Dblpcgxdijf}; Gireg Desmeulles {Gireg Desmeulles Dblpdjxeaa}; Jean François Abgrall {Jean François Abgrall Dblpjexgecb}; Vincent Rodin {Vincent Rodin Dblpaixcdcf}; Jacques Tisseau {Jacques Tisseau Dblpcbxcedj}
+Macro-Micro Economic System Simulation | Bhakti S. S. Onggo {Bhakti S. S. Onggo Dblpeexbih}; K. Kusano {K. Kusano Dblpdixbdih}; Tetsuya Sato {Tetsuya Sato Dblpedxfceg}
+Explanation Exploration: Exploring Emergent Behavior | Ross Gore {Ross Gore Dblphaxdbff}; Paul F. Reynolds Jr. {Paul F. Reynolds Jr. Dblpfjxfgja}; Lingjia Tang {Lingjia Tang Dblpdfxbege}; David C. Brogan {David C. Brogan Dblpbxdavidcbrogan}
+Modeling and Simulations of TCP MANET Worms | Mohamed Abdelhafez {Mohamed Abdelhafez Dblphfxcfjd}; George F. Riley {George F. Riley Dblpcaxgigc}; Robert G. Cole {Robert G. Cole Dblphbxbjcd}; Nam Phamdo {Nam Phamdo Dblpeixgafa}
+GPU-Accelerated Evaluation Platform for High Fidelity Network Modeling | Zhiguo Xu {Zhiguo Xu Dblpjjxfjgj}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}
+Parallel Simulation of Hybrid Network Traffic Models | Jason Liu {Jason Liu Dblpahxgibjyb}
+An Abstract Internet Topology Model for Simulating Peer-to-Peer Content Distribution | Ryan LaFortune {Ryan LaFortune Dblpacxdbi}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; William D. Smith {William D. Smith Dblpbdxfejg}; Michael J. Hartman {Michael J. Hartman Dblphbxgiig}
+Local Time Warp: An Implementation and Performance Analysis | Hassan Rajaei {Hassan Rajaei Dblpcbxgfbf}
+An Approach for Incorporating Rollback through Perfectly Reversible Computation in a Stream Simulator | David W. Bauer {David W. Bauer Dblpecxfcib}; Ernest H. Page {Ernest H. Page Dblpbixdgaa}
+Using Reversible Computation Techniques in a Parallel Optimistic Simulation of a Multi-Processor Computing System | Andriy Naborskyy {Andriy Naborskyy Dblpahxcjj}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+SimBA: A Discrete Event Simulator for Performance Prediction of Volunteer Computing Projects | Michela Taufer {Michela Taufer Dblpfcxeade}; Andre Kerstens {Andre Kerstens Dblpdbxgeeb}; Trilce Estrada {Trilce Estrada Dblpcaxgchc}; David A. Flores {David A. Flores Dblpfgxbcgi}; Patricia J. Teller {Patricia J. Teller Dblpadxbjjh}
+A Federated Simulation Environment for Hybrid Systems | Saurabh Gayen {Saurabh Gayen Dblpabxcjig}; Eric J. Tyson {Eric J. Tyson Dblpbdxffhi}; Mark A. Franklin {Mark A. Franklin Dblpehxdbhh}; Roger D. Chamberlain {Roger D. Chamberlain Dblpbcxcgjg}
+A Design-Driven Partitioning Algorithm for Distributed Verilog Simulation | Lijun Li {Lijun Li Dblpbhxcdfh}; Carl Tropper {Carl Tropper Dblptxcarltropper}
+A Flexible Dynamic Partitioning Algorithm for Optimistic Distributed Simulation | Patrick Peschlow {Patrick Peschlow Dblpdcxdhhg}; Tobias Honecker {Tobias Honecker Dblpafxcfeb}; Peter Martini {Peter Martini Dblpmxpmartini}
+@session Keynote | 
+@keynote A Look at the Future of Networked and Mobile Entertainment | Michael Zyda {Michael Zyda Dblpzxmichaelzyda}

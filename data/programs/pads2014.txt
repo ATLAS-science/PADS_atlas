@@ -1,0 +1,46 @@
+# PADS 2014
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2014-Program.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 23 papers of the proceedings placed in their sessions, 6 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the chairs of the keynotes come from the proceedings (Crossref)
+@session Ph.D. Colloquium | 
+@keynote Keynote of the Ph.D. Colloquium | Paul Fishwick {Paul A. Fishwick Dblpccxccda}
+@poster A Trio of Interactive Representations of a Predator Prey Dynamic System | Karen Doore {Karen Doore Dblpbdcxihdd}
+@poster Equivalent Source Model of Low-Frequency Sounds over a Soft Undulating Surface | Daniel Ocansey
+@poster Using Parallel Simulation for Extreme-Scale Network Co-design | Misbah Mubarak {Misbah Mubarak Dblpdixbged}
+@poster Entropy-based Evaluation Framework of Information Exposure Attacks in Network Games | Jianan Hao {Jianan Hao Dblpajxidhj}
+@session Tutorial | 
+@talk Tutorial: Parallel Discrete Event Simulation using Supercomputers, Cloud/VM, and Accelerators | Kalyan Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+@session Keynote 1 | George Riley {George F. Riley Dblpcaxgigc}
+@keynote The earth system modeling framework: interoperability infrastructure for high performance weather and climate models | Cecelia DeLuca {Cecelia DeLuca Dblpicxdfjb}
+@session Optimistic Simulation Methods | Jason Liu {Jason Liu Dblpahxgibjyb}
+LORAIN: a step closer to the PDES 'holy grail' | Justin M. LaPre {Justin M. LaPre Dblpfgxgjcc}; Elsa Gonsiorowski {Elsa Gonsiorowski Dblpbbjxbgaj}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}
+Lock-free pending event set management in time warp | Sounak Gupta {Sounak Gupta Dblpaexhehj}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+A case study in using massively parallel simulation for extreme-scale torus network codesign | Misbah Mubarak {Misbah Mubarak Dblpdixbged}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Robert B. Ross {Robert B. Ross Dblprxrbross}; Philip H. Carns {Philip H. Carns Dblphexcbdb}
+@session Traffic Simulation | Wentong Cai {Wentong Cai Dblpidxdbhj}
+Mesoscopic traffic simulation on CPU/GPU | Yan Xu {Yan Xu Dblpadxehac}; Gary Tan {Gary S. H. Tan Dblphhxbfaa}; Xiaosong Li {Xiaosong Li Dblpfdxegj}; Xiao Song {Xiao Song Dblpecxfiijyb}
+Sim-Tree: indexing moving objects in large-scale parallel microscopic traffic simulation | Yan Xu {Yan Xu Dblpadxehac}; Gary Tan {Gary S. H. Tan Dblphhxbfaa}
+GPU-assisted hybrid network traffic model | Jason Liu {Jason Liu Dblpahxgibjyb}; Yuan Liu {Yuan Liu Dblpihxcjei}; Zhihui Du {Zhihui Du Dblphexgchh}; Ting Li {Ting Li Dblpgdxbdadyce}
+@session Miscellaneous | Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}
+Modeling and simulation of data center networks | Reem Alshahrani {Reem Alshahrani Dblpbfbxegaj}; Hassan Peyravi {Hassan Peyravi Dblpddxcci}
+A stream-based architecture for the management and on-line analysis of unbounded amounts of simulation data | Johannes Schützel {Johannes Schützel Dblpbcexgbgg}; Holger Meyer {Holger Meyer Dblpmxholgermeyer}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+@session Keynote 2 | Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+@keynote Applying modeling and simulation for development of embedded systems | Gabriel A. Wainer {Gabriel A. Wainer Dblpwxgawainer}
+@session Multi-Core | Danhua Peng {Danhua Peng Dblpbfbxegac}
+Exploring many-core architecture design space for parallel discrete event simulation | Yi Zhang {Yi Zhang Dblpgexgfee}; Jingjing Wang {Jingjing Wang Dblpgcxcgdb}; Dmitry V. Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}; Nael B. Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}
+Transparent multi-core speculative parallelization of DES models with event and cross-state dependencies | Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Synchronisation for dynamic load balancing of decentralised conservative distributed simulation | Quentin Bragard {Quentin Bragard Dblpbccxdjfd}; Anthony Ventresque {Anthony Ventresque Dblpdixfhad}; Liam Murphy {Liam Murphy Dblpfgxhfdyb}
+@session Simulation Methods | Phil Wilsey {Philip A. Wilsey Dblpibxgceb}
+Accelerating parallel agent-based epidemiological simulations | Dhananjai Madhava Rao {Dhananjai Madhava Rao Dblpjdxjecb}
+Multi-fidelity modeling & simulation methodology for simulation speed up | Seon Han Choi {Seon Han Choi Dblpbfbxegah}; Sun Ju Lee {Sun Ju Lee Dblpbehxihfh}; Tag Gon Kim {Tag Gon Kim Dblpcdxfbjg}
+Towards semantic model composition via experiments | Danhua Peng {Danhua Peng Dblpbfbxegac}; Roland Ewald {Roland Ewald Dblpdaxfaec}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+@session Work-in-Progress | Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+@poster Phold performance for distributed network simulation under conservative synchronization methods in ns-3 | Jared S. Ivey {Jared S. Ivey Dblpbfbxegbh}; George F. Riley {George F. Riley Dblpcaxgigc}; Brian Paul Swenson {Brian Paul Swenson Dblpbbjxbaci}
+@poster Securing industrial control systems with a simulation-based verification system | Dong Jin {Dong Jin Dblpggxdga}; Ying Ni {Ying Ni Dblpfcxbacdi}
+@session Time Management and Miscellaneous | Paul Fishwick {Paul A. Fishwick Dblpccxccda}
+Integrated simulation and emulation using adaptive time dilation | Hee Won Lee {Hee Won Lee Dblpbixbdga}; David Thuente {David Thuente Dblpbfbxegca}; Mihail L. Sichitiu {Mihail L. Sichitiu Dblpiexfgai}
+TimeKeeper: a lightweight virtual time system for linux | Jereme Lamps {Jereme Lamps Dblpbfbxegaa}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Matthew Caesar {Matthew Caesar Dblpajxdie}
+Hierarchical resource management for enhancing performance of large-scale simulations on data centers | Zengxiang Li {Zengxiang Li Dblpjfxgibc}; Xiaorong Li {Xiaorong Li Dblpbdxdfhi}; Long Wang {Long Wang Dblpgixeefjyf}; Wentong Cai {Wentong Cai Dblpidxdbhj}
+@session Miscellaneous II | Zengxiang Li {Zengxiang Li Dblpjfxgibc}
+Power consumption of data distribution management for on-line simulations | Sabra Neal {Sabra Neal Dblpbegxjecg}; Gaurav Kantikar {Gaurav Kantikar Dblpbfbxefjj}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Computing as model-based empirical science | Paul A. Fishwick {Paul A. Fishwick Dblpccxccda}

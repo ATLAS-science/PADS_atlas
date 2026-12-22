@@ -1,0 +1,370 @@
+{
+ "year": 2015,
+ "source": "https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2015-Program.htm",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Navonil Mustafee {Navonil Mustafee Dblpaexdgdd}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Simulation in the era of Big Data: Trends and Challenges",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Manufacturing Applications",
+   "chairs": [
+    "Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Knowledge Discovery in Manufacturing Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cost Efficient Short Term Capacity Planning for MTO Enterprises",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Education",
+   "chairs": [
+    "Steffen Straßburger {Steffen Strassburger Dblpecxbgbe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Media-Rich Curriculum for Modeling and Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Microcontroller Based Water Computer: An Experiment with Tangible System Dynamics Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Layered Simluations for Teaching Methodologies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Prototype HLA Development Kit: Results from the 2015 Simulation Exploration Experience",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Simulation I",
+   "chairs": [
+    "David Nicol {David M. Nicol Dblpnxdavidmnicol}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Time-Sharing Time Warp via Lightweight Operating System Support",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NUMA Time Warp",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fidelity Evaluation based Time Dilation in Hybrid Network Emulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analyzing Data Dependencies for Increased Parallelism in Discrete Event Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Simulation II",
+   "chairs": [
+    "Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Experiments with Hardware-based Transactional Memory in Parallel Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Accuracy and Performance Through Automatic Model Generation for Gate-Level Circuit PDES with Reverse Computation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards HLA-based Optimistic Synchronization with CSPs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On Energy Consumption in Distributed Simulations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Networks and Operating Systems",
+   "chairs": [
+    "Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards a DEVS-based Operating System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conjoining Emulation and Network Simulators on Linux Multiprocessors",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Young-Jun Son {Young-Jun Son Dblpicxfife}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Enabling Distributed Simulations Using Big Data and Clouds",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Biological Systems",
+   "chairs": [
+    "Navonil Mustafee {Navonil Mustafee Dblpaexdgdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Agent-Based Simulation Model to Evaluate the Efficiency of a Synthetic Biology System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Syntax and Semantics of a Multi-Level Modeling Language",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "General Applications",
+   "chairs": [
+    "Dong Jin {Dong Jin Dblpggxdgayd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Exploring the Relationship between Adherence to Treatment and Viral Load through a New Discrete Simulation Model of HIV Infectivity",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "NTW-MT: a Multi-threaded Simulator for Reaction Diffusion Simulations in NEURON",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Management of Ubiquitous Systems with a Mobile Application Using Discrete Event Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Application of Distributed Simulation for Hybrid Modeling of Offshore Wind Farms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Simulation III",
+   "chairs": [
+    "Carl Tropper {Carl Tropper Dblptxcarltropper}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Cloning Agent-based Simulation on GPU",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Inter-Process Synchronization for Parallel Discrete Event Simulation on Multicores",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving Computational Performance of Simulation-based Heuristic Algorithms for Job Sequencing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Agent-based Modeling of Large-scale Complex Social Interactions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Policy Simulation",
+   "chairs": [
+    "Simon J. E. Taylor {Simon J. E. Taylor Dblpeixgiei}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Bridging Relevance with Rigour in the Policy Modelling of Political Participation",
+     "authors": [
+      "Bruce Edmonds {Bruce Edmonds Dblpgcxfced}",
+      "Luis Fernandez Lafuerza",
+      "Louise Dyson {Louise Dyson Dblpbghxeaah}",
+      "Laurence Lessard-Phillips",
+      "Ed Fieldhouse",
+      "Alan McKane"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Agent-Based Modelling for Exploring Policies in Complex Socio-Environmental Systems",
+     "authors": [
+      "Gary Polhill {J. Gareth Polhill Dblpecxfecg}",
+      "Jiaqi Ge",
+      "Alessandro Gimona {Alessandro Gimona Dblphixfjcf}",
+      "Nick Gotts {Nicholas Mark Gotts Dblpjfxjje}"
+     ]
+    },
+    {
+     "kind": "talk",
+     "title": "Multi-Agent Simulation and Animation with PreSage-2",
+     "authors": [
+      "Jeremy Pitt {Jeremy V. Pitt Dblppxjeremyvpitt}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Distributed Simulation IV",
+   "chairs": [
+    "Jonatan Lindén {Jonatan Lindén Dblpbdixhdcf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "FatTreeSim: Modeling Large-scale Fat-Tree Networks for HPC Systems and Data Centers Using Parallel and Discrete Event Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transparently Mixing Undo Logs and Software Reversibility for State Recovery in Optimistic PDES",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited Presentation",
+   "chairs": [
+    "Simon J. E. Taylor {Simon J. E. Taylor Dblpeixgiei}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Notions and Notations: Babbage's Language of Thought",
+     "authors": [
+      "Adrian Johnstone {Adrian Johnstone Dblpbixghhf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Network Applications",
+   "chairs": [
+    "Wentong Cai {Wentong Cai Dblpidxdbhj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Model-Based Concurrency Analysis of Network Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Virtual Time System for Linux-container-based Emulation of Software-defined Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verification of Petri Nets based Simulation Models using Coverage Metrics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Big Data Decision Making Based on Predictive Data Analysis Using DEVS Simulations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Traffic Applications",
+   "chairs": [
+    "Young-Jun Son {Young-Jun Son Dblpicxfife}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Asynchronous Synchronization Strategy for Parallel Large-scale Agent-based Traffic Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exact-Differential Large-Scale Traffic Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Traffic Simulation Performance Optimization through Multi-Resolution Modeling of Road Segments",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpaexdgdd": "04/3633",
+  "Dblpfxrichardmfujimoto": "f/RichardMFujimoto",
+  "Dblpecxbgbe": "42/1614",
+  "Dblpnxdavidmnicol": "n/DavidMNicol",
+  "Dblpqxfrancescoquaglia": "q/FrancescoQuaglia",
+  "Dblpibxgceb": "81/6241",
+  "Dblpicxfife": "82/5854",
+  "Dblpggxdgayd": "66/360-3",
+  "Dblptxcarltropper": "t/CarlTropper",
+  "Dblpgcxfced": "62/5243",
+  "Dblpbghxeaah": "167/4007",
+  "Dblpecxfecg": "42/5426",
+  "Dblphixfjcf": "78/5925",
+  "Dblpjfxjje": "95/994",
+  "Dblppxjeremyvpitt": "p/JeremyVPitt",
+  "Dblpeixgiei": "48/6848",
+  "Dblpbdixhdcf": "138/7325",
+  "Dblpbixghhf": "18/6775",
+  "Dblpidxdbhj": "83/3179"
+ }
+}

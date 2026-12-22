@@ -1,0 +1,370 @@
+{
+ "year": 2024,
+ "source": "https://sigsim.acm.org/conf/pads/2024",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Margaret Loper {Margaret L. Loper Dblpebxbgd}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Powering Progress in Leadership Computing in the Era of Generative AI and Energy Constraints",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Predictive Modeling and Simulation",
+   "chairs": [
+    "Adelinde Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "A Toolset for Predicting Performance of Legacy Real-Time Software Based on the RAST Approach",
+     "authors": [
+      "Juri Tomak {Juri Tomak Dblpciexaefj}",
+      "Sergei Gorlatch {Sergei Gorlatch Dblpiexfccd}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "paper",
+     "title": "DRackSim: Simulating CXL-enabled Large-Scale Disaggregated Memory Systems",
+     "authors": []
+    },
+    {
+     "kind": "journal",
+     "title": "Parallel Simulation of Quantum Networks with Distributed Quantum State Management",
+     "authors": [
+      "Xiaoliang Wu {Xiaoliang Wu Dblpdcxidadyc}",
+      "Alexander Kolar {Alexander Kolar Dblpcfhxhdbc}",
+      "Joaquin Chung {Joaquin Chung Dblpbcdxddef}",
+      "Dong Jin {Dong Jin Dblpggxdgayd}",
+      "Martin Suchara {Martin Suchara Dblphcxfjdf}",
+      "Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Applications of Advanced Discrete Simulation Methods",
+   "chairs": [
+    "Srikanth Yoginath {Srikanth B. Yoginath Dblpyxsrikanthbyoginath}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AsaPy: A Python Library for Aerospace Simulation Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Contested Communication in C2 Multi-agent Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling Central Bank Digital Currency over Payment Channels: A Parallel ROSS-based Approach",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Test of Time Awards",
+   "chairs": [
+    "Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Test of Time Award: A component-based simulation layer for JAMES (PADS 2004)",
+     "authors": [
+      "Jan Himmelspach {Jan Himmelspach Dblpbhxdbab}",
+      "Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}"
+     ]
+    },
+    {
+     "kind": "invited",
+     "title": "Test of Time Award: TimeKeeper: a lightweight virtual time system for Linux (PADS 2014)",
+     "authors": [
+      "Jereme Lamps {Jereme Lamps Dblpbfbxegaa}",
+      "David M. Nicol {David M. Nicol Dblpnxdavidmnicol}",
+      "Matthew Caesar {Matthew Caesar Dblpajxdie}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Data-driven Simulation Optimization in the Age of Digital Twins",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Time Warp",
+   "chairs": [
+    "Nael Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Devastator: A Scalable Parallel Discrete Event Simulation Framework for Modern C++",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Follow the Leader: Alternating CPU/GPU Computations in PDES",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Non-Blocking Event Management for Speculative Parallel Discrete Event Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium",
+   "chairs": [
+    "Gong Chen {Gong Chen Dblpejxeffdybb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards A GUI-Based Automated Model Generation Framework",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Explainable Artificial Intelligence for Simulation Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Loyal Wingman Assessment: Social Navigation for Human-Autonomous Collaboration in Simulated Air Combat",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards the Optimization of Memory and Data Management in Speculative PDES on Multi-Core Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Deep Learning Surrogate Models for Network Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Federated Digital Twins as an Enabling Technology for Collaborative Decision-Making",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synchronized Power Simulation and Programmable Network Emulation Testbed for SCADA System Security Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accurate HPC Network Simulations Using Application-Level Approximation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Development of an open-source library for supply chain modeling and optimization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards LLM Augmented Discrete Event Simulation of Blockchain Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparative Analysis and Evaluation of P4-Based Network Emulation Testing Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Designing a Time-Driven Simulation Framework for Large-Scale Traffic Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Learning Approaches in Simulation",
+   "chairs": [
+    "Margaret Loper {Margaret L. Loper Dblpebxbgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Detecting Emergent Behavior in Complex Systems: A Machine Learning Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Learning Stochastic Population Models by Gradient Descent",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Surrogate Modeling for HPC Application Iteration Times Forecasting with Network Features",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Traffic Simulation",
+   "chairs": [
+    "Kevin Jin {Dong Jin Dblpggxdgayd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Simulating Data Flows of Very Large Scale Intelligent Transportation Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "VEhicular Secure Network Open Simulator (VESNOS): A Cyber-security oriented co-simulation platform for connected and automated driving",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Building Verisimilitude in VR With High-Fidelity Local Action Models: A Demonstration Supporting Road-Crossing Experiments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Advanced Techniques for Efficient System Evaluation",
+   "chairs": [
+    "Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Adaptive Synchronization and Pacing Control for Visual Interactive Simulation",
+     "authors": [
+      "Zhuoxiao Meng {Zhuoxiao Meng Dblpdeixjdgf}",
+      "Mingyue Gao {Mingyue Gao Dblpcdbxcchb}",
+      "Margherita Grossi {Margherita Grossi Dblpdabxgchf}",
+      "Anibal Siguenza-Torres {Anibal Siguenza-Torres Dblpdeixjdgh}",
+      "Stefano Bortoli {Stefano Bortoli Dblpiixeifj}",
+      "Christoph Sommer {Christoph Sommer Dblpahxfdfcyb}",
+      "Alois Knoll {Alois C. Knoll Dblpkxaloisknoll}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "SpecSims: A Scalable Speculative Tree-based Simulation Cloning Framework for Finite Memory Machines",
+     "authors": [
+      "Srikanth B. Yoginath {Srikanth B. Yoginath Dblpyxsrikanthbyoginath}",
+      "Pratishtha Shukla {Pratishtha Shukla Dblpccixgiac}",
+      "James J. Nutaro {James J. Nutaro Dblpejxcffb}",
+      "Sudip Seal {Sudip K. Seal Dblpdbxhdjb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "ENHANCE: Multilevel Heterogeneous Performance-Aware Re-Partitioning Algorithm for Microscopic Vehicle Traffic Simulation",
+     "authors": [
+      "Anibal Siguenza-Torres {Anibal Siguenza-Torres Dblpdeixjdgh}",
+      "Alexander Wieder {Alexander Wieder Dblpgaxidbj}",
+      "Zhuoxiao Meng {Zhuoxiao Meng Dblpdeixjdgf}",
+      "Santiago Narvaez Rivas {Santiago Narvaez Rivas Dblpeahxiceg}",
+      "Mingyue Gao {Mingyue Gao Dblpcdbxcchb}",
+      "Margherita Grossi {Margherita Grossi Dblpdabxgchf}",
+      "Xiaorui Du {Xiaorui Du Dblpdbbxejge}",
+      "Stefano Bortoli {Stefano Bortoli Dblpiixeifj}",
+      "Wentong Cai {Wentong Cai Dblpidxdbhj}",
+      "Alois Knoll {Alois C. Knoll Dblpkxaloisknoll}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Reproducibility Reports",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: Efficient Non-Blocking Event Management for Speculative Parallel Discrete Event Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: Simulating Data Flows of Very Large Scale Intelligent Transportation Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: Follow the Leader: Alternating CPU/GPU Computations in PDES",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: Modeling Central Bank Digital Currency over Payment Channels: A Parallel ROSS-based Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: DRackSim: Simulating CXL-enabled Large-Scale Disaggregated Memory Systems",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpebxbgd": "41/163",
+  "Dblpciexaefj": "284/0459",
+  "Dblpiexfccd": "84/5223",
+  "Dblpdcxidadyc": "32/8303-2",
+  "Dblpcfhxhdbc": "257/7312",
+  "Dblpbcdxddef": "123/3345",
+  "Dblpggxdgayd": "66/360-3",
+  "Dblphcxfjdf": "72/5935",
+  "Dblpjdxhfg": "93/756",
+  "Dblpuxadelindeuhrmacher": "u/AdelindeUhrmacher",
+  "Dblpyxsrikanthbyoginath": "y/SrikanthBYoginath",
+  "Dblpbhxdbab": "17/3101",
+  "Dblpbfbxegaa": "151/4600",
+  "Dblpnxdavidmnicol": "n/DavidMNicol",
+  "Dblpajxdie": "09/384",
+  "Dblpbfxcije": "15/2894",
+  "Dblpigxcgfe": "86/2654",
+  "Dblpejxeffdybb": "49/4553-11",
+  "Dblpdeixjdgf": "348/9365",
+  "Dblpcdbxcchb": "231/2271",
+  "Dblpdabxgchf": "301/6275",
+  "Dblpdeixjdgh": "348/9367",
+  "Dblpiixeifj": "88/4859",
+  "Dblpahxfdfcyb": "07/5352-1",
+  "Dblpkxaloisknoll": "k/AloisKnoll",
+  "Dblpccixgiac": "228/6802",
+  "Dblpejxcffb": "49/2551",
+  "Dblpdbxhdjb": "31/7391",
+  "Dblpgaxidbj": "60/8319",
+  "Dblpeahxiceg": "407/8246",
+  "Dblpdbbxejge": "311/4964",
+  "Dblpidxdbhj": "83/3179",
+  "Dblpbhxiehc": "17/8472"
+ }
+}

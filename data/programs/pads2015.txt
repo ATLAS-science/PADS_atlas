@@ -1,0 +1,60 @@
+# PADS 2015
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2015-Program.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 37 papers of the proceedings placed in their sessions, 4 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Keynote 1 | Navonil Mustafee {Navonil Mustafee Dblpaexdgdd}
+@keynote Simulation in the era of Big Data: Trends and Challenges | Georgios Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}
+@session Manufacturing Applications | Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Knowledge Discovery in Manufacturing Simulations | Niclas Feldkamp {Niclas Feldkamp Dblpbfjxbabd}; Sören Bergmann {Sören Bergmann Dblpebxjiaf}; Steffen Straßburger {Steffen Strassburger Dblpecxbgbe}
+Cost Efficient Short Term Capacity Planning for MTO Enterprises | Ketki Kulkarni {Ketki Kulkarni Dblphbxbagec}; Pallavi Manohar {Pallavi Manohar Dblpigxdfag}
+@session Education | Steffen Straßburger {Steffen Strassburger Dblpecxbgbe}
+A Media-Rich Curriculum for Modeling and Simulation | Karen Doore {Karen Doore Dblpbdcxihdd}; David Vega {David Vega Dblpbcaxgfde}; Paul A. Fishwick {Paul A. Fishwick Dblpccxccda}
+Microcontroller Based Water Computer: An Experiment with Tangible System Dynamics Modeling | David Vega {David Vega Dblpbcaxgfde}; Michael J. Howell {Michael J. Howell Dblpbgdxigga}; Karen Doore {Karen Doore Dblpbdcxihdd}; Paul A. Fishwick {Paul A. Fishwick Dblpccxccda}
+@poster Layered Simluations for Teaching Methodologies | Michael J. Howell {Michael J. Howell Dblpbgdxigga}; Brian Merlo {Brian Merlo Dblpbgdxieaa}; Paul A. Fishwick {Paul A. Fishwick Dblpccxccda}
+@poster A Prototype HLA Development Kit: Results from the 2015 Simulation Exploration Experience | Alfredo Garro {Alfredo Garro Dblpefxgggf}; Alberto Falcone {Alberto Falcone Dblpbgdxiegh}; Nauman R. Chaudhry {Nauman R. Chaudhry Dblpbgdxiefd}; Omar-Alfred Salah {Omar-Alfred Salah Dblpbgdxifig}; Anastasia Anagnostou {Anastasia Anagnostou Dblpbcexfjjh}; Simon J. E. Taylor {Simon J. E. Taylor Dblpeixgiei}
+@session Distributed Simulation I | David Nicol {David M. Nicol Dblpnxdavidmnicol}
+Time-Sharing Time Warp via Lightweight Operating System Support | Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+NUMA Time Warp | Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+@poster Fidelity Evaluation based Time Dilation in Hybrid Network Emulation | Siming Lin {Siming Lin Dblpgaxedij}; Zhouyi Zhou {Zhouyi Zhou Dblpfhxgeji}; Wenyang Deng {Wenyang Deng Dblpbgdxifhc}; Liang Chang {Liang Chang Dblphcxgheg}; Chao Wang {Chao Wang Dblpbiixhhfj}; Liang Liang {Liang Liang Dblpgcxbafc}
+@poster Analyzing Data Dependencies for Increased Parallelism in Discrete Event Simulation | Mirko Stoffers {Mirko Stoffers Dblpgdxbbagc}; Torsten Sehy {Torsten Sehy Dblpbgdxiffd}; James Gross {James Gross Dblpgxjamesgross}; Klaus Wehrle {Klaus Wehrle Dblpwxklauswehrle}
+@session Distributed Simulation II | Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Experiments with Hardware-based Transactional Memory in Parallel Simulation | Joshua Hay {Joshua Hay Dblpbgdxiffg}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+Improving Accuracy and Performance Through Automatic Model Generation for Gate-Level Circuit PDES with Reverse Computation | Elsa J. Gonsiorowski {Elsa Gonsiorowski Dblpbbjxbgaj}; Justin M. LaPre {Justin M. LaPre Dblpfgxgjcc}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}
+@poster Towards HLA-based Optimistic Synchronization with CSPs | Steffen Strassburger {Steffen Strassburger Dblpecxbgbe}
+@poster On Energy Consumption in Distributed Simulations | Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Aradhya Biswas {Aradhya Biswas Dblpbgdxigdb}
+@session Networks and Operating Systems | Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+Towards a DEVS-based Operating System | Daniella Niyonkuru {Daniella Niyonkuru Dblpbgdxiecc}; Gabriel A. Wainer {Gabriel A. Wainer Dblpwxgawainer}
+Conjoining Emulation and Network Simulators on Linux Multiprocessors | Jereme Lamps {Jereme Lamps Dblpbfbxegaa}; Vladimir Adam {Vladimir Adam Dblpgaxcdff}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Matthew Caesar {Matthew Caesar Dblpajxdie}
+@session Keynote 2 | Young-Jun Son {Young-Jun Son Dblpicxfife}
+@keynote Enabling Distributed Simulations Using Big Data and Clouds | Péter Kacsuk {Péter Kacsuk Dblpjfxbgfg}
+@session Biological Systems | Navonil Mustafee {Navonil Mustafee Dblpaexdgdd}
+An Agent-Based Simulation Model to Evaluate the Efficiency of a Synthetic Biology System | Fernando Cea-Olvera {Fernando Cea-Olvera Dblpbgdxigac}; Adrian Ramirez-Nafarrate {Adrian Ramirez-Nafarrate Dblpeaxiecb}; Begoña Albizuri-Romero {Begoña Albizuri-Romero Dblpbgdxiffi}
+Syntax and Semantics of a Multi-Level Modeling Language | Tom Warnke {Tom Warnke Dblpbgdxigag}; Tobias Helms {Tobias Helms Dblpbcexgacg}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+@session General Applications | Dong Jin {Dong Jin Dblpggxdgayd}
+Exploring the Relationship between Adherence to Treatment and Viral Load through a New Discrete Simulation Model of HIV Infectivity | Ela Rana {Ela Rana Dblpbgdxidje}; Philippe J. Giabbanelli {Philippe J. Giabbanelli Dblpaaxbagih}; Naga H. Balabhadrapathruni {Naga H. Balabhadrapathruni Dblpbgdxighe}; Xiaoyu Li {Xiaoyu Li Dblpbixgiff}; Vijay Kumar Mago {Vijay Kumar Mago Dblpgbxgdj}
+NTW-MT: a Multi-threaded Simulator for Reaction Diffusion Simulations in NEURON | Zhongwei Lin {Zhongwei Lin Dblpggxiaid}; Carl Tropper {Carl Tropper Dblptxcarltropper}; Mohammand Nazrul Ishlam Patoary {Mohammand Nazrul Ishlam Patoary Dblpbfjxbbbj}; Robert A. McDougal {Robert A. McDougal Dblpbffxgaba}; William W. Lytton {William W. Lytton Dblpfgxejbd}; Michael L. Hines {Michael L. Hines Dblpfaxbjf}
+@poster Management of Ubiquitous Systems with a Mobile Application Using Discrete Event Simulations | Souhila Sehili {Souhila Sehili Dblpbgdxiedg}; Laurent Capocchi {Laurent Capocchi Dblpahxedde}; Jean François Santucci {Jean François Santucci Dblpfaxgdhd}
+@poster An Application of Distributed Simulation for Hybrid Modeling of Offshore Wind Farms | Navonil Mustafee {Navonil Mustafee Dblpaexdgdd}; M'hammed Sahnoun {M'hammed Sahnoun Dblpbgdxiecb}; Philip Andi Smart {Philip Andi Smart Dblpbgdxiega}; Phil Godsiff {Phil Godsiff Dblpbchxjggi}
+@session Distributed Simulation III | Carl Tropper {Carl Tropper Dblptxcarltropper}
+Cloning Agent-based Simulation on GPU | Xiaosong Li {Xiaosong Li Dblpfdxegj}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}
+Efficient Inter-Process Synchronization for Parallel Discrete Event Simulation on Multicores | Pavol Bauer {Pavol Bauer Dblpbccxhfhg}; Jonatan Lindén {Jonatan Lindén Dblpbdixhdcf}; Stefan Engblom {Stefan Engblom Dblpebxffeb}; Bengt Jonsson {Bengt Jonsson Dblpjxbengtjonsson}
+@poster Improving Computational Performance of Simulation-based Heuristic Algorithms for Job Sequencing | Shell Ying Huang {Shell Ying Huang Dblpbbixfgag}; Ya Li {Ya Li Dblpfbxeafg}
+@poster Agent-based Modeling of Large-scale Complex Social Interactions | Mingxin Zhang {Mingxin Zhang Dblpbexggafyd}; Alexander Verbraeck {Alexander Verbraeck Dblpdhxfeea}; Rongqing Meng {Rongqing Meng Dblpbfbxabbe}; Xiaogang Qiu {Xiaogang Qiu Dblpfexbhhb}
+@session Policy Simulation | Simon J. E. Taylor {Simon J. E. Taylor Dblpeixgiei}
+@talk Bridging Relevance with Rigour in the Policy Modelling of Political Participation | Bruce Edmonds {Bruce Edmonds Dblpgcxfced}; Luis Fernandez Lafuerza; Louise Dyson {Louise Dyson Dblpbghxeaah}; Laurence Lessard-Phillips; Ed Fieldhouse; Alan McKane
+@talk Agent-Based Modelling for Exploring Policies in Complex Socio-Environmental Systems | Gary Polhill {J. Gareth Polhill Dblpecxfecg}; Jiaqi Ge; Alessandro Gimona {Alessandro Gimona Dblphixfjcf}; Nick Gotts {Nicholas Mark Gotts Dblpjfxjje}
+@talk Multi-Agent Simulation and Animation with PreSage-2 | Jeremy Pitt {Jeremy V. Pitt Dblppxjeremyvpitt}
+@session Distributed Simulation IV | Jonatan Lindén {Jonatan Lindén Dblpbdixhdcf}
+FatTreeSim: Modeling Large-scale Fat-Tree Networks for HPC Systems and Data Centers Using Parallel and Discrete Event Simulation | Ning Liu {Ning Liu Dblpidxgccyi}; Adnan Haider {Adnan Haider Dblpbgdxifaj}; Xian-He Sun {Xian-He Sun Dblpsxxhsun}; Dong Jin {Dong Jin Dblpggxdgayd}
+Transparently Mixing Undo Logs and Software Reversibility for State Recovery in Optimistic PDES | Davide Cingolani {Davide Cingolani Dblpbgdxifji}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+@session Invited Presentation | Simon J. E. Taylor {Simon J. E. Taylor Dblpeixgiei}
+@invited Notions and Notations: Babbage's Language of Thought | Adrian Johnstone {Adrian Johnstone Dblpbixghhf}
+@session Network Applications | Wentong Cai {Wentong Cai Dblpidxdbhj}
+Model-Based Concurrency Analysis of Network Simulations | Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}; Hannes Hartenstein {Hannes Hartenstein Dblpcfxcbbc}
+A Virtual Time System for Linux-container-based Emulation of Software-defined Networks | Jiaqi Yan {Jiaqi Yan Dblphjxiaeb}; Dong Jin {Dong Jin Dblpggxdga}
+Verification of Petri Nets based Simulation Models using Coverage Metrics | Markus Rabe {Markus Rabe Dblpiixbbbc}; Maik Deininger {Maik Deininger Dblpbgdxifdg}; Anne Antonia Scheidler {Anne Antonia Scheidler Dblpbfjxajfg}
+@poster Big Data Decision Making Based on Predictive Data Analysis Using DEVS Simulations | Natacha Ellul {Natacha Ellul Dblpbgdxigei}; Laurent Capocchi {Laurent Capocchi Dblpahxedde}; Jean François Santucci {Jean François Santucci Dblpfaxgdhd}
+@session Traffic Applications | Young-Jun Son {Young-Jun Son Dblpicxfife}
+An Asynchronous Synchronization Strategy for Parallel Large-scale Agent-based Traffic Simulations | Yadong Xu {Yadong Xu Dblpbbjxaigb}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Heiko Aydt {Heiko Aydt Dblpagxficc}; Michael Lees {Michael Lees Dblpjhxbaej}; Daniel Zehe {Daniel Zehe Dblpbdgxedec}
+Exact-Differential Large-Scale Traffic Simulation | Masatoshi Hanai {Masatoshi Hanai Dblpbffxejfi}; Toyotaro Suzumura {Toyotaro Suzumura Dblpjjxiee}; Georgios Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}; Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+Traffic Simulation Performance Optimization through Multi-Resolution Modeling of Road Segments | Daniel Zehe {Daniel Zehe Dblpbdgxedec}; David Grotzky {David Grotzky Dblpbgdxighb}; Heiko Aydt {Heiko Aydt Dblpagxficc}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Alois C. Knoll {Alois C. Knoll Dblpkxaloisknoll}

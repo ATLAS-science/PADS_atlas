@@ -1,0 +1,43 @@
+# PADS 2018
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2018-Program.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 25 papers of the proceedings placed in their sessions, 3 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the programme names no session chairs
+@session Ph.D. Colloquium | 
+@poster Power and energy efficient Time Warp | Stefano Conoci {Stefano Conoci Dblpcadxibhj}
+@poster Performance Prediction of Large Scale Parallel Applications and Systems using HPC Simulation and Analysis based Modeling | Mohammad Abu Obaida {Mohammad Abu Obaida Dblpbiaxbijb}
+@session TOMACS to PADS Initiative | 
+@journal Scalable Cloning on Large-Scale GPU Platforms with Application to Time-Stepped Simulations on Grids | Srikanth B. Yoginath {Srikanth B. Yoginath Dblpyxsrikanthbyoginath}; Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+@session Analysis and Characterization | 
+Simulation Study to Identify the Characteristics of Markov Chain Properties | Atiqur Rahman {Atiqur Rahman Dblpjaxdbhh}; Peter Kemper {Peter Kemper Dblpaexcbdi}
+Sampling Simulation Model Profile Data for Analysis | Patrick Crawford {Patrick Crawford Dblpcbcxffbe}; Peter D. Barnes Jr. {Peter D. Barnes Jr. Dblpbedxjdaa}; Stephan J. Eidenbenz {Stephan J. Eidenbenz Dblpfexfjcj}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+An SDN-inspired Model for Faster Network Experimentation | Eder Leão Fernandes {Eder Leão Fernandes Dblpbfhxdadc}; Gianni Antichi {Gianni Antichi Dblpaaxejei}; Ignacio Castro {Ignacio Castro Dblpjjxbbded}; Steve Uhlig {Steve Uhlig Dblpihxgcbi}
+ML-Aided Simulation: A Conceptual Framework for Integrating Simulation Models with Machine Learning | Mahmoud Elbattah {Mahmoud Elbattah Dblpbggxejhg}; Owen Molloy {Owen Molloy Dblpigxfgjg}
+@session Modeling and Prediction Approaches | 
+Performance comparison of Cross Memory Attach capable MPI vs. Multithreaded Optimistic Parallel Simulations | Dhananjai Madhava Rao {Dhananjai Madhava Rao Dblpjdxjecb}
+Parallel Application Performance Prediction Using Analysis Based Models and HPC Simulations | Mohammad Abu Obaida {Mohammad Abu Obaida Dblpbiaxbijb}; Jason Liu {Jason Liu Dblpahxgibjyb}; Gopinath Chennupati {Gopinath Chennupati Dblpbeixaigg}; Nandakishore Santhi {Nandakishore Santhi Dblpdjxcec}; Stephan J. Eidenbenz {Stephan J. Eidenbenz Dblpfexfjcj}
+Formal Abstract Modeling of Dynamic Multiplex Networks | Cristina Ruiz Martin {Cristina Ruiz Martin Dblpbdexbcfb}; Gabriel A. Wainer {Gabriel A. Wainer Dblpwxgawainer}; Adolfo López-Paredes {Adolfo López-Paredes Dblpdgxgfib}
+@session Keynote Speech 1 | 
+@keynote Modeling the Next-Generation High Performance Schedulers | Michela Taufer {Michela Taufer Dblpfcxeade}
+@session Model Execution I | 
+The Ultimate Share-Everything PDES System | Mauro Ianni {Mauro Ianni Dblpbhfxfhdi}; Romolo Marotta {Romolo Marotta Dblpbcjxbcdi}; Davide Cingolani {Davide Cingolani Dblpbgdxifji}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Zero Energy Synchronization of Distributed Simulations | Aradhya Biswas {Aradhya Biswas Dblpbgdxigdb}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+A Power Cap Oriented Time Warp Architecture | Stefano Conoci {Stefano Conoci Dblpcadxibhj}; Davide Cingolani {Davide Cingolani Dblpbgdxifji}; Pierangelo di Sanzo {Pierangelo di Sanzo Dblpdexdbhf}; Bruno Ciciani {Bruno Ciciani Dblpcxbrunociciani}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Adaptive Ladder Queue: Achieving O(1) Amortized Access Time in Practice | Angelo Furfaro {Angelo Furfaro Dblpjexgcbf}; Ludovica Sacco {Ludovica Sacco Dblpcbjxfege}
+@session Agent-based Simulation and Virtual Environments | 
+Comparing Dead Reckoning Algorithms for Distributed Car Simulations | Youfu Chen {Youfu Chen Dblpbhfxfecf}; Elvis S. Liu {Elvis S. Liu Dblpefxbida}
+Fast-Forwarding Agent States to Accelerate Microscopic Traffic Simulations | Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}; Yadong Xu {Yadong Xu Dblpbbjxaigb}; Wentong Cai {Wentong Cai Dblpidxdbhj}; David Eckhoff {David Eckhoff Dblpecxjifb}; Alois C. Knoll {Alois C. Knoll Dblpkxaloisknoll}
+A Binary Search Enhanced Sort-based Interest Matching Algorithm | Tianlin Li {Tianlin Li Dblpbdhxiida}; Wenjie Tang {Wenjie Tang Dblpihxhihj}; Yiping Yao {Yiping Yao Dblpdgxfeeh}; Feng Zhu {Feng Zhu Dblphbxchjbyj}
+Evaluation of Conflict Resolution Methods for Agent-Based Simulations on the GPU | Mingyu Yang {Mingyu Yang Dblpbjhxibhb}; Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Alois C. Knoll {Alois C. Knoll Dblpkxaloisknoll}
+@session Keynote Speech 2 | 
+@keynote Runtime Aware Architectures | Mateo Valero Cortés {Mateo Valero Cortés Dblpvxmateovalero}
+@session Hybrid Simulation and Co-Simulation | 
+Hybrid Simulation of Dynamic Reaction Networks in Multi-Level Models | Tobias Helms {Tobias Helms Dblpbcexgacg}; Pia Wilsdorf {Pia Wilsdorf Dblpcbhxehjc}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+Co-simulation of FMUs and Distributed Applications with SimGrid | Benjamin Camus {Benjamin Camus Dblpbcaxhgdg}; Anne-Cécile Orgerie {Anne-Cécile Orgerie Dblpgjxdihg}; Martin Quinson {Martin Quinson Dblpqxmartinquinson}
+Calling Sequence Calculation for Sequential Co-simulation Master | Slaven Glumac {Slaven Glumac Dblpbebxiaif}; Zdenko Kovacic {Zdenko Kovacic Dblpfhxbadbg}
+Handling Dynamic Sets of Reactions in Stochastic Simulation Algorithms | Till Köster {Till Köster Dblpcaaxdadf}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+@session Model Execution II | 
+Granular Cloning: Intra-Object Parallelism in Ensemble Studies | Philip Pecher {Philip Pecher Dblpbeixgdac}; John Crittenden {John Crittenden Dblpfcxejab}; Zhongming Lu {Zhongming Lu Dblpbhfxegeg}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Porting Event &Cross-State Synchronization to the Cloud | Matteo Principe {Matteo Principe Dblpcbjxfdja}; Tommaso Tocci {Tommaso Tocci Dblpcbaxfhha}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Adaptive Methods for Irregular Parallel Discrete Event Simulation Workloads | Eric Mikida {Eric Mikida Dblpbfhxcigg}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+Fine-Grained Local Dynamic Load Balancing in PDES | Jonatan Lindén {Jonatan Lindén Dblpbdixhdcf}; Pavol Bauer {Pavol Bauer Dblpbccxhfhg}; Stefan Engblom {Stefan Engblom Dblpebxffeb}; Bengt Jonsson {Bengt Jonsson Dblpjxbengtjonsson}

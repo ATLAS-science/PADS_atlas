@@ -1,0 +1,61 @@
+# PADS 2026
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://sigsim.acm.org/conf/pads/2026/ (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 33 papers of the proceedings placed in their sessions, 8 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the members of the two panels come from https://caiml.org/dighum/announcements/the-overburdened-healthcare-system-2026-06-23
+@session Keynote 1 | Nikolas Popper {Niki Popper Dblpcfxgfcd}
+@keynote The future of infectious disease modelling and the Lancet Commission on Strengthening the Use of Epidemiological Modelling of Emerging and Pandemic Infectious Diseases | Mark Jit {Mark Jit Dblpbjjxdbjg}
+@session Modeling Methodology I | Martin Bicher {Martin Bicher Dblpbhfxeefc}; Joachim Denil {Joachim Denil Dblpcgxbaeae}
+Bernstein Polynomial Blends for Smooth Rule-Based Flocking | Jeyaprakash Chelladurai {Jeyaprakash Chelladurai Dblpchgxbhgg}; Haklin Kimm {Haklin Kimm Dblpcfxbiic}
+On the Modelling of Aggregated Behaviour for Simulation: An Event-Based Architecture | Adam Banham {Adam Banham Dblpdbgxgjec}; Claudia Szabo {Claudia Szabo Dblpbbxbdcf}; Ryan Beruldsen {Ryan Beruldsen Dblpeecxachd}
+@session Modeling Methodology II | Martin Bicher {Martin Bicher Dblpbhfxeefc}; Joachim Denil {Joachim Denil Dblpcgxbaeae}
+A Comparative Analysis of Internal Migration Models: Traditional Gravity versus Constrained Machine Learning Approaches | Alexander Jell {Alexander Jell Dblpeecxajch}; Daniele Giannandrea {Daniele Giannandrea Dblpdffxjjij}; Niki Popper {Niki Popper Dblpcfxgfcd}; Martin Bicher {Martin Bicher Dblpbhfxeefc}
+A Discrete Event Simulation Framework for Short-Term Forecasting of Emergency Department Arrivals and Discharges | Nirmani Amarasinghe {Nirmani Amarasinghe Dblpeecxbabe}; Laura M. Boyle {Laura M. Boyle Dblpdccxcchb}; Adele H. Marshall {Adele H. Marshall Dblpfexcaab}
+@session Computational Social Sciences & Epidemiology | Tyll Krüger {Tyll Krüger Dblphbxbdab}; Kai Nagel {Kai Nagel Dblphgxcjjd}
+@journal A Framework for Efficient Individual-Level Longitudinal Outcomes Estimation for Agent-Based Simulations | Soham Das {Soham Das Dblpiixbajgayc}; Varun Ramamohan {Varun Ramamohan Dblpbfjxajhh}; Parmeet Singh Chani {Parmeet Singh Chani Dblpdfexedbg}; Ajeet Joshi {Ajeet Joshi Dblpeegxjbhf}
+Mathematical Modeling Framework for Comparison of Vaccination Strategies for Different Diseases | Martin Bicher {Martin Bicher Dblpbhfxeefc}; Claire Rippinger {Claire Rippinger Dblpcbcxffhd}; Christoph Urach {Christoph Urach Dblpbedxahij}; Günther Zauner {Günther Zauner Dblphhxbbafe}; Melanie Zechmeister {Melanie Zechmeister Dblpcebxicdj}; Niki Popper {Niki Popper Dblpcfxgfcd}
+@session Cybersecurity & Risk | David Nicol {David M. Nicol Dblpnxdavidmnicol}; Ranjan Pal {Ranjan Pal Dblphixhja}; Cynthia Zhang {Cynthia Zhang Dblpdjixcfbi}; Karim Khalil {Karim Khalil Dblpaixeadf}
+DDoSimu5G: A Simulator to Model D2D Botnet DDoS Traffic Loads on 5G Components | Karim Khalil {Karim Khalil Dblpaixeadf}; Christian Gehrmann {Christian Gehrmann Dblpgbxcdgcyb}; Sara Ramezanian {Sara Ramezanian Dblpbhcxfeib}; Jakob Sternby {Jakob Sternby Dblpchxdhfh}
+Attack Graph driven Discrete Event Simulation for Security Assessment in Power Systems | Davide Savarro {Davide Savarro Dblpdibxejcd}; Davide Cerotti {Davide Cerotti Dblpaixcead}; Daniele Codetta Raiteri {Daniele Codetta Raiteri Dblphfxbdgj}; Lavinia Egidi {Lavinia Egidi Dblpfaxgd}; Giuliana Franceschinis {Giuliana Franceschinis Dblpfxgfranceschinis}; Luigi Portinale {Luigi Portinale Dblpdjxdfgg}; Giovanna Dondossola {Giovanna Dondossola Dblpbexfahd}; Roberta Terruggia {Roberta Terruggia Dblpcfxiddj}
+A Strategic Lens for Sharing Threat Intelligence in Networks | Ranjan Pal {Ranjan Pal Dblphixhja}; Konnie Duan {Konnie Duan Dblpdjixbgfg}; Cynthia Zhang {Cynthia Zhang Dblpdjixcfbi}; Peihan Liu {Peihan Liu Dblpcgixicic}
+@session Ph.D. Colloquium | Steffen Straßburger {Steffen Strassburger Dblpecxbgbe}; Justin Kreikemeyer {Justin Noah Kreikemeyer Dblpcghxcfge}
+@poster Simulating Disruptions in Resource-Constrained Project Scheduling Problems with time-varying Resources | Dominik Brunmeir {Dominik Brunmeir Dblpcabxhdif}
+@poster Hiding Service Latency: A Deterministic Asynchronous Execution Paradigm for Agent-Based Transport Simulations | Paul Heinrich {Paul Heinrich Dblpcexhdhb}; Kai Nagel {Kai Nagel Dblphgxcjjd}
+@poster HPC Congestion Analysis via Programmable Data-Plane Network Emulation | Xiaoyu Guo {Xiaoyu Guo Dblpddxiejh}; Kevin A. Brown {Kevin A. Brown Dblpbfaxjjci}; Luke Waind {Luke Waind Dblpdgdxjhei}; Dong Jin {Dong Jin Dblpggxdgayd}
+@poster Challenges in calibrating simulation models with stylized facts | Jan Niklas Martin {Jan Niklas Martin Dblpeecxadbe}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+@poster Towards Benchmarking Methods for Learning Chemical Reaction Networks from Time Series Data | Glenn Skrzypczak {Glenn Skrzypczak Dblpeecxbcbb}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+@poster An Iterative Calibration and Validation Methodology for Large-Scale Traffic Simulations in SUMO | Juan Alberto Gallardo-Gómez {Juan Alberto Gallardo-Gómez Dblpddbxdjgd}; Fernando Díaz-del-Río {Fernando Díaz-del-Río Dblpdcxdeii}; María José Morón-Fernández {María José Morón-Fernández Dblpdhdxjgdf}; Jose-Luis Guisado-Lizar {Jose-Luis Guisado-Lizar Dblpjexbdgc}
+@session Panels | Ingrid Zechmeister
+@panel The healthcare system under pressure: how data and simulation can help when resources are limited | Nikolas Popper {Niki Popper Dblpcfxgfcd} [moderator]; Katharina Reich; Tanja Stamm {Tanja Stamm Dblpbdbxhaec}; Michael Müller; Elisabeth Bräutigam
+@panel Shaping Health Futures with Simulation and AI: A Digital Humanism Perspective, From Epidemiology to Policy | Mark Jit {Mark Jit Dblpbjjxdbjg}; Tyll Krüger {Tyll Krüger Dblphbxbdab}; Adelinde Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}; Peter Knees {Peter Knees Dblpaexgbgi}; Nikolas Popper {Niki Popper Dblpcfxgfcd}; Erich Prem {Erich Prem Dblpfcxehj}
+@session Simulation-based Optimization | Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}; Wei Xie {Wei Xie Dblpihxbabayba}
+Dimensional Peeking for Low-Variance Gradients in Zeroth-Order Discrete Optimization via Simulation | Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}; Wentong Cai {Wentong Cai Dblpidxdbhj}
+Optimizing Interventions for Agent-Based Infectious Disease Simulations | Anja Wolpers {Anja Wolpers Dblpcijxeeaj}; Johannes Ponge {Johannes Ponge Dblpbjfxbdjg}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+@session Simulation Algorithms I | Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}
+@journal Continuous Fluid Modeling of Credit-Based Flow Control for HPC Interconnection Networks | Andres Lopez {Andres Lopez Dblpdgxbafdj}; Kevin A. Brown {Kevin A. Brown Dblpbfaxjjci}; Jason Liu {Jason Liu Dblpahxgibjyb}
+Event Detection in Hybrid Simulation | Priom Biswas {Priom Biswas Dblpdfgxfdch}; Thomas Kuhn {Thomas Kuhn Dblpijxcgggyb}; Dishant Mahajan {Dishant Mahajan Dblpeeaxjiib}; Philipp Zech {Philipp Zech Dblpcfxhifd}; Pedram Mirelmi {Pedram Mirelmi Dblpeecxahbc}
+@session Simulation Algorithms II | Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}
+Grid Checkpointing in Speculative Simulation | Andrea Mazzucchi {Andrea Mazzucchi Dblpfbxibfe}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+EBA: an Event-Buffer Allocator Specifically Suited for Parallel Discrete Event Simulation | Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+@session Automation in Modeling and Simulation | Natasa Miskov-Zivanov {Natasa Miskov-Zivanov Dblpcfxcjbf}; Pia Wilsdorf {Pia Wilsdorf Dblpcbhxehjc}
+@journal Sense, Think, Act, Reflect: Distilling Fast and Interpretable Decision Functions from LLM-Driven Crowds | Yichi Zhang {Yichi Zhang Dblpigxhafe}; Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}; Wen Jun Tan {Wen Jun Tan Dblpbbhxgjih}; Wentong Cai {Wentong Cai Dblpidxdbhj}
+On Integrating Resilience and Human Oversight into LLM-Assisted Modeling Workflows for Digital Twins | Lekshmi Premkumar {Lekshmi Premkumar Dblpdhixcdid}; Neha V. Karanjkar {Neha V. Karanjkar Dblpihxjbca}
+@session Keynote 2 | Adelinde Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+@keynote Monitoring Spatially Distributed Cyber-Physical Systems | Ezio Bartocci {Ezio Bartocci Dblpbxeziobartocci}
+@session Test of Time Award | Srikanth Yoginath {Srikanth B. Yoginath Dblpyxsrikanthbyoginath}
+@invited Test of Time Award: Automatic Generation of Reversible C++ Code and Its Performance in a Scalable Kinetic Monte-Carlo Application (PADS 2016) | Markus Schordan {Markus Schordan Dblpgjxdcbc}; Tomas Oppelstrup {Tomas Oppelstrup Dblpehxjheh}; David Jefferson {David R. Jefferson Dblpcbxffhj}; Peter D. Barnes Jr. {Peter D. Barnes Jr. Dblpbedxjdaa}; Daniel Quinlan {Daniel J. Quinlan Dblpbdxcbhg}
+@session Digital Twins | Dong Jin {Dong Jin Dblpggxdgayd}; Wes Brewer {Wesley Brewer Dblpgdxfhfe}
+Data-Plane Programmable Network Emulation Testbed with Dynamic Hardware Offloading | Luke Waind {Luke Waind Dblpdgdxjhei}; Dong Jin {Dong Jin Dblpggxdgayd}
+Accelerating Work-Building Assignments for Large-Scale Urban Digital Twins Using Regression Models | Bricen Raynold {Bricen Raynold Dblpeecxbcee}; Dhananjai M. Rao {Dhananjai M. Rao Dblpcfexdcjc}
+Frequency-Based Partitioning for Modular Validation of Stochastic Petri Net Digital Twin Models | Ashkan Zare {Ashkan Zare Dblpdihxjeaj}; Sanja Lazarova-Molnar {Sanja Lazarova-Molnar Dblpecxdejg}
+@session Reproducibility Reports | 
+Reproducibility Report for the Paper: "EBA: an Event-Buffer Allocator Specifically Suited for Parallel Discrete Event Simulation" | Luca Pepè Sciarria {Luca Pepè Sciarria Dblpcggxcceb}
+RCR Report for the Paper: "On the Modelling of Aggregated Behaviour for Simulation: An Event-Based Architecture" | Justin Noah Kreikemeyer {Justin Noah Kreikemeyer Dblpcghxcfge}
+Reproducibility Report for the Paper: "Grid Checkpointing in Speculative Simulation' | Luca Pepè Sciarria {Luca Pepè Sciarria Dblpcggxcceb}
+Reproducibility Report for the Paper: "Optimizing Interventions for Agent-Based Infectious Disease Simulations" | Federica Montesano {Federica Montesano Dblpdccxjief}
+Reproducibility Report: Attack Graph driven Discrete Event Simulation for Security Assessment in Power Systems | Matteo Ciccaglione {Matteo Ciccaglione Dblpeahxbgfi}
+Reproducibility Report for the Paper: "Dimensional Peeking for Low-Variance Gradients in Zeroth-Order Discrete Optimization via Simulation" | Matteo Federico {Matteo Federico Dblpecjxajhe}
+Reproducibility Report for the Paper: "On Integrating Resilience and Human Oversight into LLM-Assisted Modeling Workflows for Digital Twins" | Matteo Federico {Matteo Federico Dblpecjxajhe}
+Reproducibility Report for the Paper: "Modeling and Simulation of Internal Migration using Machine Learning Regression and the Gravity Model of Migration" | Yichi Zhang {Yichi Zhang Dblpigxhafe}
+Reproducibility Report for the Paper: "DDoSimu5G: A Simulator to Model D2D Botnet DDoS Traffic Loads on 5G Components" | Simone Bauco {Simone Bauco Dblpeahxcbhe}
+Reproducibility Report for the Paper: "Mathematical Modeling Framework for Comparison of Vaccination Strategies for Different Diseases" | Ameya Shrikant {Ameya Shrikant Dblpedjxgfbb}

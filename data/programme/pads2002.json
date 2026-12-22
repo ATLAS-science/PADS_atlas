@@ -1,0 +1,190 @@
+{
+ "year": 2002,
+ "source": "https://listserver.risc.jku.at/pipermail/acpc-l/2002-March/000381.html",
+ "read": "2026-12-22",
+ "note": "the preliminary programme sent out in March 2002; the chairs of the sessions, the title of the opening keynote and the second keynote speaker are not named there",
+ "sessions": [
+  {
+   "title": "Tutorial",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial on PADS",
+     "authors": [
+      "David M. Nicol {David M. Nicol Dblpnxdavidmnicol}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Opening keynote",
+     "authors": [
+      "David M. Nicol {David M. Nicol Dblpnxdavidmnicol}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Conservative Simulation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Conservative simulation using distributed-shared memory",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The lookahead in a user-transparent conservative parallel simulator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Addressing blocking and scalability in critical channel traversing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimistic Simulation I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "XSim: real-time analytic parallel simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Pal: a new fossil collector for time warp",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Early cancellation: an active NIC optimization for time-warp",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Virtual Environments and HLA",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Critical causality in distributed virtual environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A scalable architecture for supporting interactive games on the internet",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of a sort-based matching algorithm for DDM",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Simulation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lookahead revisited in wireless network simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Genesis: a system for large-scale parallel network simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Experiences applying parallel and interoperable network simulation techniques in on-line simulations of military networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Miscellaneous I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Updateable simulation of communication networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analysis of composite synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Stone axes and warhammers: a decade of distributed simulation in aviation research",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panel Discussion",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "Panel discussion",
+     "authors": [
+      "Ernest H. Page {Ernest H. Page Dblpbixdgaa} [moderator]",
+      "Wendell H. Lunceford {Wendell H. Lunceford Dblpbbxdcg} [moderator]"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Optimistic Simulation II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Software control systems for parallel simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conditional checkpoint abort: an alternative semantic for re-synchronization in CCL",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Miscellaneous II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Lookback: a new way of exploiting parallelism in discrete event simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Experiment scheduling in faster-than-real-time simulation",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpnxdavidmnicol": "n/DavidMNicol",
+  "Dblpbixdgaa": "18/3600",
+  "Dblpbbxdcg": "11/326"
+ }
+}

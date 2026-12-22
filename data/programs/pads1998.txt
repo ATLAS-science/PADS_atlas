@@ -1,0 +1,37 @@
+# PADS 1998
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://listserver.risc.jku.at/pipermail/acpc-l/1998-March/000046.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 22 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Optimism | Brian Unger {Brian W. Unger Dblpuxbrianunger}
+@keynote Optimism on a Global Scale | David Jefferson {David R. Jefferson Dblpcbxffhj}
+@session Concurrency Analysis and Conservative Methods | Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Scalability, Locality, Partitioning and Synchronization PDES | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Generalizing Lookahead - Behavioral Prediction in Distributed Simulation | Jörn W. Janneck {Jörn W. Janneck Dblphjxcbeb}
+A Nonblocking Algorithm for the Distributed Simulation of FCFS Queueing Networks with Irreducible Markovian Routing | Manish Gupta {Manish Gupta Dblpgxmanishguptah}; Anurag Kumar {Anurag Kumar Dblpddxchebyb}
+@session Optimistic Methods I | Stephen J. Turner {Stephen John Turner Dblptxstephenjohnturner}
+Performance Analysis of Time Warp Simulation with Cascading Rollbacks | Seng Chuan Tay {Seng Chuan Tay Dblpcbxfcgj}; Yong Meng Teo {Yong Meng Teo Dblpchxdcia}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}
+Fault-Tolerant Distributed Simulation | Om P. Damani {Om P. Damani Dblpifxcghb}; Vijay K. Garg {Vijay K. Garg Dblpgxvijaykgarg}
+Dynamic Load Balancing in Parallel Discrete Event Simulation for Spatially Explicit Problems | Ewa Deelman {Ewa Deelman Dblpdxewadeelman}; Boleslaw K. Szymanski {Boleslaw K. Szymanski Dblpsxbkszymanski}
+@session Optimistic Methods II | Sudhir Srinivasan {Sudhir Srinivasan Dblpjjxcfdb}
+A Probabilistic Event Scheduling Policy for Optimistic Parallel Discrete Event Simulation | Tapas K. Som {Tapas K. Som Dblpffxcehi}; Robert G. Sargent {Robert G. Sargent Dblpfdxbij}
+Optimizing Communication in Time-Warp Simulators | Malolan Chetlur {Malolan Chetlur Dblpefxeffg}; Nael B. Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}; Radharamanan Radhakrishnan {Radharamanan Radhakrishnan Dblpbhxfgif}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+Event History Based Sparse State Saving in Time Warp | Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+@session Pseudorandom Number Generation | Alois Ferscha {Alois Ferscha Dblpfxaloisferscha}
+@keynote Don't Trust Parallel Monte Carlo! | Peter Hellekalek {Peter Hellekalek Dblpgexfhih}
+Linear and Inversive Pseudorandom Numbers for Parallel and Distributed Simulation | Karl Entacher {Karl Entacher Dblphgxbfja}; Andreas Uhl {Andreas Uhl Dblpuxandreasuhl}; Stefan Wegenkittl {Stefan Wegenkittl Dblpihxeggf}
+@session Run-Time Support | David Bruce {David Bruce Dblpeexcejd}
+Dynamic Virtual Logical Processes | Maria Hybinette {Maria Hybinette Dblphxmariahybinette}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Synchronized Data Distribution Management in Distributed Simulations | Ivan Tacic {Ivan Tacic Dblpifxbjej}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Implementation of Reductions in Support of PDES on a Network of Workstations | Sudhir Srinivasan {Sudhir Srinivasan Dblpjjxcfdb}; Margaret J. Lyell {Margaret J. Lyell Dblpfixfbef}; Paul F. Reynolds Jr. {Paul F. Reynolds Jr. Dblpfjxfgja}; Jeff Wehrwein {Jeff Wehrwein Dblphexcaba}
+@session Applications | Philip Wilsey {Philip A. Wilsey Dblpibxgceb}
+A Methodology for Automating the Parallelization of Manufacturing Simulations | Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Chu-Cheow Lim {Chu-Cheow Lim Dblpjhxehje}; Yoke-Hean Low {Yoke-Hean Low Dblplxmalcolmyokeheanlow}; Wen-Jing Hsu {Wen-Jing Hsu Dblpcgxeifa}; Shell-Ying Huang {Shell-Ying Huang Dblpgbxdbbj}
+Shared Memory Implementation of a Parallel Switch-Level Circuit Simulator | Yuan Chen {Yuan Chen Dblpffxgjfi}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}
+Conservative Simulation of Load-Balanced Routing in a Large ATM Network model | Cong Duc Pham {Cong Duc Pham Dblpbidxbace}; H. Brunst {H. Brunst Dblpdjxbdh}; Serge Fdida {Serge Fdida Dblpdfxeifi}
+@session Work in Progress | David Nicol {David M. Nicol Dblpnxdavidmnicol}
+@session Simulating Wireless Systems | Robert Rönngren {Robert Rönngren Dblpjexhfi}
+GloMoSim: A Library for Parallel Simulation of Large-Scale Wireless Networks | Xiang Zeng {Xiang Zeng Dblpebxhacb}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}; Mario Gerla {Mario Gerla Dblpgxmariogerla}
+WiPPET, a Virtual Testbed for Parallel Simulations of Wireless Networks | Jignesh S. Panchal {Jignesh S. Panchal Dblpdadxjbji}; Owen Kelly {Owen Kelly Dblpcbxebae}; Jie Lai {Jie Lai Dblpgdxedgd}; Narayan B. Mandayam {Narayan B. Mandayam Dblpbbxcgfh}; Andrew T. Ogielski {Andrew T. Ogielski Dblpdgxdbdh}; Roy D. Yates {Roy D. Yates Dblpyxroydyates}
+Rapid Simulation of Wireless Systems | L. Felipe Perrone {L. Felipe Perrone Dblpaaxfcbd}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+@session Simulating Communication Systems | Rajive Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}
+Nops: A Conservative Parallel Simulation Engine for TeD | Anna L. Poplawski {Anna L. Poplawski Dblpigxgci}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Applying a Modified Chandy-Misra Algorithm to the Distributed Simulation of a Cellular Network | Jari Porras {Jari Porras Dblpggxheb}; Jouni Ikonen {Jouni Ikonen Dblpcdxhbd}; Jarmo Harju {Jarmo Harju Dblpjaxgecb}

@@ -1,0 +1,217 @@
+{
+ "year": 1998,
+ "source": "https://listserver.risc.jku.at/pipermail/acpc-l/1998-March/000046.html",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Optimism",
+   "chairs": [
+    "Brian Unger {Brian W. Unger Dblpuxbrianunger}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Optimism on a Global Scale",
+     "authors": [
+      "David Jefferson {David R. Jefferson Dblpcbxffhj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Concurrency Analysis and Conservative Methods",
+   "chairs": [
+    "Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Scalability, Locality, Partitioning and Synchronization PDES",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generalizing Lookahead - Behavioral Prediction in Distributed Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Nonblocking Algorithm for the Distributed Simulation of FCFS Queueing Networks with Irreducible Markovian Routing",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimistic Methods I",
+   "chairs": [
+    "Stephen J. Turner {Stephen John Turner Dblptxstephenjohnturner}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance Analysis of Time Warp Simulation with Cascading Rollbacks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fault-Tolerant Distributed Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Dynamic Load Balancing in Parallel Discrete Event Simulation for Spatially Explicit Problems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimistic Methods II",
+   "chairs": [
+    "Sudhir Srinivasan {Sudhir Srinivasan Dblpjjxcfdb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Probabilistic Event Scheduling Policy for Optimistic Parallel Discrete Event Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Communication in Time-Warp Simulators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Event History Based Sparse State Saving in Time Warp",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Pseudorandom Number Generation",
+   "chairs": [
+    "Alois Ferscha {Alois Ferscha Dblpfxaloisferscha}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Don't Trust Parallel Monte Carlo!",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Linear and Inversive Pseudorandom Numbers for Parallel and Distributed Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Run-Time Support",
+   "chairs": [
+    "David Bruce {David Bruce Dblpeexcejd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamic Virtual Logical Processes",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synchronized Data Distribution Management in Distributed Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Implementation of Reductions in Support of PDES on a Network of Workstations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Philip Wilsey {Philip A. Wilsey Dblpibxgceb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Methodology for Automating the Parallelization of Manufacturing Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Shared Memory Implementation of a Parallel Switch-Level Circuit Simulator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Conservative Simulation of Load-Balanced Routing in a Large ATM Network model",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Work in Progress",
+   "chairs": [
+    "David Nicol {David M. Nicol Dblpnxdavidmnicol}"
+   ],
+   "items": []
+  },
+  {
+   "title": "Simulating Wireless Systems",
+   "chairs": [
+    "Robert Rönngren {Robert Rönngren Dblpjexhfi}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GloMoSim: A Library for Parallel Simulation of Large-Scale Wireless Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "WiPPET, a Virtual Testbed for Parallel Simulations of Wireless Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Rapid Simulation of Wireless Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Simulating Communication Systems",
+   "chairs": [
+    "Rajive Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Nops: A Conservative Parallel Simulation Engine for TeD",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applying a Modified Chandy-Misra Algorithm to the Distributed Simulation of a Cellular Network",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcbxffhj": "21/5579",
+  "Dblpuxbrianunger": "u/BrianUnger",
+  "Dblpfxrichardmfujimoto": "f/RichardMFujimoto",
+  "Dblptxstephenjohnturner": "t/StephenJohnTurner",
+  "Dblpjjxcfdb": "99/2531",
+  "Dblpfxaloisferscha": "f/AloisFerscha",
+  "Dblpeexcejd": "44/2493",
+  "Dblpibxgceb": "81/6241",
+  "Dblpnxdavidmnicol": "n/DavidMNicol",
+  "Dblpjexhfi": "94/758",
+  "Dblpbxrbagrodia": "b/RBagrodia"
+ }
+}

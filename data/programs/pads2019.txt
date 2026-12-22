@@ -1,0 +1,54 @@
+# PADS 2019
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2019-Program.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 20 papers of the proceedings placed in their sessions, 17 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the programme names only the speaker of each work of the Ph.D. Colloquium
+@session Keynote 1 | Kevin Jin {Dong Jin Dblpggxdgayd}
+@keynote Practical PDES: Using PDES to Better Understand HPC Systems | Robert B. Ross {Robert B. Ross Dblprxrbross}
+@session HPC and Parallel Simulation | Jason Liu {Jason Liu Dblpahxgibjyb}
+Analyzing Cost-Performance Tradeoffs of HPC Network Designs under Different Constraints using Simulations | Abhinav Bhatele {Abhinav Bhatele Dblpicxgeeb}; Nikhil Jain {Nikhil Jain Dblpeexccid}; Misbah Mubarak {Misbah Mubarak Dblpdixbged}; Todd Gamblin {Todd Gamblin Dblpbjxgfaf}
+Scalable Performance Prediction of Codes with Memory Hierarchy and Pipelines | Gopinath Chennupati {Gopinath Chennupati Dblpbeixaigg}; Nandakishore Santhi {Nandakishore Santhi Dblpdjxcec}; Stephan J. Eidenbenz {Stephan J. Eidenbenz Dblpfexfjcj}
+An Adaptive Non-Blocking GVT Algorithm | Eric Mikida {Eric Mikida Dblpbfhxcigg}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+@session Network Simulation/Emulation | Philippe Giabbanelli {Philippe J. Giabbanelli Dblpaaxbagih}
+Simulation-based Analysis of Network Rules Matching | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Virtual Time Machine for Reproducible Network Emulation | Jin Chen {Jin Chen Dblpadxfcih}; Jiang Liu {Jiang Liu Dblpcdxbaiyba}; Tao Huang {Tao Huang Dblpdexiaiyf}; Jason Liu {Jason Liu Dblpahxgibjyb}
+A Distributed Virtual Time System on Embedded Linux for Evaluating Cyber-Physical Systems | Christopher Hannon {Christopher Hannon Dblpbiaxbihf}; Jiaqi Yan {Jiaqi Yan Dblphjxiaeb}; Yuan-An Liu {Yuan-An Liu Dblpfhxbafh}; Dong Jin {Dong Jin Dblpggxdgayd}
+@session Agent Based Simulation | Wentong Cai {Wentong Cai Dblpidxdbhj}
+CoFluences: Simulating the Spread of Social Influences via a Hybrid Agent-Based/Fuzzy Cognitive Maps Architecture | Philippe J. Giabbanelli {Philippe J. Giabbanelli Dblpaaxbagih}; Michele Fattoruso {Michele Fattoruso Dblpcebxideb}; Max L. Norman {Max L. Norman Dblpcebxieai}
+An Agent-Based Simulation API for Speculative PDES Runtime Environments | Andrea Piccione {Andrea Piccione Dblpcebxiddf}; Matteo Principe {Matteo Principe Dblpcbjxfdja}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Round-based Super-Individuals - Balancing Speed and Accuracy | Pia Wilsdorf {Pia Wilsdorf Dblpcbhxehjc}; Maria E. Pierce {Maria E. Pierce Dblpbhfxehjd}; Jane Hillston {Jane Hillston Dblphxjanehillston}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+Modeling Human Temporal Dynamics in Agent-Based Simulations | James Flamino {James Flamino Dblpcacxcegb}; Weike Dai {Weike Dai Dblpcebxigfd}; Boleslaw K. Szymanski {Boleslaw K. Szymanski Dblpsxbkszymanski}
+@session Keynote 2 | Sanjay Kale {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+@keynote The Post Bandwidth Era: Modeling an Internet Nutrition Label | Anita Nikolich {Anita Nikolich Dblpbhhxdabi}
+@session Applications | Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}
+Mechanisms for Cell-to-cell and Cell-free Spread of HIV-1 in Cellular Automata Models | Philippe J. Giabbanelli {Philippe J. Giabbanelli Dblpaaxbagih}; Cole Freeman {Cole Freeman Dblpcebxidae}; Joshua A. Devita {Joshua A. Devita Dblpcebxiehj}; Nicholas Rosso {Nicholas Rosso Dblpcebxigba}; Zabrina L. Brumme {Zabrina L. Brumme Dblpfgxbbacf}
+Transitioning Spiking Neural Network Simulators to Heterogeneous Hardware | Quang Anh Pham Nguyen {Quang Anh Pham Nguyen Dblpbgfxfbja}; Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Alois C. Knoll {Alois C. Knoll Dblpkxaloisknoll}
+Scaffolded Training Environment for Physics Programming (STEPP): Modeling High School Physics using Concept Maps and State Machines | Midori Kitagawa {Midori Kitagawa Dblpbhcxbifg}; Paul A. Fishwick {Paul A. Fishwick Dblpccxccda}; Michael Kesden {Michael Kesden Dblpcacxabch}; Mary Urquhart {Mary Urquhart Dblpcacxaahi}; Rosanna E. Guadagno {Rosanna E. Guadagno Dblpidxddfh}; Rong Jin {Rong Jin Dblpdaixiedayd}; Ngoc Tran {Ngoc Tran Dblpcacxabah}; Erik Omogbehin {Erik Omogbehin Dblpcebxiffj}; Aditya Prakash {Aditya Prakash Dblpbdgxjiaiyh}; Priyanka Awaraddi {Priyanka Awaraddi Dblpcebxigfe}; Baily Hale {Baily Hale Dblpcebxigdc}; Ken Suura {Ken Suura Dblpcebxigbb}; Aniket Raj {Aniket Raj Dblpcebxifid}; James Stanfield {James Stanfield Dblpcebxigdb}; Henry Vo {Henry Vo Dblpcebxiehi}
+@session Ph.D. Colloquium: Lightning Talks | 
+@poster Analyzing the effect of virtual time on Blockchain emulation | Xiaoliang Wu {Xiaoliang Wu Dblpdcxidadyc}
+@poster In Situ Performance Analysis of Parallel Discrete Event Simulations | Caitlin Ross {Caitlin J. Ross Dblpbiaxbiid}
+@poster Higher-level programmability abstraction for distributed speculative PDES systems | Andrea Piccione {Andrea Piccione Dblpcebxiddf}
+@poster A new CA Model of HIV using point accepted mutations and cell-free viral transmission | Cole Freeman {Cole Freeman Dblpcebxidae}
+@session Ph.D. Colloquium: Social and Biological Models | 
+@poster Efficient Simulation of Cell-Biological Multi-Level Models | Till Köster {Till Köster Dblpcaaxdadf}
+@poster A data-driven computational epidemic modeling to assess the risk of disease outbreaks at global mass gatherings | Sultanah Al-Shammari
+@poster Artificial intelligence planning techniques for emulating agents with application in social services and other social simulations | Bart Gajderowicz {Bart Gajderowicz Dblpaexhbig}
+@poster Methods for combining Fuzzy Cognitive Maps (FCMs) and Agent-Based Modeling (ABM) | Christopher Davis {Christopher W. H. Davis Dblpcfixjchc}
+@session Ph.D. Colloquium: Parallel Simulations and High-Performance Computing | 
+@poster CQSim: An Event-Driven HPC Scheduling Simulator | Yuping Fan {Yuping Fan Dblpcagxeabf}
+@poster Transparent techniques for improved PDES programmability provisioning | Matteo Principe {Matteo Principe Dblpcbjxfdja}
+@poster Adaptive Techniques for Scalable Optimistic Parallel Discrete Event Simulation | Eric Mikida {Eric Mikida Dblpbfhxcigg}
+@poster Towards simulating Exascale HPC Systems | Xin Wang {Xin Wang Dblpbaxfgdaybbf}
+@poster Parallel Simulations of Train Communication Network | Xin Liu {Xin Liu Dblphgxbicayfi}
+@session Ph.D. Colloquium: Machine Learning | 
+@poster Statistical Modeling Based Online Prediction, Detection and Classification of Anomalies in Distribution Power Grids | Christopher Hannon {Christopher Hannon Dblpbiaxbihf}
+@poster Enabling Generalizable Machine Learned Scientific Named Entity Recognition | Roselyne Tchoua {Roselyne Tchoua Dblpbaxbjcb}
+@session Network Simulation/Emulation II | Navonil Mustafee {Navonil Mustafee Dblpaexdgdd}
+Fit Fly: A Case Study on Interconnect Innovation through Parallel Simulation | Neil McGlohon {Neil McGlohon Dblpbfgxabhj}; Noah Wolfe {Noah Wolfe Dblpbgbxgghe}; Misbah Mubarak {Misbah Mubarak Dblpdixbged}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}
+Virtual-Time-Accelerated Emulation for Blockchain Network and Application Evaluation | Xiaoliang Wu {Xiaoliang Wu Dblpdcxidadyc}; Jiaqi Yan {Jiaqi Yan Dblphjxiaeb}; Dong Jin {Dong Jin Dblpggxdgayd}
+Modeling and Analysis of Application Interference on Dragonfly+ | Yao Kang {Yao Kang Dblpcebxiebi}; Xin Wang {Xin Wang Dblpbaxfgdaybbf}; Neil McGlohon {Neil McGlohon Dblpbfgxabhj}; Misbah Mubarak {Misbah Mubarak Dblpdixbged}; Sudheer Chunduri {Sudheer Chunduri Dblpbjcxdhjd}; Zhiling Lan {Zhiling Lan Dblpahxcaah}
+@session Modeling Methodology | Zhiling Lan {Zhiling Lan Dblpahxcaah}
+From Effects to Causes: Reversible Simulation and Reverse Exploration of Microscopic Traffic Models | Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}; Jordan Ivanchev {Jordan Ivanchev Dblpbhexijch}; David Eckhoff {David Eckhoff Dblpecxjifb}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Alois C. Knoll {Alois C. Knoll Dblpkxaloisknoll}
+Capturing and Reporting Provenance Information of Simulation Studies Based on an Artifact-Based Workflow Approach | Andreas Ruscheinski {Andreas Ruscheinski Dblpcbcxfgcf}; Pia Wilsdorf {Pia Wilsdorf Dblpcbhxehjc}; Marcus Dombrowsky {Marcus Dombrowsky Dblpccgxaaae}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+Using Scientific Visualization Techniques to Visualize Parallel Network Simulations | Caitlin J. Ross {Caitlin J. Ross Dblpbiaxbiid}; Noah Wolfe {Noah Wolfe Dblpbgbxgghe}; Mark Plagge {Mark Plagge Dblpbdcxdijf}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Misbah Mubarak {Misbah Mubarak Dblpdixbged}; Robert B. Ross {Robert B. Ross Dblprxrbross}
+Proactive Service Recovery in Emergency Departments: A Hybrid Modelling Approach using Forecasting and Real-Time Simulation | Alison Harper {Alison Harper Dblpcbcxffei}; Navonil Mustafee {Navonil Mustafee Dblpaexdgdd}

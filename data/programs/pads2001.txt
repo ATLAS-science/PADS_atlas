@@ -1,0 +1,36 @@
+# PADS 2001
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://biblio.cerist.dz/hrbdonf5214/ouvrages/00000000000000592029000000_2.pdf (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 22 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the contents pages of the proceedings; the chairs of the sessions, the members of the panel "Large Scale Network Modeling" and the title of the keynote are not named there
+@session Keynote Address | 
+@keynote Keynote Address | Sri Kumar {Sri Kumar Dblpfixbhaa}
+@session Conservative Simulation | 
+Improving lookahead in parallel discrete event simulations of large-scale applications using compiler analysis | Ewa Deelman {Ewa Deelman Dblpdxewadeelman}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}; Rizos Sakellariou {Rizos Sakellariou Dblpeixc}; Vikram S. Adve {Vikram S. Adve Dblphixeedi}
+Looking ahead of real time in Hybrid component networks | Kaixin Xu {Kaixin Xu Dblpbgxddaj}; Mineo Takai {Mineo Takai Dblpcexbib}; Jay Martin {Jay Martin Dblpihxeecg}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}
+Lock-free scheduling of logical processes in parallel simulation | Jason Liu {Jason Liu Dblpahxgibjyb}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; King Tan {King Tan Dblpafxchca}
+@session Optimistic Simulation I | 
+The dependence list in time warp | Jing Lei Zhang {Jing Lei Zhang Dblpjbxeicj}; Carl Tropper {Carl Tropper Dblptxcarltropper}
+Learning not to share | Jason Liu {Jason Liu Dblpahxgibjyb}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Semi-asynchronous checkpointing for optimistic simulation on a Myrinet based NOW | Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}; Andrea Santoro {Andrea Santoro Dblpiexegie}
+@session HLA | 
+Hierarchical federations: an architecture for information hiding | Wentong Cai {Wentong Cai Dblpidxdbhj}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Boon-Ping Gan {Boon-Ping Gan Dblpcaxeeca}
+An agent-based DDM for high level architecture | Gary S. H. Tan {Gary S. H. Tan Dblphhxbfaa}; Liang Xu {Liang Xu Dblpfexdeca}; Farshad Moradi {Farshad Moradi Dblpgexffjg}; Simon J. E. Taylor {Simon J. E. Taylor Dblpeixgiei}
+A causality based time management mechanism for federated simulation | Bu-Sung Lee {Bu-Sung Lee Dblplxbusunglee}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Junlan Zhou {Junlan Zhou Dblpgfxbfdc}
+The resource sharing system: dynamic federate mapping for HLA-based distributed simulation | Johannes Lüthi {Johannes Lüthi Dblpigxbccc}; Steffen Großmann {Steffen Großmann Dblpigxdjfh}
+@session Applications | 
+A parallel object-oriented manufacturing simulation language | Ye Zhang {Ye Zhang Dblpbehxaejh}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}
+Practical parallel simulation applied to aviation modeling | Frederick Wieland {Frederick Wieland Dblpjbxecge}
+Using quad trees for parallelizing conflict detection in a sequential simulation | Frederick Wieland {Frederick Wieland Dblpjbxecge}; David Carnes {David Carnes Dblpjfxffhd}; Gregory Schultz {Gregory Schultz Dblpgaxgbef}
+@session Optimistic Simulation II | 
+Virtual time synchronization over unreliable network transport | Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Consistent modeling of distributed mutual exclusion protocol using optimistic simulation | Yoke-Hean Low {Yoke-Hean Low Dblplxmalcolmyokeheanlow}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Spatio-temporal correlations and rollback distributions in optimistic simulations | Benno J. Overeinder {Benno J. Overeinder Dblpbhxdejg}; Arjen Schoneveld {Arjen Schoneveld Dblpiixfdhd}; Peter M. A. Sloot {Peter M. A. Sloot Dblpibxfcjc}
+@session Optimistic Simulation III | 
+A scaled version of the elastic time algorithm | Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Causality representation and cancellation mechanism in time warp simulations | Malolan Chetlur {Malolan Chetlur Dblpefxeffg}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+Optimistic simulation of parallel message-passing applications | Thomas Phan {Thomas Phan Dblphexfjff}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}
+@session Optimizing Parallel Simulation | 
+Synchronous relaxation for parallel Ising spin simulations | Boris D. Lubachevsky {Boris D. Lubachevsky Dblpfjxfbfg}; Alan Weiss {Alan Weiss Dblpadxgjbh}
+Speedup of a sparse system simulation | James J. Nutaro {James J. Nutaro Dblpejxcffb}; Hessam S. Sarjoughian {Hessam S. Sarjoughian Dblpaixfffg}
+A probabilistic performance model for conservative simulation protocol | Ha Yoon Song {Ha Yoon Song Dblpgixcbi}
