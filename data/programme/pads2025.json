@@ -1,0 +1,375 @@
+{
+ "year": 2025,
+ "source": "https://sigsim.acm.org/conf/pads/2025/",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [
+    "Wentong Cai {Wentong Cai Dblpidxdbhj}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Phase transitions in Balinese time, music and irrigation management",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Matt Koehler {Matthew T. K. Koehler Dblpacxgjij}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Autonomic Partition-Aware Malleable Microscopic Traffic Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Generative Discrete Event Process Simulation for Hidden Markov Models to Predict Competitor Time-to-Market",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Transformer-Enhanced Stochastic Bounded Confidence Model for Opinion Dynamics",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Agent-based modeling in Economics by Process Algebra",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A New Discrete Event Simulation of Large-Scale Car Traffic at Microscopic Level",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Modeling Methods I",
+   "chairs": [
+    "Adelinde Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DESL: A Literate Programming Language Framework for Interoperable Parallel Discrete Event Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model reduction of infinite rule-based models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Modeling Methods II",
+   "chairs": [
+    "Jerome Feret {Jérôme Feret Dblpfxjeromeferet}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Synopsis: Using (Not-so) Large Language Models to Generate Simulation Models in a Formal DSL: A Study on Reaction Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards dialectic models for documenting and conducting simulation studies: A vision",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Visualization",
+   "chairs": [
+    "Drew Hamilton {Drew Hamilton Dblpggxhcbf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Synopsis: Interactive geospatial stories for flood management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Visualizing Feature Importance of Time Series Data in Discrete-Event Simulations using Shapley Additive Explanations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium Flash Talks",
+   "chairs": [
+    "Justin Kreikemeyer {Justin Noah Kreikemeyer Dblpcghxcfge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Looking for Answers: Gaze and Brain Activity as Simulation Outputs",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance measures and sim-to-real gap assessment of human-autonomy teaming in obstacle avoidance",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Heterogeneous-Performance Aware Elastic Microscopic Traffic Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Generation of Simulators for Processors with Accelerators Running in a Virtualized Environment",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Test of Time Awards",
+   "chairs": [
+    "Jason Liu {Jason Liu Dblpahxgibjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reflection Test of Time: RINSE: the real-time immersive network simulation environment for network security exercises",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Test of Time Award: Transparently Mixing Undo Logs and Software Reversibility for State Recovery in Optimistic PDES",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Privacy and Risk",
+   "chairs": [
+    "David Nicol {David M. Nicol Dblpnxdavidmnicol}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Theory to Estimate, Bound, and Manage Systemic Cyber-Risk",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Synopsis: Privacy Meets Performance: Enhancing Distributed Simulation-based Federated Multi-agent Learning with Privacy-preserving Surrogate Model✱",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Development of a Digital Twin Software for SCADA Focused Anomaly and Intrusion Detection Systems Research",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Simulation Algorithms and Methods I",
+   "chairs": [
+    "Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Out of Order and Causally Correct: Ready-Event Discovery through Data-Dependence Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Improving the Efficiency of Coordinating Timed Events in Distributed Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Simulation Algorithms and Methods II",
+   "chairs": [
+    "Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Directing PDES and Surrogate Models in Loosely Coupled Hybrid Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Slight Stochastic Shifts Suffice: Cross-Trajectory Vectorized Estimation of Simulation Gradients",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Simulation of Computer Networks",
+   "chairs": [
+    "Kevin Jin {Dong Jin Dblpggxdgayd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Synopsis: MFNetSim: A Multi-Fidelity Network Simulation Framework for Multi-Traffic Modeling of Dragonfly Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward a Steady-State Fluid Model of HPC Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulation Framework Architecture for Assessing Dynamic Distributed Network Task Coordination Implementations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Food for Thoughts",
+   "chairs": [
+    "Ernest Page {Ernest H. Page Dblpbixdgaa}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Context, Composition, Automation, and Communication: The C2AC Roadmap for Modeling and Simulation",
+     "authors": [
+      "Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}",
+      "Peter I. Frazier {Peter I. Frazier Dblpddxbhbb}",
+      "Reiner Hähnle {Reiner Hähnle Dblphxreinerhahnle}",
+      "Franziska Klügl {Franziska Klügl-Frohnmeyer Dblpkxfranziskaklugl}",
+      "Fabian Lorig {Fabian Lorig Dblpbcjxjece}",
+      "Bertram Ludäscher {Bertram Ludäscher Dblplxbertramludascher}",
+      "Laura Nenzi {Laura Nenzi Dblpbdbxghbh}",
+      "Cristina Ruiz Martin {Cristina Ruiz Martin Dblpbdexbcfb}",
+      "Bernhard Rumpe {Bernhard Rumpe Dblprxbernhardrumpe}",
+      "Claudia Szabo {Claudia Szabo Dblpbbxbdcf}",
+      "Gabriel A. Wainer {Gabriel A. Wainer Dblpwxgawainer}",
+      "Pia Wilsdorf {Pia Wilsdorf Dblpcbhxehjc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "talk",
+     "title": "Intelligent Modeling and Simulation LifeCycle",
+     "authors": [
+      "Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}",
+      "Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}",
+      "Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}",
+      "Margaret Loper {Margaret L. Loper Dblpebxbgd}",
+      "Wen Jun Tan {Wen Jun Tan Dblpbbhxgjih}",
+      "Verena Wolf {Verena Wolf Dblpaexgagf}",
+      "Wentong Cai {Wentong Cai Dblpidxdbhj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Digital Twins",
+   "chairs": [
+    "Srikanth Yoginath {Srikanth B. Yoginath Dblpyxsrikanthbyoginath}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CQSim+: Symbiotic Simulation for Multi-Resource Scheduling in High-Performance Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Digital Twin of Scalable Quantum Clouds",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RBlockSim: Parallel and Distributed Simulation for Blockchain Benchmarking",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reproducibility Reports",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Out of Order and Causally Correct: Ready-Event Discovery through Data-Dependence Analysis\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"A New Discrete Event Simulation of Large-Scale Car Traffic at Microscopic Level\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"A Digital Twin of Scalable Quantum Clouds\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Improving the Efficiency of Coordinating Timed Events in Distributed Systems\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Towards dialectic models for documenting and conducting simulation studies: A vision\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"RBlockSim: Parallel and Distributed Simulation for Blockchain Benchmarking\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"DESL: A Literate Programming Language Framework for Interoperable Parallel Discrete Event Simulation\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"CQSim+: Symbiotic Simulation for Multi-Resource Scheduling in High-Performance Computing\"",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpidxdbhj": "83/3179",
+  "Dblpacxgjij": "02/6989",
+  "Dblpuxadelindeuhrmacher": "u/AdelindeUhrmacher",
+  "Dblpfxjeromeferet": "f/JeromeFeret",
+  "Dblpggxhcbf": "66/7215",
+  "Dblpcghxcfge": "267/2564",
+  "Dblpahxgibjyb": "07/6819-1",
+  "Dblpnxdavidmnicol": "n/DavidMNicol",
+  "Dblpbhxiehc": "17/8472",
+  "Dblpbfxcije": "15/2894",
+  "Dblpggxdgayd": "66/360-3",
+  "Dblpddxbhbb": "33/1711",
+  "Dblphxreinerhahnle": "h/ReinerHahnle",
+  "Dblpkxfranziskaklugl": "k/FranziskaKlugl",
+  "Dblpbcjxjece": "129/9424",
+  "Dblplxbertramludascher": "l/BertramLudascher",
+  "Dblpbdbxghbh": "131/6717",
+  "Dblpbdexbcfb": "134/1251",
+  "Dblprxbernhardrumpe": "r/BernhardRumpe",
+  "Dblpbbxbdcf": "11/1325",
+  "Dblpwxgawainer": "w/GAWainer",
+  "Dblpcbhxehjc": "217/4792",
+  "Dblpgaxfhhb": "60/5771",
+  "Dblpebxbgd": "41/163",
+  "Dblpbbhxgjih": "117/6987",
+  "Dblpaexgagf": "04/6065",
+  "Dblpbixdgaa": "18/3600",
+  "Dblpyxsrikanthbyoginath": "y/SrikanthBYoginath"
+ }
+}

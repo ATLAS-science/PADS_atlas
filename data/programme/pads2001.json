@@ -1,0 +1,176 @@
+{
+ "year": 2001,
+ "source": "https://biblio.cerist.dz/hrbdonf5214/ouvrages/00000000000000592029000000_2.pdf",
+ "read": "2026-12-22",
+ "note": "the contents pages of the proceedings; the chairs of the sessions, the members of the panel \"Large Scale Network Modeling\" and the title of the keynote are not named there",
+ "sessions": [
+  {
+   "title": "Keynote Address",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote Address",
+     "authors": [
+      "Sri Kumar {Sri Kumar Dblpfixbhaa}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Conservative Simulation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Improving lookahead in parallel discrete event simulations of large-scale applications using compiler analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Looking ahead of real time in Hybrid component networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lock-free scheduling of logical processes in parallel simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimistic Simulation I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The dependence list in time warp",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Learning not to share",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Semi-asynchronous checkpointing for optimistic simulation on a Myrinet based NOW",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "HLA",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hierarchical federations: an architecture for information hiding",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An agent-based DDM for high level architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A causality based time management mechanism for federated simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "The resource sharing system: dynamic federate mapping for HLA-based distributed simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A parallel object-oriented manufacturing simulation language",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Practical parallel simulation applied to aviation modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using quad trees for parallelizing conflict detection in a sequential simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimistic Simulation II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Virtual time synchronization over unreliable network transport",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Consistent modeling of distributed mutual exclusion protocol using optimistic simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spatio-temporal correlations and rollback distributions in optimistic simulations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimistic Simulation III",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A scaled version of the elastic time algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Causality representation and cancellation mechanism in time warp simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimistic simulation of parallel message-passing applications",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimizing Parallel Simulation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Synchronous relaxation for parallel Ising spin simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speedup of a sparse system simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A probabilistic performance model for conservative simulation protocol",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpfixbhaa": "58/1700"
+ }
+}

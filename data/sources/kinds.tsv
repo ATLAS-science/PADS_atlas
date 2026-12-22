@@ -1,0 +1,109 @@
+# Records that are not research papers of PADS. Read by tools/import_dblp.py. Everything not listed here is a paper.
+# keynote, invited: talks printed in the proceedings.
+# poster: works of one or two pages (posters, work in progress) and the works of the Ph.D. Colloquium.
+# key, kind, year, pages, title
+conf/pads/Hellekalek98	keynote	1998	82-89	Don't Trust Parallel Monte Carlo!
+conf/pads/Page99	keynote	1999	2-9	Beyond Speedup: PADS, the HLA and Web-based Simulation.
+conf/pads/Lunceford00	keynote	2000	3	Advanced distributed simulation: what we learned, where to go next (keynote speech).
+conf/pads/Wieland00	keynote	2000	81	Strategies for success in parallel simulation applications (keynote speech).
+conf/pads/ShiPF03	poster	2003	181	Power-aware State Dissemination in Mobile Distributed Virtual Environments.
+conf/pads/Ferscha04	keynote	2004	3	Virtual space.
+conf/pads/DeGroot05	keynote	2005	3	Modeling and Simulating the Brain as a System.
+conf/pads/Tolk06	keynote	2006	55	What Comes After the Semantic Web - PADS Implications for the Dynamic Web.
+conf/pads/SimmondsU06	poster	2006	129	Model-Based Services for Computing Grid Performance Analyses & Tuning.
+conf/pads/Ould-Ahmed-VallRH06	poster	2006	130	The Reconfiguration Problem in Sensor Networks: An Optimization Approach.
+conf/pads/HuangCTHZLFA06	poster	2006	131	A Generic Symbiotic Simulation Framework.
+conf/pads/KennedyT06	poster	2006	132	Intelligent Management of Data Driven Simulations to Support Model Building.
+conf/pads/PeschlowM06	poster	2006	133	Towards an Efficient Branching Mechanism for Simultaneous Events in Distributed Simulation.
+conf/pads/Perumalla06a	poster	2006	134	Parallel Execution of Region-Scale Evacuation Traffic Models.
+conf/pads/MustafeeTKB06	poster	2006	135	NBS Supply Chain Simulation using Simul8 and HLA.
+conf/pads/Lendermann06	keynote	2006	139	Distributed Simulation in Manufacturing and Logistics.
+conf/pads/Zyda07	keynote	2007	3	A Look at the Future of Networked and Mobile Entertainment.
+conf/pads/Towsley08	keynote	2008	3	Mobility Models for Wireless Networks: Challenges, Pitfalls, and Successes.
+conf/pads/CasalicchioG08	poster	2008	147	Federated Agent Based Modeling and Simulation: an Approach for Complex Critical Systems Analysis.
+conf/pads/DAngeloR08	poster	2008	148	Parallel and Distributed Simulation of Coalition Structure Generation in Cooperative Multi-agent Systems.
+conf/pads/Barros08	poster	2008	149	A Formal Definition of Dynamic Structure Hybrid Simulation Model.
+conf/pads/Crowley08	poster	2008	150	A Dynamic Publish-Subscribe Network for Distributed Simulation.
+conf/pads/HolvoetC08	poster	2008	151	Managing Computational Complexity of Large-Scale Traffic Micro-Simulations.
+conf/pads/MarinescuM08	poster	2008	152	A Parallel Simulator for Quantum Fault Tolerance in the Presence of Correlated Errors.
+conf/pads/TaylorTS08	poster	2008	153	Clarifying Interoperability: The SISO CSPI PDG Standard for Commercial Off-The-Shelf Simulation Package Interoperability Reference Models.
+conf/pads/Perumalla08	poster	2008	154	Efficient Execution on GPUs of Field-Based Vehicular Mobility Models.
+conf/pads/Hill11	invited	2011	1	Distribution of Random Streams in Stochastic Models in the Age of Multi-Core and Manycore Processors.
+conf/pads/Taylor11	invited	2011	1	Realising Parallel and Distributed Simulation in Industry: A Roadmap.
+conf/pads/Wainer14	keynote	2014	1-2	Applying modeling and simulation for development of embedded systems.
+conf/pads/IveyRS14	poster	2014	163-164	Phold performance for distributed network simulation under conservative synchronization methods in ns-3.
+conf/pads/JinN14	poster	2014	165-166	Securing industrial control systems with a simulation-based verification system.
+conf/pads/DeLuca14	keynote	2014	213-214	The earth system modeling framework: interoperability infrastructure for high performance weather and climate models.
+conf/pads/Theodoropoulos15	keynote	2015	1	Simulation in the era of Big Data: Trends and Challenges.
+conf/pads/HowellMF15	poster	2015	43-44	Layered Simluations for Teaching Methodologies.
+conf/pads/GarroFCSAT15	poster	2015	45-46	A Prototype HLA Development Kit: Results from the 2015 Simulation Exploration Experience.
+conf/pads/LinZDCWL15	poster	2015	71-72	Fidelity Evaluation based Time Dilation in Hybrid Network Emulation.
+conf/pads/StoffersSGW15	poster	2015	73-74	Analyzing Data Dependencies for Increased Parallelism in Discrete Event Simulation.
+conf/pads/Strassburger15	poster	2015	97-98	Towards HLA-based Optimistic Synchronization with CSPs.
+conf/pads/FujimotoB15	poster	2015	99-100	On Energy Consumption in Distributed Simulations.
+conf/pads/Kacsuk15	keynote	2015	125-126	Enabling Distributed Simulations Using Big Data and Clouds.
+conf/pads/SehiliCS15	poster	2015	169-170	Management of Ubiquitous Systems with a Mobile Application Using Discrete Event Simulations.
+conf/pads/MustafeeSSG15	poster	2015	171-172	An Application of Distributed Simulation for Hybrid Modeling of Offshore Wind Farms.
+conf/pads/HuangL15	poster	2015	195-196	Improving Computational Performance of Simulation-based Heuristic Algorithms for Job Sequencing.
+conf/pads/ZhangVMQ15	poster	2015	197-198	Agent-based Modeling of Large-scale Complex Social Interactions.
+conf/pads/EllulCS15	poster	2015	257-258	Big Data Decision Making Based on Predictive Data Analysis Using DEVS Simulations.
+conf/pads/Darema16	keynote	2016	1	InfoSymbioticSystems/DDDAS and Large-Scale Dynamic Data and Large-Scale Big Computing for Smart Systems.
+conf/pads/Jefferson16	keynote	2016	87	The Future of Parallel Discrete Event Simulation.
+conf/pads/Gewaltig17	keynote	2017	1	Towards Simulating the Human Brain.
+conf/pads/Son17	keynote	2017	39	An Integrated Human Decision Making Model under Extended Belief-Desire-Intention Framework.
+conf/pads/Taufer18	keynote	2018	1	Modeling the Next-Generation High Performance Schedulers.
+conf/pads/Cortes18	keynote	2018	3-4	Runtime Aware Architectures.
+conf/pads/Adolfy20	keynote	2020	61	System and Application Performance Modeling and Simulation in the AI Era.
+conf/pads/Marathe20	keynote	2020	157	High Performance Simulations to Support Real-time COVID19 Response.
+conf/pads/Cline21	keynote	2021	81	Music, Biology, and Math: An Evolutionary Play in the Ecological Theater.
+conf/pads/Combs21	keynote	2021	139	The Digital Patient and the Digital Neighborhood: Implications for Modeling and Simulation in Healthcare.
+conf/pads/AfzalWH22	poster	2022	25-26	Addressing White-box Modeling and Simulation Challenges in Parallel Computing.
+conf/pads/Grigoryan22	poster	2022	27-28	Explainable Artificial Intelligence: Requirements for Explainability.
+conf/pads/ZhuTZ22	poster	2022	29-30	Data Assimilation of Opinion Dynamics Based on Particle Filter.
+conf/pads/KosterUA22	poster	2022	31-32	Towards an Open Repository for Reproducible Performance Comparison of Parallel and Distributed Discrete-Event Simulators.
+conf/pads/WebberPNMSG22	poster	2022	49-50	ACESO: A 3D Agent-Based Simulation of the Interaction Between Immune and Tumor Cells.
+conf/pads/Kagho22	poster	2022	51-52	Effective simulation of on-demand mobility services.
+conf/pads/Zang22	poster	2022	53-54	Simulation of Entanglement Generation and Distribution - Towards Practical Quantum Networks.
+conf/pads/Piccione22	poster	2022	55-56	Comparing Different Event Set Management Strategies in Speculative PDES.
+conf/pads/Foguelman22	poster	2022	57-58	Formal Methods for Modeling and Simulation of Emergent Behavior in Complex Adaptive Systems.
+conf/pads/ChenQJ22	poster	2022	59-60	Cyber-Physical Simulation Testbed for MadIoT Attack Detection and Mitigation.
+conf/pads/Siguenza-Torres23	poster	2023	44-45	Towards a Performance-Aware Partitioning Algorithm for Cloud-Based Microscopic Vehicle Traffic Simulations.
+conf/pads/KosterU23	poster	2023	46-47	Efficient Execution for Domain Specific Languages: Comparing Two Approaches for Demography and Cellular Biology.
+conf/pads/DantasMY23	poster	2023	48-49	Autonomous Agent for Beyond Visual Range Air Combat: A Deep Reinforcement Learning Approach.
+conf/pads/Poudel23	poster	2023	50-51	Storage System Trace Characterization, Compression, and Synthesis using Machine Learning - An Extended Abstract.
+conf/pads/ChenHQJ23	poster	2023	52-53	Combining Power Simulation and Programmable Network Emulation for Smart Grid Security Application Evaluation.
+conf/pads/NajafiL23	poster	2023	54-55	DeepSim: A Transformer Based Model For Fast Simulation And Exploring Computer System Design Space.
+conf/pads/Xu23	poster	2023	56-57	Exploring Machine Learning Models with Spatial-Temporal Information for Interconnect Network Traffic Forecasting.
+conf/pads/Wang23	poster	2023	58-59	A Study of Simulating Heterogeneous Workloads on Large-scale Interconnect Network.
+conf/pads/Pimpini23	poster	2023	60-61	Towards accessible Parallel Discrete Event Simulation of Spiking Neural Networks.
+conf/pads/Tourassi24	keynote	2024	1	Powering Progress in Leadership Computing in the Era of Generative AI and Energy Constraints.
+conf/pads/Zhou24	keynote	2024	2	Data-driven Simulation Optimization in the Age of Digital Twins.
+conf/pads/Premkumar24	poster	2024	57-58	Towards A GUI-Based Automated Model Generation Framework.
+conf/pads/Grigoryan24	poster	2024	59-60	Explainable Artificial Intelligence for Simulation Models.
+conf/pads/DantasMY24	poster	2024	61-62	Loyal Wingman Assessment: Social Navigation for Human-Autonomous Collaboration in Simulated Air Combat.
+conf/pads/Montesano24	poster	2024	63-64	Towards the Optimization of Memory and Data Management in Speculative PDES on Multi-Core Machines.
+conf/pads/Dearing24	poster	2024	65-66	Deep Learning Surrogate Models for Network Simulation.
+conf/pads/Vergara0BYT24	poster	2024	67-68	Federated Digital Twins as an Enabling Technology for Collaborative Decision-Making.
+conf/pads/HuWQJ24	poster	2024	69-70	Synchronized Power Simulation and Programmable Network Emulation Testbed for SCADA System Security Evaluation.
+conf/pads/Cruz-CamachoC24	poster	2024	71-72	Accurate HPC Network Simulations Using Application-Level Approximation.
+conf/pads/Lone24	poster	2024	73-74	Development of an open-source library for supply chain modeling and optimization.
+conf/pads/Diamantopoulos024	poster	2024	75-76	Towards LLM Augmented Discrete Event Simulation of Blockchain Systems.
+conf/pads/WaindCHJ24	poster	2024	77-78	Comparative Analysis and Evaluation of P4-Based Network Emulation Testing Environments.
+conf/pads/Jiang24	poster	2024	79-80	Designing a Time-Driven Simulation Framework for Large-Scale Traffic Networks.
+conf/pads/LansingS25	keynote	2025	1-2	Phase transitions in Balinese time, music and irrigation management.
+conf/pads/Nicol25	invited	2025	3-4	Reflection Test of Time: RINSE: the real-time immersive network simulation environment for network security exercises.
+conf/pads/Cingolani0Q25	invited	2025	5-6	Test of Time Award: Transparently Mixing Undo Logs and Software Reversibility for State Recovery in Optimistic PDES.
+conf/pads/KreikemeyerJWU25	poster	2025	56-57	Synopsis: Using (Not-so) Large Language Models to Generate Simulation Models in a Formal DSL: A Study on Reaction Networks.
+conf/pads/KonevSRCSWV25	poster	2025	63-64	Synopsis: Interactive geospatial stories for flood management.
+conf/pads/ZhangT0Z25	poster	2025	81-82	Synopsis: Privacy Meets Performance: Enhancing Distributed Simulation-based Federated Multi-agent Learning with Privacy-preserving Surrogate Model✱.
+conf/pads/WangBRCL25	poster	2025	120-121	Synopsis: MFNetSim: A Multi-Fidelity Network Simulation Framework for Multi-Traffic Modeling of Dragonfly Systems.
+conf/pads/KimST25	poster	2025	186-187	Looking for Answers: Gaze and Brain Activity as Simulation Outputs.
+conf/pads/MaiSJM25	poster	2025	188-189	Performance measures and sim-to-real gap assessment of human-autonomy teaming in obstacle avoidance.
+conf/pads/Siguenza-Torres25a	poster	2025	190-191	Towards Heterogeneous-Performance Aware Elastic Microscopic Traffic Simulation.
+conf/pads/Mhatre25	poster	2025	192-193	Automatic Generation of Simulators for Processors with Accelerators Running in a Virtualized Environment.
+conf/pads/Brunmeir26	poster	2026	187-188	Simulating Disruptions in Resource-Constrained Project Scheduling Problems with time-varying Resources.
+conf/pads/HeinrichN26	poster	2026	189-190	Hiding Service Latency: A Deterministic Asynchronous Execution Paradigm for Agent-Based Transport Simulations.
+conf/pads/GuoBWJ26	poster	2026	191-192	HPC Congestion Analysis via Programmable Data-Plane Network Emulation.
+conf/pads/MartinU26	poster	2026	193-194	Challenges in calibrating simulation models with stylized facts.
+conf/pads/SkrzypczakU26	poster	2026	195-196	Towards Benchmarking Methods for Learning Chemical Reaction Networks from Time Series Data.
+conf/pads/Gallardo-GomezD26	poster	2026	197-198	An Iterative Calibration and Validation Methodology for Large-Scale Traffic Simulations in SUMO.

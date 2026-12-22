@@ -1,0 +1,280 @@
+{
+ "year": 2012,
+ "source": "https://www.proceedings.com/content/015/015983webtoc.pdf",
+ "read": "2026-12-22",
+ "note": "the contents pages of the proceedings; the keynote speakers come from Crossref (https://doi.org/10.1109/PADS.2012.52); the chairs of the sessions and the titles of the keynotes are not named there",
+ "sessions": [
+  {
+   "title": "Keynotes",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote 1",
+     "authors": [
+      "David M. Nicol {David M. Nicol Dblpnxdavidmnicol}"
+     ]
+    },
+    {
+     "kind": "keynote",
+     "title": "Keynote 2",
+     "authors": [
+      "Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Parallel Simulation Methods",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hierarchical Composite Synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fair and Efficient Dead Reckoning-Based Update Dissemination for Distributed Virtual Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Multi-level Parallelism for Time- and Cost-Efficient Parallel Discrete Event Simulation on GPUs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Multi-Core",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dynamically Adjusting Core Frequencies to Accelerate Time Warp Simulations in Many-Core Processors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A New Approach to Zero-Copy Message Passing with Reversible Memory Allocation in Multi-core Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Characterizing and Understanding PDES Behavior on Tilera Architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Papers and Emerging Research I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "HLA-Based Parallel Simulation: A Case Study",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Discrete Event Simulation for Antisubmarine Searching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cloud-Based Simulation: The State-of-the-Art Computer Simulation Paradigm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SafeBTW: A Scalable Optimistic Yet Non-risky Synchronization Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Vector Time Management Based on Topology Information for HLA/RTI",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Bug Locating Method for the Debugging of Parallel Discrete Event Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Research on GPU-Based Computation Method for Line-of-Sight Queries",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Simplified Belonging Tree for Optimizing Information Transmission on Large-Scale Distributed Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Offline Road Network Partitioning in Distributed Transportation Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Analysis of a Multithreaded PDES Simulator on Multicore Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Feasibility Study on Distributed Simulations of BGP",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Simulation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Open Network Emulator: A Parallel Direct Code Execution Network Simulator",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hybrid Simulation of Packet-Level Networks and Functional-Level Routers",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Realizing Large-Scale Interactive Network Simulation via Model Splitting",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Interest Management and Miscellaneous",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Measuring Information Exposure Attacks on Interest Management",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Enhancement of Collaborative Interest Management Mechanism for P2P Networked Virtual Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Objective-Based Approach for Semantic Validation of Emergence in Component-Based Simulation Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Short Papers and Emerging Research II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Knowledge-Based Simulation Experiment Data Integrative Analysis Technology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sensing-Based Modeling and Service for Conditional Connection of EDEVS Component",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Simulation System Based on OGRE and PhysX for Flexible Aircraft Assembly",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Simulation of Large-Scale Artificial Society on CPU/GPU Mixed Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SEMSim: A Distributed Architecture for Multi-scale Traffic Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Research on a Method of Combat Simulation Creditability Evaluation Based on Event Logic Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Two-Tier Parallel Architecture for Artificial Society Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Latency-Hiding Algorithm for ABMS on Parallel/Distributed Computing Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Radio-Driven Time Synchronization Protocol in Hybrid Simulation Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Research on Quality-Based Data Creditability Evaluating Method in Complex Systems Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data-Driven 4D Visualization for Simulating Highway Construction Processes",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Simulation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Virtual Time Integration of Emulation and Parallel Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Symmetric Multi-threaded Optimistic Simulation Kernels",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Partitioning on Dynamic Behavior for Parallel Discrete Event Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Miscellaneous",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A New Opportunity to Urban Evacuation Analysis: Very Large Scale Simulations of Social Agent Systems in Repast HPC",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exploiting Sensor Spatial Correlation for Dynamic Data Driven Simulation of Wildfire",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Verifying Dynamic Semantic Composability of BOM-Based Composed Models Using Colored Petri Nets",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpnxdavidmnicol": "n/DavidMNicol",
+  "Dblpfxrichardmfujimoto": "f/RichardMFujimoto"
+ }
+}

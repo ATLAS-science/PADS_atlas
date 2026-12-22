@@ -1,0 +1,37 @@
+# PADS 2005
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://dblp.org/db/conf/pads/ (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 1 papers of the proceedings placed in their sessions, 0 talks only in the programme, 30 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   only the keynote printed in the proceedings is known; the sessions are not found yet
+Towards Time-Parallel Road Traffic Simulation | Tobias Kiesling {Tobias Kiesling Dblpcixiii}; Johannes Lüthi {Johannes Lüthi Dblpigxbccc}
+Parallel Event-Driven Neural Network Simulations Using the Hodgkin-Huxley Neuron Model | Collin J. Lobb {Collin J. Lobb Dblpihxffee}; Zenas C. Chao {Zenas C. Chao Dblpbbhxdgjb}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Steve M. Potter {Steve M. Potter Dblpcaxgbfb}
+Optimistic Parallel Discrete Event Simulations of Physical Systems Using Reverse Computation | Yarong Tang {Yarong Tang Dblpjjxbgad}; Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Homa Karimabadi {Homa Karimabadi Dblpdfxfdhf}; Jonathan Driscoll {Jonathan Driscoll Dblpfhxdafc}; Yuri A. Omelchenko {Yuri A. Omelchenko Dblpigxddii}
+Seven-O'Clock: A New Distributed GVT Algorithm Using Network Atomic Operations | David W. Bauer {David W. Bauer Dblpecxfcib}; Garrett R. Yaun {Garrett R. Yaun Dblpcdxgjbg}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Murat Yuksel {Murat Yuksel Dblpfixcijb}; Shivkumar Kalyanaraman {Shivkumar Kalyanaraman Dblpkxshivkumarkalyanaraman}
+Optimistic Protocol Analysis in a Performance Analyzer and Prediction Tool | Peihan Teo {Peihan Teo Dblpdixghhj}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Zoltan Juhasz {Zoltan Juhasz Dblpajxdhgi}
+µsik - A Micro-Kernel for Parallel/Distributed Simulation Systems | Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+Distributed Worm Simulation with a Realistic Internet Model | Songjie Wei {Songjie Wei Dblpajxcejg}; Jelena Mirkovic {Jelena Mirkovic Dblpijxgbaa}; D. Martin Swany {D. Martin Swany Dblpeexdibb}
+Mobile Contagion: Simulation of Infection and Defense | Everett Anderson {Everett Anderson Dblpdixgcae}; Kevin Eustice {Kevin Eustice Dblpebxggbc}; Shane Markstrum {Shane Markstrum Dblpiexbijj}; Mark H. Hansen {Mark H. Hansen Dblphxmarkhhansen}; Peter L. Reiher {Peter L. Reiher Dblprxplreiher}
+Comparative Study between Analytical Models and Packet-Level Worm Simulations | Monirul Islam Sharif {Monirul Islam Sharif Dblpbjixedgg}; George F. Riley {George F. Riley Dblpcaxgigc}; Wenke Lee {Wenke Lee Dblpcjxfjhg}
+Performance Benchmark of a Parallel and Distributed Network Simulator | Samson Lee {Samson Lee Dblpdexfei}; John Leaney {John Leaney Dblpihxegbc}; Tim O'Neill {Tim O'Neill Dblpcgxgbch}; Mark Hunter {Mark Hunter Dblpjixdie}
+Performance Prediction Using Simulation of Large-Scale Interconnection Networks in POSE | Terry Wilmarth {Terry Wilmarth Dblpdcxfdah}; Gengbin Zheng {Gengbin Zheng Dblpihxgjhb}; Eric J. Bohm {Eric J. Bohm Dblpfaxgahj}; Yogesh Mehta {Yogesh Mehta Dblphcxeghg}; Nilesh Choudhury {Nilesh Choudhury Dblpcbxfajd}; Praveen Jagadishprasad {Praveen Jagadishprasad Dblphixegbd}; Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+RINSE: The Real-Time Immersive Network Simulation Environment for Network Security Exercises | Michael Liljenstam {Michael Liljenstam Dblphjxgcab}; Jason Liu {Jason Liu Dblpahxgibjyb}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Yougu Yuan {Yougu Yuan Dblphhxchjc}; Guanhua Yan {Guanhua Yan Dblpbdxebhh}; Chris Grier {Chris Grier Dblpebxbchj}
+Efficient Simulation of Wireless Networks Using Lazy MAC State Update | Young J. Lee {Young J. Lee Dblpcixgbcd}; George F. Riley {George F. Riley Dblpcaxgigc}
+Simulation of Network Traffic at Coarse Timescales | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Guanhua Yan {Guanhua Yan Dblpbdxebhh}
+Simulating Realistic Packet Routing without Routing Protocols | George F. Riley {George F. Riley Dblpcaxgigc}; Dheeraj Reddy {Dheeraj Reddy Dblpjgxbcdg}
+The WarpIV Simulation Kernel | Jeffrey S. Steinman {Jeff S. Steinman Dblphixeadc}
+Transparent State Management for Optimistic Synchronization in the High Level Architecture | Andrea Santoro {Andrea Santoro Dblpiexegie}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+XTW, A Parallel and Distributed Logic Simulator | Qing Xu {Qing Xu Dblpjdxbjaiye}; Carl Tropper {Carl Tropper Dblptxcarltropper}
+A Preliminary Simulation of the Effect of Scanning Worm Activity on Multicast | Ihab Hamadeh {Ihab Hamadeh Dblpghxbgih}; Jason Hart {Jason Hart Dblphcxdded}; George Kesidis {George Kesidis Dblphjxffhb}; Venkat Pothamsetty {Venkat Pothamsetty Dblphfxbebc}
+Routing Worm: A Fast, Selective Attack Worm Based on IP Address Information | Cliff Changchun Zou {Cliff Changchun Zou Dblpzxcliffchangchunzou}; Donald F. Towsley {Donald F. Towsley Dblptxdonaldftowsley}; Weibo Gong {Weibo Gong Dblpgxweibogong}; Songlin Cai {Songlin Cai Dblpbbxbbej}
+Requirements on Worm Mitigation Technologies in MANETS | Robert G. Cole {Robert G. Cole Dblphbxbjcd}; Nam Phamdo {Nam Phamdo Dblpeixgafa}; Moheeb Abu Rajab {Moheeb Abu Rajab Dblpcfxdjei}; Andreas Terzis {Andreas Terzis Dblpbcxggge}
+Sequential Performance of Asynchronous Conservative PDES Algorithms | Roger Curry {Roger Curry Dblpghxbhaa}; Cameron Kiddle {Cameron Kiddle Dblpdcxccgi}; Rob Simmonds {Rob Simmonds Dblpdbxcdec}; Brian W. Unger {Brian W. Unger Dblpuxbrianunger}
+Merging Parallel Simulation Programs | Abhishek Agarwal {Abhishek Agarwal Dblpedxbjhh}; Maria Hybinette {Maria Hybinette Dblphxmariahybinette}
+Concurrent Replication of Parallel and Distributed Simulations | Luciano Bononi {Luciano Bononi Dblpbxlbononi}; Michele Bracuto {Michele Bracuto Dblpacxfihd}; Gabriele D'Angelo {Gabriele D'Angelo Dblpjcxbcdh}; Lorenzo Donatiello {Lorenzo Donatiello Dblphbxgcha}
+Software Diversity as a Defense against Viral Propagation: Models and Simulations | Adam J. O'Donnell {Adam J. O'Donnell Dblpbcxegga}; Harish Sethu {Harish Sethu Dblpjexfgag}
+Microscopic Simulation of a Group Defense Strategy | Linda Briesemeister {Linda Briesemeister Dblpbhxbgh}; Phillip A. Porras {Phillip A. Porras Dblpeixdhcj}
+Simulation and Analysis on the Resiliency and Efficiency of Malnets | Jun Li {Jun Li Dblplxjunlib}; Toby Ehrenkranz {Toby Ehrenkranz Dblpgdxdcca}; Geoffrey H. Kuenning {Geoffrey H. Kuenning Dblpeexfbfb}; Peter L. Reiher {Peter L. Reiher Dblprxplreiher}
+An Adaptive Interest Management Scheme for Distributed Virtual Environments | Rob Minson {Rob Minson Dblpicxcjbj}; Georgios Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}
+Servicing Provisioning for HLA-Based Distributed Simulation on the Grid | Yong Xie {Yong Xie Dblpagxcecc}; Yong Meng Teo {Yong Meng Teo Dblpchxdcia}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}
+Dynamically Adaptive Partition-Based Data Distribution Management | Bora I. Kumova {Bora I. Kumova Dblpjhxghah}
+@session Keynote | 
+@keynote Modeling and Simulating the Brain as a System | Doug DeGroot {Doug DeGroot Dblpdxdougdegroot}

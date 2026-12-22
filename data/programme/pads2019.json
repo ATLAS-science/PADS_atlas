@@ -1,0 +1,356 @@
+{
+ "year": 2019,
+ "source": "https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2019-Program.htm",
+ "read": "2026-12-22",
+ "note": "the programme names only the speaker of each work of the Ph.D. Colloquium",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Kevin Jin {Dong Jin Dblpggxdgayd}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Practical PDES: Using PDES to Better Understand HPC Systems",
+     "authors": [
+      "Robert B. Ross {Robert B. Ross Dblprxrbross}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "HPC and Parallel Simulation",
+   "chairs": [
+    "Jason Liu {Jason Liu Dblpahxgibjyb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Analyzing Cost-Performance Tradeoffs of HPC Network Designs under Different Constraints using Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scalable Performance Prediction of Codes with Memory Hierarchy and Pipelines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Adaptive Non-Blocking GVT Algorithm",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Network Simulation/Emulation",
+   "chairs": [
+    "Philippe Giabbanelli {Philippe J. Giabbanelli Dblpaaxbagih}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Simulation-based Analysis of Network Rules Matching",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Virtual Time Machine for Reproducible Network Emulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Distributed Virtual Time System on Embedded Linux for Evaluating Cyber-Physical Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Agent Based Simulation",
+   "chairs": [
+    "Wentong Cai {Wentong Cai Dblpidxdbhj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CoFluences: Simulating the Spread of Social Influences via a Hybrid Agent-Based/Fuzzy Cognitive Maps Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Agent-Based Simulation API for Speculative PDES Runtime Environments",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Round-based Super-Individuals - Balancing Speed and Accuracy",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling Human Temporal Dynamics in Agent-Based Simulations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Sanjay Kale {Laxmikant V. Kalé Dblpkxlaxmikantvkale}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Post Bandwidth Era: Modeling an Internet Nutrition Label",
+     "authors": [
+      "Anita Nikolich {Anita Nikolich Dblpbhhxdabi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [
+    "Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Mechanisms for Cell-to-cell and Cell-free Spread of HIV-1 in Cellular Automata Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Transitioning Spiking Neural Network Simulators to Heterogeneous Hardware",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Scaffolded Training Environment for Physics Programming (STEPP): Modeling High School Physics using Concept Maps and State Machines",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium: Lightning Talks",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Analyzing the effect of virtual time on Blockchain emulation",
+     "authors": [
+      "Xiaoliang Wu {Xiaoliang Wu Dblpdcxidadyc}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "In Situ Performance Analysis of Parallel Discrete Event Simulations",
+     "authors": [
+      "Caitlin Ross {Caitlin J. Ross Dblpbiaxbiid}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Higher-level programmability abstraction for distributed speculative PDES systems",
+     "authors": [
+      "Andrea Piccione {Andrea Piccione Dblpcebxiddf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A new CA Model of HIV using point accepted mutations and cell-free viral transmission",
+     "authors": [
+      "Cole Freeman {Cole Freeman Dblpcebxidae}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium: Social and Biological Models",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Efficient Simulation of Cell-Biological Multi-Level Models",
+     "authors": [
+      "Till Köster {Till Köster Dblpcaaxdadf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A data-driven computational epidemic modeling to assess the risk of disease outbreaks at global mass gatherings",
+     "authors": [
+      "Sultanah Al-Shammari"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Artificial intelligence planning techniques for emulating agents with application in social services and other social simulations",
+     "authors": [
+      "Bart Gajderowicz {Bart Gajderowicz Dblpaexhbig}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Methods for combining Fuzzy Cognitive Maps (FCMs) and Agent-Based Modeling (ABM)",
+     "authors": [
+      "Christopher Davis {Christopher W. H. Davis Dblpcfixjchc}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium: Parallel Simulations and High-Performance Computing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "CQSim: An Event-Driven HPC Scheduling Simulator",
+     "authors": [
+      "Yuping Fan {Yuping Fan Dblpcagxeabf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Transparent techniques for improved PDES programmability provisioning",
+     "authors": [
+      "Matteo Principe {Matteo Principe Dblpcbjxfdja}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Adaptive Techniques for Scalable Optimistic Parallel Discrete Event Simulation",
+     "authors": [
+      "Eric Mikida {Eric Mikida Dblpbfhxcigg}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Towards simulating Exascale HPC Systems",
+     "authors": [
+      "Xin Wang {Xin Wang Dblpbaxfgdaybbf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Parallel Simulations of Train Communication Network",
+     "authors": [
+      "Xin Liu {Xin Liu Dblphgxbicayfi}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium: Machine Learning",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Statistical Modeling Based Online Prediction, Detection and Classification of Anomalies in Distribution Power Grids",
+     "authors": [
+      "Christopher Hannon {Christopher Hannon Dblpbiaxbihf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Enabling Generalizable Machine Learned Scientific Named Entity Recognition",
+     "authors": [
+      "Roselyne Tchoua {Roselyne Tchoua Dblpbaxbjcb}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Network Simulation/Emulation II",
+   "chairs": [
+    "Navonil Mustafee {Navonil Mustafee Dblpaexdgdd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Fit Fly: A Case Study on Interconnect Innovation through Parallel Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Virtual-Time-Accelerated Emulation for Blockchain Network and Application Evaluation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling and Analysis of Application Interference on Dragonfly+",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Modeling Methodology",
+   "chairs": [
+    "Zhiling Lan {Zhiling Lan Dblpahxcaah}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "From Effects to Causes: Reversible Simulation and Reverse Exploration of Microscopic Traffic Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Capturing and Reporting Provenance Information of Simulation Studies Based on an Artifact-Based Workflow Approach",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using Scientific Visualization Techniques to Visualize Parallel Network Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Proactive Service Recovery in Emergency Departments: A Hybrid Modelling Approach using Forecasting and Real-Time Simulation",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblprxrbross": "r/RBRoss",
+  "Dblpggxdgayd": "66/360-3",
+  "Dblpahxgibjyb": "07/6819-1",
+  "Dblpaaxbagih": "00/10687",
+  "Dblpidxdbhj": "83/3179",
+  "Dblpbhhxdabi": "177/3018",
+  "Dblpkxlaxmikantvkale": "k/LaxmikantVKale",
+  "Dblpgaxfhhb": "60/5771",
+  "Dblpdcxidadyc": "32/8303-2",
+  "Dblpbiaxbiid": "180/1883",
+  "Dblpcebxiddf": "241/8335",
+  "Dblpcebxidae": "241/8304",
+  "Dblpcaaxdadf": "200/3035",
+  "Dblpaexhbig": "04/7186",
+  "Dblpcfixjchc": "258/9272",
+  "Dblpcagxeabf": "206/4015",
+  "Dblpcbjxfdja": "219/5390",
+  "Dblpbfhxcigg": "157/2866",
+  "Dblpbaxfgdaybbf": "10/5630-115",
+  "Dblphgxbicayfi": "76/1820-58",
+  "Dblpbiaxbihf": "180/1875",
+  "Dblpbaxbjcb": "10/1921",
+  "Dblpaexdgdd": "04/3633",
+  "Dblpahxcaah": "07/2007"
+ }
+}

@@ -1,0 +1,25 @@
+# PADS 1993
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+Selecting the checkpoint interval in time warp simulation | Yi-Bing Lin {Yi-Bing Lin Dblplxyibinglin}; Bruno R. Preiss {Bruno R. Preiss Dblppxbrunorpreiss}; Wayne M. Loucks {Wayne M. Loucks Dblpcbxgjif}; Edward D. Lazowska {Edward D. Lazowska Dblplxedlazowska}
+Parallel algorithms for simulating continuous time Markov chains | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Philip Heidelberger {Philip Heidelberger Dblphxphilipheidelberger}
+Determining initial states for time-parallel simulations | Jain J. Wang {Jain J. Wang Dblpicxgddd}; Marc Abrams {Marc Abrams Dblpjfxfbfc}
+Global synchronization for optimistic parallel discrete event simulation | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+An algorithm for minimally latent global virtual time | Alexander I. Tomlinson {Alexander I. Tomlinson Dblpbhxffhd}; Vijay K. Garg {Vijay K. Garg Dblpgxvijaykgarg}
+On a parallel partitioning technique for use with conservative parallel simulation | Biswajit Nandy {Biswajit Nandy Dblpcaxghda}; Wayne M. Loucks {Wayne M. Loucks Dblpcbxgjif}
+Disseminating critical target-specific synchronization information in parallel discrete event simulations | Carmen M. Pancerella {Carmen M. Pancerella Dblpjjxbajh}; Paul F. Reynolds Jr. {Paul F. Reynolds Jr. Dblpfjxfgja}
+Several unsolved problems in large-scale discrete event simulations | Boris D. Lubachevsky {Boris D. Lubachevsky Dblpfjxfbfg}
+Shared variables in distributed simulation | Horst Mehl {Horst Mehl Dblpiaxchhd}; Stefan Hammes {Stefan Hammes Dblpdcaxhhde}
+High performance parallel logic simulations on a network of workstations | Naraig Manjikian {Naraig Manjikian Dblpahxcedj}; Wayne M. Loucks {Wayne M. Loucks Dblpcbxgjif}
+Corolla partitioning for distributed logic simulation of VLSI-circuits | Christian Sporrer {Christian Sporrer Dblphexdhjh}; Herbert Bauer {Herbert Bauer Dblpdfxehhe}
+How using busses in multicomputer programs affects conservative parallel simulation | Mary L. Bailey {Mary L. Bailey Dblpbxmarylbailey}; Michael A. Pagels {Michael A. Pagels Dblpfjxcdji}; Kachung Kevin Wong {Kachung Kevin Wong Dblpdcaxidii}
+Efficient implementation of event sets in Time Warp | Robert Rönngren {Robert Rönngren Dblpjexhfi}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Samir R. Das {Samir R. Das Dblpjaxebhe}
+Breathing Time Warp | Jeff S. Steinman {Jeff S. Steinman Dblphixeadc}
+The local Time Warp approach to parallel simulation | Hassan Rajaei {Hassan Rajaei Dblpcbxgfbf}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}; Lars-Erik Thorelli {Lars-Erik Thorelli Dblpgjxddhc}
+An analytical comparison of periodic checkpointing and incremental state saving | Avinash C. Palaniswamy {Avinash C. Palaniswamy Dblpagxgadh}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+A performance study of the cancelback protocol for Time Warp | Samir R. Das {Samir R. Das Dblpjaxebhe}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Parallel simulation of communicating finite state machines | Carl Tropper {Carl Tropper Dblptxcarltropper}; Azzedine Boukerche {Azzedine Boukerche Dblpbxazzedineboukerche}
+The effect of synchronization requirements on the performance of distributed simulations | Murali S. Shanker {Murali S. Shanker Dblphjxdac}; Butje Eddy Patuwo {Butje Eddy Patuwo Dblpiexcbf}
+Performance of a riskfree Time Warp operating system | Steve Bellenot {Steve Bellenot Dblpiexbdeg}
+Restructuring a parallel simulation to improve cache behavior in a shared-memory multiprocessor: the value of distributed synchronization | David R. Cheriton {David R. Cheriton Dblpcxdrcheriton}; Hendrik A. Goosen {Hendrik A. Goosen Dblpaaxedbj}; Hugh W. Holbrook {Hugh W. Holbrook Dblpbjxjba}; Philip Machanick {Philip Machanick Dblpmxphilipmachanick}
+Time Warp simulation in time constrained systems | Kaushik Ghosh {Kaushik Ghosh Dblpgixffbe}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}

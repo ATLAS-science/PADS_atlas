@@ -1,0 +1,20 @@
+{
+ "year": 1999,
+ "source": "http://www.thesimguy.com/epcv.pdf",
+ "read": "2026-12-22",
+ "note": "only the keynote is known; the list of sessions is not found yet",
+ "sessions": [
+  {
+   "title": "Keynote",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Beyond Speedup: PADS, the HLA and Web-based Simulation",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}

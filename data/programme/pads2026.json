@@ -1,0 +1,423 @@
+{
+ "year": 2026,
+ "source": "https://sigsim.acm.org/conf/pads/2026/",
+ "read": "2026-12-22",
+ "note": "the members of the two panels come from https://caiml.org/dighum/announcements/the-overburdened-healthcare-system-2026-06-23",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Nikolas Popper {Niki Popper Dblpcfxgfcd}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The future of infectious disease modelling and the Lancet Commission on Strengthening the Use of Epidemiological Modelling of Emerging and Pandemic Infectious Diseases",
+     "authors": [
+      "Mark Jit {Mark Jit Dblpbjjxdbjg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Modeling Methodology I",
+   "chairs": [
+    "Martin Bicher {Martin Bicher Dblpbhfxeefc}",
+    "Joachim Denil {Joachim Denil Dblpcgxbaeae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Bernstein Polynomial Blends for Smooth Rule-Based Flocking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "On the Modelling of Aggregated Behaviour for Simulation: An Event-Based Architecture",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Modeling Methodology II",
+   "chairs": [
+    "Martin Bicher {Martin Bicher Dblpbhfxeefc}",
+    "Joachim Denil {Joachim Denil Dblpcgxbaeae}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Comparative Analysis of Internal Migration Models: Traditional Gravity versus Constrained Machine Learning Approaches",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Discrete Event Simulation Framework for Short-Term Forecasting of Emergency Department Arrivals and Discharges",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Computational Social Sciences & Epidemiology",
+   "chairs": [
+    "Tyll Krüger {Tyll Krüger Dblphbxbdab}",
+    "Kai Nagel {Kai Nagel Dblphgxcjjd}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "A Framework for Efficient Individual-Level Longitudinal Outcomes Estimation for Agent-Based Simulations",
+     "authors": [
+      "Soham Das {Soham Das Dblpiixbajgayc}",
+      "Varun Ramamohan {Varun Ramamohan Dblpbfjxajhh}",
+      "Parmeet Singh Chani {Parmeet Singh Chani Dblpdfexedbg}",
+      "Ajeet Joshi {Ajeet Joshi Dblpeegxjbhf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "paper",
+     "title": "Mathematical Modeling Framework for Comparison of Vaccination Strategies for Different Diseases",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Cybersecurity & Risk",
+   "chairs": [
+    "David Nicol {David M. Nicol Dblpnxdavidmnicol}",
+    "Ranjan Pal {Ranjan Pal Dblphixhja}",
+    "Cynthia Zhang {Cynthia Zhang Dblpdjixcfbi}",
+    "Karim Khalil {Karim Khalil Dblpaixeadf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DDoSimu5G: A Simulator to Model D2D Botnet DDoS Traffic Loads on 5G Components",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Attack Graph driven Discrete Event Simulation for Security Assessment in Power Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Strategic Lens for Sharing Threat Intelligence in Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium",
+   "chairs": [
+    "Steffen Straßburger {Steffen Strassburger Dblpecxbgbe}",
+    "Justin Kreikemeyer {Justin Noah Kreikemeyer Dblpcghxcfge}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Simulating Disruptions in Resource-Constrained Project Scheduling Problems with time-varying Resources",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hiding Service Latency: A Deterministic Asynchronous Execution Paradigm for Agent-Based Transport Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "HPC Congestion Analysis via Programmable Data-Plane Network Emulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Challenges in calibrating simulation models with stylized facts",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards Benchmarking Methods for Learning Chemical Reaction Networks from Time Series Data",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Iterative Calibration and Validation Methodology for Large-Scale Traffic Simulations in SUMO",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Panels",
+   "chairs": [
+    "Ingrid Zechmeister"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "The healthcare system under pressure: how data and simulation can help when resources are limited",
+     "authors": [
+      "Nikolas Popper {Niki Popper Dblpcfxgfcd} [moderator]",
+      "Katharina Reich",
+      "Tanja Stamm {Tanja Stamm Dblpbdbxhaec}",
+      "Michael Müller",
+      "Elisabeth Bräutigam"
+     ]
+    },
+    {
+     "kind": "panel",
+     "title": "Shaping Health Futures with Simulation and AI: A Digital Humanism Perspective, From Epidemiology to Policy",
+     "authors": [
+      "Mark Jit {Mark Jit Dblpbjjxdbjg}",
+      "Tyll Krüger {Tyll Krüger Dblphbxbdab}",
+      "Adelinde Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}",
+      "Peter Knees {Peter Knees Dblpaexgbgi}",
+      "Nikolas Popper {Niki Popper Dblpcfxgfcd}",
+      "Erich Prem {Erich Prem Dblpfcxehj}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Simulation-based Optimization",
+   "chairs": [
+    "Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}",
+    "Wei Xie {Wei Xie Dblpihxbabayba}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dimensional Peeking for Low-Variance Gradients in Zeroth-Order Discrete Optimization via Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing Interventions for Agent-Based Infectious Disease Simulations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Simulation Algorithms I",
+   "chairs": [
+    "Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Continuous Fluid Modeling of Credit-Based Flow Control for HPC Interconnection Networks",
+     "authors": [
+      "Andres Lopez {Andres Lopez Dblpdgxbafdj}",
+      "Kevin A. Brown {Kevin A. Brown Dblpbfaxjjci}",
+      "Jason Liu {Jason Liu Dblpahxgibjyb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "paper",
+     "title": "Event Detection in Hybrid Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Simulation Algorithms II",
+   "chairs": [
+    "Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Grid Checkpointing in Speculative Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "EBA: an Event-Buffer Allocator Specifically Suited for Parallel Discrete Event Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Automation in Modeling and Simulation",
+   "chairs": [
+    "Natasa Miskov-Zivanov {Natasa Miskov-Zivanov Dblpcfxcjbf}",
+    "Pia Wilsdorf {Pia Wilsdorf Dblpcbhxehjc}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Sense, Think, Act, Reflect: Distilling Fast and Interpretable Decision Functions from LLM-Driven Crowds",
+     "authors": [
+      "Yichi Zhang {Yichi Zhang Dblpigxhafe}",
+      "Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}",
+      "Wen Jun Tan {Wen Jun Tan Dblpbbhxgjih}",
+      "Wentong Cai {Wentong Cai Dblpidxdbhj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "paper",
+     "title": "On Integrating Resilience and Human Oversight into LLM-Assisted Modeling Workflows for Digital Twins",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Adelinde Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Monitoring Spatially Distributed Cyber-Physical Systems",
+     "authors": [
+      "Ezio Bartocci {Ezio Bartocci Dblpbxeziobartocci}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test of Time Award",
+   "chairs": [
+    "Srikanth Yoginath {Srikanth B. Yoginath Dblpyxsrikanthbyoginath}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Test of Time Award: Automatic Generation of Reversible C++ Code and Its Performance in a Scalable Kinetic Monte-Carlo Application (PADS 2016)",
+     "authors": [
+      "Markus Schordan {Markus Schordan Dblpgjxdcbc}",
+      "Tomas Oppelstrup {Tomas Oppelstrup Dblpehxjheh}",
+      "David Jefferson {David R. Jefferson Dblpcbxffhj}",
+      "Peter D. Barnes Jr. {Peter D. Barnes Jr. Dblpbedxjdaa}",
+      "Daniel Quinlan {Daniel J. Quinlan Dblpbdxcbhg}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Digital Twins",
+   "chairs": [
+    "Dong Jin {Dong Jin Dblpggxdgayd}",
+    "Wes Brewer {Wesley Brewer Dblpgdxfhfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Data-Plane Programmable Network Emulation Testbed with Dynamic Hardware Offloading",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Accelerating Work-Building Assignments for Large-Scale Urban Digital Twins Using Regression Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Frequency-Based Partitioning for Modular Validation of Stochastic Petri Net Digital Twin Models",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reproducibility Reports",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"EBA: an Event-Buffer Allocator Specifically Suited for Parallel Discrete Event Simulation\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "RCR Report for the Paper: \"On the Modelling of Aggregated Behaviour for Simulation: An Event-Based Architecture\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Grid Checkpointing in Speculative Simulation'",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Optimizing Interventions for Agent-Based Infectious Disease Simulations\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report: Attack Graph driven Discrete Event Simulation for Security Assessment in Power Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Dimensional Peeking for Low-Variance Gradients in Zeroth-Order Discrete Optimization via Simulation\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"On Integrating Resilience and Human Oversight into LLM-Assisted Modeling Workflows for Digital Twins\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Modeling and Simulation of Internal Migration using Machine Learning Regression and the Gravity Model of Migration\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"DDoSimu5G: A Simulator to Model D2D Botnet DDoS Traffic Loads on 5G Components\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Mathematical Modeling Framework for Comparison of Vaccination Strategies for Different Diseases\"",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbjjxdbjg": "199/3196",
+  "Dblpcfxgfcd": "25/6523",
+  "Dblpbhfxeefc": "175/4452",
+  "Dblpcgxbaeae": "26/10404",
+  "Dblpiixbajgayc": "88/10960-2",
+  "Dblpbfjxajhh": "159/0977",
+  "Dblpdfexedbg": "354/4316",
+  "Dblpeegxjbhf": "446/9175",
+  "Dblphbxbdab": "71/1301",
+  "Dblphgxcjjd": "76/2993",
+  "Dblpnxdavidmnicol": "n/DavidMNicol",
+  "Dblphixhja": "78/790",
+  "Dblpdjixcfbi": "398/2518",
+  "Dblpaixeadf": "08/4035",
+  "Dblpecxbgbe": "42/1614",
+  "Dblpcghxcfge": "267/2564",
+  "Dblpbdbxhaec": "131/7042",
+  "Dblpuxadelindeuhrmacher": "u/AdelindeUhrmacher",
+  "Dblpaexgbgi": "04/6168",
+  "Dblpfcxehj": "52/479",
+  "Dblpbhxiehc": "17/8472",
+  "Dblpihxbabayba": "87/1010-10",
+  "Dblpdgxbafdj": "36/10539",
+  "Dblpbfaxjjci": "150/9928",
+  "Dblpahxgibjyb": "07/6819-1",
+  "Dblpbfxcije": "15/2894",
+  "Dblpigxhafe": "86/7054",
+  "Dblpbbhxgjih": "117/6987",
+  "Dblpidxdbhj": "83/3179",
+  "Dblpcfxcjbf": "25/2915",
+  "Dblpcbhxehjc": "217/4792",
+  "Dblpbxeziobartocci": "b/EzioBartocci",
+  "Dblpgjxdcbc": "69/3212",
+  "Dblpehxjheh": "47/9747",
+  "Dblpcbxffhj": "21/5579",
+  "Dblpbedxjdaa": "143/9300",
+  "Dblpbdxcbhg": "13/2176",
+  "Dblpyxsrikanthbyoginath": "y/SrikanthBYoginath",
+  "Dblpggxdgayd": "66/360-3",
+  "Dblpgdxfhfe": "63/5754"
+ }
+}

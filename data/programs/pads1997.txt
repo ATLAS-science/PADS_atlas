@@ -1,0 +1,29 @@
+# PADS 1997
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+A Distributed Numerical/Simulative Algorithm for the Analysis of Large Continuous Time Markov Chains | Peter Buchholz {Peter Buchholz Dblpbxpeterbuchholz}
+Conservative Synchronization in Object-Oriented Parallel Battlefield Discrete Event Simulations | James B. Hiller {James B. Hiller Dblpfjxfiff}; Thomas C. Hartrum {Thomas C. Hartrum Dblpffxfbcd}
+Dynamic Load Balancing Strategies for Conservative Parallel Simulations | Azzedine Boukerche {Azzedine Boukerche Dblpbxazzedineboukerche}; Sajal K. Das {Sajal K. Das Dblpdxsajalkdas}
+Asynchronous Parallel Algorithms for Test Set Partitioned Fault Simulation | Dilip Krishnaswamy {Dilip Krishnaswamy Dblpdexejfh}; Prithviraj Banerjee {Prithviraj Banerjee Dblpbxprithvirajbanerjee}; Elizabeth M. Rudnick {Elizabeth M. Rudnick Dblpbdxgjid}; Janak H. Patel {Janak H. Patel Dblpcbxbch}
+Performance Modeling of the IDES Framework | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Michael M. Johnson {Michael M. Johnson Dblpdexei}; Ann S. Yoshimura {Ann S. Yoshimura Dblpgixffag}; Michael E. Goldsby {Michael E. Goldsby Dblpbjxcgch}
+A Multidimensional Study on the Feasibility of Parallel Switch-Level Circuit Simulation | Yuan Chen {Yuan Chen Dblpffxgjfi}; Vikas Jha {Vikas Jha Dblpiexdijc}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}
+The Threshold of Event Simultaneity | Frederick Wieland {Frederick Wieland Dblpjbxecge}
+Distributed Simulation of Spatially Explicit Ecological Models | Kevin Glass {Kevin Glass Dblpdbxeeai}; Marilynn Livingston {Marilynn Livingston Dblpffxgdfa}; John S. Conery {John S. Conery Dblpagxfhbf}
+A New Approach for Partitioning VLSI Circuits on Transistor Level | Norbert Fröhlich {Norbert Fröhlich Dblpfixedd}; Rolf Schlagenhaft {Rolf Schlagenhaft Dblpigxbbi}; Josef Fleischmann {Josef Fleischmann Dblpghxghab}
+State Saving for Interactive Optimistic Simulation | Steve Franks {Steve Franks Dblphexegc}; Fabian Gomes {Fabian Gomes Dblpjexcji}; Brian W. Unger {Brian W. Unger Dblpuxbrianunger}; John G. Cleary {John G. Cleary Dblpcxjohngcleary}
+SQTW: A Mechanism for State-Dependent Parallel Simulation. Description and Experimental Study | Alessandro Fabbri {Alessandro Fabbri Dblpjaxbiac}; Lorenzo Donatiello {Lorenzo Donatiello Dblphbxgcha}
+Optimistic Distributed Simulation Based on Transitive Dependency Tracking | Om P. Damani {Om P. Damani Dblpifxcghb}; Yi-Min Wang {Yi-Min Wang Dblpjbxbdfg}; Vijay K. Garg {Vijay K. Garg Dblpgxvijaykgarg}
+Timestamp Representations for Virtual Sequences | John G. Cleary {John G. Cleary Dblpcxjohngcleary}; J. A. David McWha {J. A. David McWha Dblpeixdbda}; Murray Pearson {Murray Pearson Dblpjgxbgf}
+Adaptive Flow Control in Time Warp | Kiran S. Panesar {Kiran S. Panesar Dblpaixigf}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Speculative Parallel Simulation with an Adaptive Throttle Scheme | Seng Chuan Tay {Seng Chuan Tay Dblpcbxfcgj}; Yong Meng Teo {Yong Meng Teo Dblpchxdcia}; Siew Theng Kong {Siew Theng Kong Dblphdxfiaa}
+Breadth-First Rollback in Spatially Explicit Simulations | Ewa Deelman {Ewa Deelman Dblpdxewadeelman}; Boleslaw K. Szymanski {Boleslaw K. Szymanski Dblpsxbkszymanski}
+Using Agents for Simulating and Implementing Petri Nets | Tom Holvoet {Tom Holvoet Dblpbfxghhb}; Pierre Verbaeten {Pierre Verbaeten Dblpijxcdbe}
+Tolerant Synchronization for Distributed Simulations of Interconnected Computer Networks | Peter Martini {Peter Martini Dblpmxpmartini}; Markus Rümekasten {Markus Rümekasten Dblphfxgda}; Jens Tölle {Jens Tölle Dblpadxebjd}
+Performance of a Conservative Simulator of ATM Networks | John G. Cleary {John G. Cleary Dblpcxjohngcleary}; Jya-Jang Tsai {Jya-Jang Tsai Dblpjgxegff}
+Hierarchical Modeling and Distributed Simulation with HIT | A. M. Warda {A. M. Warda Dblpaixghb}; M. Sczittnick {M. Sczittnick Dblpdbxejjb}
+MRE: A Flexible Approach to Multi-Resolution Modeling | Anand Natrajan {Anand Natrajan Dblpecxchci}; Paul F. Reynolds Jr. {Paul F. Reynolds Jr. Dblpfjxfgja}; Sudhir Srinivasan {Sudhir Srinivasan Dblpjjxcfdb}
+Billiards and Related Systems on the Bulk-Synchronous Parallel Model | Mauricio Marín {Mauricio Marín Dblpedxbeda}
+A Workstation-Based Parallel Direct-Execution Simulator | Phillip M. Dickens {Phillip M. Dickens Dblpegxdfea}
+Dag Consistent Parallel Simulation: A Predictable and Robust Conservative Algorithm | Wentong Cai {Wentong Cai Dblpidxdbhj}; Emmanuelle Letertre {Emmanuelle Letertre Dblpeexeidb}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}
+Stack-Free Process-Oriented Simulation | Chris J. M. Booth {Chris J. M. Booth Dblphbxbacf}; Donald I. Bruce {Donald I. Bruce Dblpajxdebi}
+The Dark Side of Risk (what your mother never told you about Time Warp) | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; X. Liu {X. Liu Dblpdgxghh}

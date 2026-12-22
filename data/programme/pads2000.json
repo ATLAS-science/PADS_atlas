@@ -1,0 +1,183 @@
+{
+ "year": 2000,
+ "source": "https://listserver.risc.jku.at/pipermail/acpc-l/2000-March/000184.html",
+ "read": "2026-12-22",
+ "note": "the tutorial comes from the second announcement, https://listserver.risc.jku.at/pipermail/acpc-l/2000-April/000190.html; the chairs of the sessions are not named there",
+ "sessions": [
+  {
+   "title": "Tutorial",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Parallel and Distributed Simulation Systems: From Chandy/Misra to the High Level Architecture and Beyond",
+     "authors": [
+      "Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Challenges for future research",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Advanced distributed simulation: what we learned, where to go next (keynote speech)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel simulation for continuous and real-time applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallel mixed-technology simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applying parallel discrete event simulation to network emulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Repeatability in real-time distributed simulation executions",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Optimistic system performance",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Analytic performance model for speculative, synchronous, discrete-event simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Slow memory: the rising cost of optimism",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ROSS: a high-performance, low memory, modular time warp system",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Interoperability issues",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An approach for federating parallel simulators",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Safe timestamps and large-scale modeling",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Making parallel simulation a success",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Strategies for success in parallel simulation applications (keynote speech)",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Applications",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient distributed simulation of a communication switch with bursty sources and losses",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Optimizing cell-size in grid-based DDM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Distributed, parallel simulation of multiple, deliberative agents",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Miscellaneous",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Parallelizing a sequential logic simulator using an optimistic framework based on a global parallel heap event queue: an experience and performance report",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Network aware time management and event distribution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Load balancing",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Locality-preserving load-balancing mechanisms for synchronous simulations on shared-memory multiprocessors",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load balancing for conservative simulation on shared memory multiprocessor systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Model structure and load balancing in optimistic parallel discrete event simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Scheduling",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Pre-sampling as an approach for exploiting temporal uncertainty",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An empirical study of conservative scheduling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Grain sensitive event scheduling in time warp parallel discrete event simulation",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpfxrichardmfujimoto": "f/RichardMFujimoto"
+ }
+}

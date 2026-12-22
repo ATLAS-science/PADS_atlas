@@ -1,0 +1,224 @@
+{
+ "year": 2018,
+ "source": "https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2018-Program.htm",
+ "read": "2026-12-22",
+ "note": "the programme names no session chairs",
+ "sessions": [
+  {
+   "title": "Ph.D. Colloquium",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Power and energy efficient Time Warp",
+     "authors": [
+      "Stefano Conoci {Stefano Conoci Dblpcadxibhj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Performance Prediction of Large Scale Parallel Applications and Systems using HPC Simulation and Analysis based Modeling",
+     "authors": [
+      "Mohammad Abu Obaida {Mohammad Abu Obaida Dblpbiaxbijb}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "TOMACS to PADS Initiative",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Scalable Cloning on Large-Scale GPU Platforms with Application to Time-Stepped Simulations on Grids",
+     "authors": [
+      "Srikanth B. Yoginath {Srikanth B. Yoginath Dblpyxsrikanthbyoginath}",
+      "Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Analysis and Characterization",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Simulation Study to Identify the Characteristics of Markov Chain Properties",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Sampling Simulation Model Profile Data for Analysis",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An SDN-inspired Model for Faster Network Experimentation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "ML-Aided Simulation: A Conceptual Framework for Integrating Simulation Models with Machine Learning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Modeling and Prediction Approaches",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Performance comparison of Cross Memory Attach capable MPI vs. Multithreaded Optimistic Parallel Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Parallel Application Performance Prediction Using Analysis Based Models and HPC Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Formal Abstract Modeling of Dynamic Multiplex Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote Speech 1",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Modeling the Next-Generation High Performance Schedulers",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Model Execution I",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "The Ultimate Share-Everything PDES System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Zero Energy Synchronization of Distributed Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Power Cap Oriented Time Warp Architecture",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Ladder Queue: Achieving O(1) Amortized Access Time in Practice",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Agent-based Simulation and Virtual Environments",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Comparing Dead Reckoning Algorithms for Distributed Car Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fast-Forwarding Agent States to Accelerate Microscopic Traffic Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Binary Search Enhanced Sort-based Interest Matching Algorithm",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluation of Conflict Resolution Methods for Agent-Based Simulations on the GPU",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote Speech 2",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Runtime Aware Architectures",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Hybrid Simulation and Co-Simulation",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hybrid Simulation of Dynamic Reaction Networks in Multi-Level Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Co-simulation of FMUs and Distributed Applications with SimGrid",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Calling Sequence Calculation for Sequential Co-simulation Master",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Handling Dynamic Sets of Reactions in Stochastic Simulation Algorithms",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Model Execution II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Granular Cloning: Intra-Object Parallelism in Ensemble Studies",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Porting Event &Cross-State Synchronization to the Cloud",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Methods for Irregular Parallel Discrete Event Simulation Workloads",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Fine-Grained Local Dynamic Load Balancing in PDES",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpcadxibhj": "203/8179",
+  "Dblpbiaxbijb": "180/1891",
+  "Dblpyxsrikanthbyoginath": "y/SrikanthBYoginath",
+  "Dblpbfxeacg": "15/4026"
+ }
+}

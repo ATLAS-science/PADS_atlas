@@ -1,0 +1,395 @@
+{
+ "year": 2022,
+ "source": "https://sigsim.acm.org/conf/pads/2022",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Kalyan Perumalla {Kalyan S. Perumalla Dblpbfxeacg}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Community Research Priorities for Next-Generation Scientific Computing and Parallel Discrete Event Simulation",
+     "authors": [
+      "Hal Finkel {Hal Finkel Dblpbcbxcbhf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paper Session 1",
+   "chairs": [
+    "Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Temporally synchronized emulation of devices with simulation of networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Adaptive Partitioning for Distributed Multi-Agent Simulations",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "TOMACS Session 1",
+   "chairs": [
+    "Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "Modeling Resources to Simulate Business Process Reliability",
+     "authors": [
+      "Paolo Bocciarelli {Paolo Bocciarelli Dblpchxedfc}",
+      "Andrea D'Ambrogio {Andrea D'Ambrogio Dblpjfxfbdc}",
+      "Andrea Giglio {Andrea Giglio Dblpbedxahcd}",
+      "Emiliano Paglia {Emiliano Paglia Dblpjgxjbhb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Reflective Nested Simulations Supporting Optimizations within Sequential Railway Traffic Simulators",
+     "authors": [
+      "Roman Divis {Roman Divis Dblpccfxagfh}",
+      "Antonín Kavicka {Antonín Kavicka Dblpbgbxgjca}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Tutorial 1",
+   "chairs": [
+    "Kevin Jin {Dong Jin Dblpggxdgayd}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Introduction to SeQUeNCe, a Customizable Discrete-Event Simulator of Quantum Networks",
+     "authors": [
+      "Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}",
+      "Joaquin Chung {Joaquin Chung Dblpbcdxddef}",
+      "Alexander Kolar {Alexander Kolar Dblpcfhxhdbc}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium Keynote",
+   "chairs": [
+    "Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Leveraging Discrete-event Simulations in Advanced Network and Storage Systems Co-Design",
+     "authors": [
+      "Misbah Mubarak {Misbah Mubarak Dblpdixbged}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium 1",
+   "chairs": [
+    "Neil McGlohon {Neil McGlohon Dblpbfgxabhj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Addressing White-box Modeling and Simulation Challenges in Parallel Computing",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Explainable Artificial Intelligence: Requirements for Explainability",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data Assimilation of Opinion Dynamics Based on Particle Filter",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards an Open Repository for Reproducible Performance Comparison of Parallel and Distributed Discrete-Event Simulators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Kalyan Perumalla {Kalyan S. Perumalla Dblpbfxeacg}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Modeling and Simulating Social Systems",
+     "authors": [
+      "Boleslaw K. Szymanski {Boleslaw K. Szymanski Dblpsxbkszymanski}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Paper Session 2",
+   "chairs": [
+    "Till Köster {Till Köster Dblpcaaxdadf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Data-Driven Approach for Pedestrian Intention Prediction in Large Public Places",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Integrating I/O Time to Virtual Time System for High Fidelity Container-based Network Emulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorial 2",
+   "chairs": [
+    "Peter Barnes {Peter D. Barnes Jr. Dblpbedxjdaa}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Introduction to the HELICS Co-Simulation Platform for Multi-System Modeling and Simulation",
+     "authors": [
+      "Trevor Hardy {Trevor Hardy Dblpbgaxjcde}",
+      "Dheepak Krishnamurthy {Dheepak Krishnamurthy Dblpbgexefjf}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "CPS Panel",
+   "chairs": [
+    "Kalyan Perumalla {Kalyan S. Perumalla Dblpbfxeacg}"
+   ],
+   "items": [
+    {
+     "kind": "panel",
+     "title": "M&S for Industrial Cyber-Physical Systems",
+     "authors": [
+      "Juan Lopez Jr. {Juan Lopez Jr. Dblphbxiicd} [moderator]",
+      "Kenneth Carnes",
+      "Pini Huber",
+      "Donald Reising {Donald R. Reising Dblpafxhiib}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium 2",
+   "chairs": [
+    "Neil McGlohon {Neil McGlohon Dblpbfgxabhj}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "ACESO: A 3D Agent-Based Simulation of the Interaction Between Immune and Tumor Cells",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Effective simulation of on-demand mobility services",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulation of Entanglement Generation and Distribution - Towards Practical Quantum Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparing Different Event Set Management Strategies in Speculative PDES",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Formal Methods for Modeling and Simulation of Emergent Behavior in Complex Adaptive Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Cyber-Physical Simulation Testbed for MadIoT Attack Detection and Mitigation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Paper Session 3",
+   "chairs": [
+    "Dhananjai Rao {Dhananjai Madhava Rao Dblpjdxjecb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Hyperparameter Tunning in Simulation-based Optimization for Adaptive Digital-Twin Abstraction Control of Smart Manufacturing System",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Evaluating Performance of Spintronics-Based Spiking Neural Network Chips using Parallel Discrete Event Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spatial/Temporal Locality-based Load-sharing in Speculative Discrete Event Simulation on Multi-core Machines",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Speculative Distributed Simulation of Very Large Spiking Neural Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Invited Papers",
+   "chairs": [
+    "Margaret Loper {Margaret L. Loper Dblpebxbgd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Applying AI Deep Learning to the DOD's big simulation and training projects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Challenges in Simulating Communication Systems: State of the art and open challenges in simulating network and communications systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Applied Mathematics Challenge: Simulation of Power Electronics in Future Power Grid",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Tutorial 3",
+   "chairs": [
+    "Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}"
+   ],
+   "items": [
+    {
+     "kind": "talk",
+     "title": "Tutorial: Introduction to AIHWKIT, a Simulation Platform for Next Generation Analog AI Hardware Acceleration",
+     "authors": [
+      "Kaoutar El Maghraoui {Kaoutar El Maghraoui Dblpbjxcgfi}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "TOMACS Session 2",
+   "chairs": [
+    "Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}"
+   ],
+   "items": [
+    {
+     "kind": "journal",
+     "title": "ChunkedTejas: A Chunking-based Approach to Parallelizing a Trace-Driven Architectural Simulator",
+     "authors": [
+      "Rajshekar Kalayappan {Rajshekar Kalayappan Dblpbdexhcde}",
+      "Avantika Chhabra {Avantika Chhabra Dblpchbxfhbh}",
+      "Smruti R. Sarangi {Smruti R. Sarangi Dblpsxsmrutirsarangi}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "Inhomogeneous CTMC Birth-and-Death Models Solved by Uniformization with Steady-State Detection",
+     "authors": [
+      "Maciej Rafal Burak {Maciej Rafal Burak Dblpbgbxjjgb}",
+      "Przemyslaw Korytkowski {Przemyslaw Korytkowski Dblpbaxbdeb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "journal",
+     "title": "A Language for Agent-based Discrete-event Modeling and Simulation of Linked Lives",
+     "authors": [
+      "Oliver Reinhardt {Oliver Reinhardt Dblpbhexjbbf}",
+      "Tom Warnke {Tom Warnke Dblpbgdxigag}",
+      "Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Reproducibility Reports",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Spatial/Temporal Locality-based Load-sharing in Speculative Discrete Event Simulation on Multi-core Machines\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Evaluating Performance of Spintronics-Based Spiking Neural Network Chips using Parallel Discrete Event Simulation\"",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Speculative Distributed Simulation of Very Large Spiking Neural Networks\"",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpbcbxcbhf": "121/2175",
+  "Dblpbfxeacg": "15/4026",
+  "Dblpbhxiehc": "17/8472",
+  "Dblpchxedfc": "27/4352",
+  "Dblpjfxfbdc": "95/5132",
+  "Dblpbedxahcd": "143/0723",
+  "Dblpjgxjbhb": "96/9171",
+  "Dblpccfxagfh": "225/0657",
+  "Dblpbgbxgjca": "161/6920",
+  "Dblpqxfrancescoquaglia": "q/FrancescoQuaglia",
+  "Dblpjdxhfg": "93/756",
+  "Dblpbcdxddef": "123/3345",
+  "Dblpcfhxhdbc": "257/7312",
+  "Dblpggxdgayd": "66/360-3",
+  "Dblpdixbged": "38/1643",
+  "Dblpgaxfhhb": "60/5771",
+  "Dblpbfgxabhj": "156/0179",
+  "Dblpsxbkszymanski": "s/BKSzymanski",
+  "Dblpcaaxdadf": "200/3035",
+  "Dblpbgaxjcde": "160/9234",
+  "Dblpbgexefjf": "164/4595",
+  "Dblpbedxjdaa": "143/9300",
+  "Dblphbxiicd": "71/8823",
+  "Dblpafxhiib": "05/7881",
+  "Dblpjdxjecb": "93/9421",
+  "Dblpebxbgd": "41/163",
+  "Dblpbjxcgfi": "19/2658",
+  "Dblpbdexhcde": "134/7234",
+  "Dblpchbxfhbh": "271/5717",
+  "Dblpsxsmrutirsarangi": "s/SmrutiRSarangi",
+  "Dblpbgbxjjgb": "161/9961",
+  "Dblpbaxbdeb": "10/1341",
+  "Dblpbhexjbbf": "174/9115",
+  "Dblpbgdxigag": "163/8606",
+  "Dblpuxadelindeuhrmacher": "u/AdelindeUhrmacher"
+ }
+}

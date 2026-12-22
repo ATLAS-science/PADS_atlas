@@ -1,0 +1,44 @@
+# PADS 2020
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2020-Program.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 24 papers of the proceedings placed in their sessions, 6 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Simulations and Artificial Intelligence | Piper Jackson {Piper J. Jackson Dblpgexigai}
+A Method for Robustness Optimization Using Generative Adversarial Networks | Sören Bergmann {Sören Bergmann Dblpebxjiaf}; Niclas Feldkamp {Niclas Feldkamp Dblpbfjxbabd}; Florian Conrad {Florian Conrad Dblpcghxceja}; Steffen Strassburger {Steffen Strassburger Dblpecxbgbe}
+ABIDES: Towards High-Fidelity Multi-Agent Market Simulation | David Byrd {David Byrd Dblpbgjxgbif}; Maria Hybinette {Maria Hybinette Dblphxmariahybinette}; Tucker Hybinette Balch {Tucker Hybinette Balch Dblpbxtuckerrbalch}
+@session Parallel Discrete Event Simulations | Dhananjai Rao {Dhananjai Madhava Rao Dblpjdxjecb}
+Approximated Rollbacks | Matteo Principe {Matteo Principe Dblpcbjxfdja}; Andrea Piccione {Andrea Piccione Dblpcebxiddf}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Demand-Driven PDES: Exploiting Locality in Simulation Models | Ali Eker {Ali Eker Dblpcddxafig}; Barry Williams {Barry Williams Dblpcaaxdbad}; Kenneth Chiu {Kenneth Chiu Dblpgfxecdi}; Dmitry Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}
+Exploiting Inter-Processor-Interrupts for Virtual-Time Coordination in Speculative Parallel Discrete Event Simulation | Emiliano Silvestri {Emiliano Silvestri Dblpcabxeida}; Cristian Milia {Cristian Milia Dblpcghxcfec}; Romolo Marotta {Romolo Marotta Dblpbcjxbcdi}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+@session Keynote 1 | Simon Taylor {Simon J. E. Taylor Dblpeixgiei}
+@keynote System and Application Performance Modeling and Simulation in the AI Era | Adolfy Hoisie {Adolfy Hoisie Dblpefxdbh}
+@session Accelerating Simulations | Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}
+Fast-Forwarding of Vehicle Clusters in Microscopic Traffic Simulations | Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}; David Eckhoff {David Eckhoff Dblpecxjifb}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Alois C. Knoll {Alois C. Knoll Dblpkxaloisknoll}
+Optimizing Discrete Simulations of the Spread of HIV-1 to Handle Billions of Cells on a Workstation | Philippe J. Giabbanelli {Philippe J. Giabbanelli Dblpaaxbagih}; Joshua A. Devita {Joshua A. Devita Dblpcebxiehj}; Till Köster {Till Köster Dblpcaaxdadf}; Jared A. Kohrt {Jared A. Kohrt Dblpcghxcfbj}
+Runtime Abstraction-Level Conversion of Discrete-Event Wafer-fabrication Models for Simulation Acceleration | Moon Gi Seok {Moon Gi Seok Dblpajxjcib}; Chew Wye Chan {Chew Wye Chan Dblpcbcxfggi}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Hessam S. Sarjoughian {Hessam S. Sarjoughian Dblpaixfffg}; Daejin Park {Daejin Park Dblpbbjxfgef}
+@session Large-Scale and Energy-Efficient Computing | Jason Liu {Jason Liu Dblpahxgibjyb}
+Autonomic Power Management in Speculative Simulation Runtime Environments | Stefano Conoci {Stefano Conoci Dblpcadxibhj}; Mauro Ianni {Mauro Ianni Dblpbhfxfhdi}; Romolo Marotta {Romolo Marotta Dblpbcjxbcdi}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}
+Simulation of Auction Mechanism Model for Energy-Efficient High Performance Computing | Kishwar Ahmed {Kishwar Ahmed Dblpbedxahfe}; Samia Tasnim {Samia Tasnim Dblpbfbxjcdj}; Kazutomo Yoshii {Kazutomo Yoshii Dblpdexbeg}
+Evaluation of Link Failure Resilience in Multirail Dragonfly-Class Networks through Simulation | Neil McGlohon {Neil McGlohon Dblpbfgxabhj}; Robert B. Ross {Robert B. Ross Dblprxrbross}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}
+@session Agent-Based Models | Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}
+Pedal to the Bare Metal: Road Traffic Simulation on FPGAs Using High-Level Synthesis | Jiajian Xiao {Jiajian Xiao Dblpbgixgehd}; Görkem Kilinç {Görkem Kilinç Dblpbdfxiigg}; Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}; David Eckhoff {David Eckhoff Dblpecxjifb}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Alois C. Knoll {Alois C. Knoll Dblpkxaloisknoll}
+Efficient Direct Agent Interaction in Optimistic Distributed Multi-Agent-System Simulations | Shuyi Chen {Shuyi Chen Dblpcbxedjd}; Masatoshi Hanai {Masatoshi Hanai Dblpbffxejfi}; Zhengchang Hua {Zhengchang Hua Dblpcghxcfhc}; Nikos Tziritas {Nikos Tziritas Dblpjhxfgii}; Georgios Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}
+An Agent-Based Model of Crowd Evacuation: Combining Individual, Social and Technological Aspects | Kashif Zia {Kashif Zia Dblpjcxbhec}; Alois Ferscha {Alois Ferscha Dblpfxaloisferscha}
+Probing the Performance of the Edinburgh Bike Sharing System using SSTL | Justin Noah Kreikemeyer {Justin Noah Kreikemeyer Dblpcghxcfge}; Jane Hillston {Jane Hillston Dblphxjanehillston}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+@session Keynote 2 and Panel | Philippe J. Giabbanelli {Philippe J. Giabbanelli Dblpaaxbagih}
+@keynote High Performance Simulations to Support Real-time COVID19 Response | Madhav V. Marathe {Madhav V. Marathe Dblpfcxjjb}
+@panel How will the Coronavirus (SARS-CoV-2) Change Modeling & Simulation? | Paul Fishwick {Paul A. Fishwick Dblpccxccda} [moderator]; Madhav Marathe {Madhav V. Marathe Dblpfcxjjb}; David Fishwick; Nigel Gilbert {G. Nigel Gilbert Dblpgxgnigelgilbert}; Andreas Tolk {Andreas Tolk Dblptxatolk}; David Bell {David Bell Dblpjexdeag}; Navonil Mustafee {Navonil Mustafee Dblpaexdgdd}
+@session Ph.D. Colloquium | Kevin Jin {Dong Jin Dblpggxdgayd}
+@keynote Keynote of the Ph.D. Colloquium | Adelinde Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+@poster Simulations in Health Behavior Research and Interventions | Samvel Mkhitaryan {Samvel Mkhitaryan Dblpdahxfbdd}
+@poster NorthCOVID-19: A Comprehensive Model for Thunder Bay Regional Health Sciences Centre, Ontario | Andrew Fisher {Andrew Fisher Dblpffxfjecyc}
+@poster Investigating Cloud-Based Distributed Simulation for Large-Scale Systems | Nura Tijjani Abubakar {Nura Tijjani Abubakar Dblpcfixjfgg}
+@poster Real-time Decision Making for Manufacturing Processes Using Deep Reinforcement Learning | Timo P. Gros {Timo P. Gros Dblpcghxaefd}
+@session Network Models and Emulation | Kishwar Ahmed {Kishwar Ahmed Dblpbedxahfe}
+Partial Evaluation via Code Generation for Static Stochastic Reaction Network Models | Till Köster {Till Köster Dblpcaaxdadf}; Tom Warnke {Tom Warnke Dblpbgdxigag}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+Precise Virtual Time Advancement for Network Emulation | Vignesh Babu {Vignesh Babu Dblpbhhxgfef}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Parallel Simulation of Quantum Key Distribution Networks | Xiaoliang Wu {Xiaoliang Wu Dblpdcxidadyc}; Bo Zhang {Bo Zhang Dblpdgxccfj}; Dong Jin {Dong Jin Dblpggxdgayd}
+@session Reproducibility Reports | 
+Reproducibility Report for the Paper: Approximated Rollbacks | Jiajian Xiao {Jiajian Xiao Dblpbgixgehd}
+Reproducibility Report for the Paper: : Optimizing DiscreteSimulations of the Spread of HIV-1 to Handle Billions of Cells ona Workstation | Andrea Piccione {Andrea Piccione Dblpcebxiddf}
+Reproducibility Report for the Paper: Probing the Performance of the Edinburgh Bike Sharing System using SSTL | Matteo Principe {Matteo Principe Dblpcbjxfdja}
+Reproducibility Report for the Paper: Partial Evaluation via Code Generation for Static Stochastic Reaction Network Models | Stefano Carnà {Stefano Carnà Dblpcfixjgab}

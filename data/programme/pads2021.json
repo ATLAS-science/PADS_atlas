@@ -1,0 +1,348 @@
+{
+ "year": 2021,
+ "source": "https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2021-Program.htm",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Machine Learning and Simulation",
+   "chairs": [
+    "Nathalie Japkowicz {Nathalie Japkowicz Dblpjxnjapkowicz}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Data-driven Microscopic Traffic Modelling and Simulation using Dynamic LSTM",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparing Implementations of Cellular Automata as Images: A Novel Approach to Verification by Combining Image Processing and Machine Learning",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Differentiable Agent-Based Simulation for Gradient-Guided Simulation-Based Optimization",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Agent-Based Models",
+   "chairs": [
+    "Derek Groen {Derek Groen Dblpejxcbdf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-Agent Systems and Digital Twins for Smarter Cities",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Causality and Consistency of State Update Schemes in Synchronous Agent-based Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "When the Wisdom of Crowd is Able to Overturn an Unpopular Norm? Lessons Learned from an Agent-Based Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Saikou Diallo {Saikou Y. Diallo Dblpihxddac}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Music, Biology, and Math: An Evolutionary Play in the Ecological Theater",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium: Parallel Computing",
+   "chairs": [
+    "Hamdi Kavak {Hamdi Kavak Dblpbfbxagjd}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Threading Event Scheduling in Discrete Event Simulations",
+     "authors": [
+      "Brandon Waddell {Brandon Waddell Dblpcfixjhbj}",
+      "Jim Leathrum {James Leathrum Dblpaaxbabcj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Towards Parallel DEVS Simulation Executions on Heterogeneous Platforms",
+     "authors": [
+      "Guillermo Trabes {Guillermo G. Trabes Dblpcfexdddf}",
+      "Veronica Gil Costa {Veronica Gil-Costa Dblpijxggcd}",
+      "Gabriel Wainer {Gabriel A. Wainer Dblpwxgawainer}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Integrating I/O Time to Virtual Time System for High Fidelity Container-Based Network Emulation",
+     "authors": [
+      "Gong Chen {Gong Chen Dblpejxeffdybb}",
+      "Dong Jin {Dong Jin Dblpggxdgayd}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium: Agent-Based Modeling",
+   "chairs": [
+    "Hamdi Kavak {Hamdi Kavak Dblpbfbxagjd}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Simulating Urban Shrinkage in Detroit via Agent-Based Modeling",
+     "authors": [
+      "Na Jiang {Na Jiang Dblpjbxifhi}",
+      "Andrew Crooks {Andrew T. Crooks Dblpbccxfbah}",
+      "Wenjing Wang",
+      "Yichun Xie {Yichun Xie Dblpiixcdhf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "BEAUT: An Explainable Deep Learning Model for Agent-Based Populations with Poor Data",
+     "authors": [
+      "Andrew Fisher {Andrew Fisher Dblpffxfjecyc}",
+      "Bart Gajderowicz {Bart Gajderowicz Dblpaexhbig}",
+      "Eric Latimer {Eric Latimer Dblpbdexjfja}",
+      "Tim Aubry {Tim Aubry Dblpdccxehej}",
+      "Vijay Mago {Vijay Kumar Mago Dblpgbxgdj}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Explainable models with feature selection and cooperative game theory",
+     "authors": [
+      "Gayane Grigoryan {Gayane Grigoryan Dblpiaxbajaj}",
+      "Andrew Collins {Andrew J. Collins Dblpbcaxifaf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Computational Modeling of the Social Complexity in Göbekli Tepe",
+     "authors": [
+      "Niloofar Bagheri-Jebelli"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium: Advanced Techniques in Modeling & Simulation",
+   "chairs": [
+    "Hamdi Kavak {Hamdi Kavak Dblpbfbxagjd}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "5G New Radio Wireless Channel Sounding using Machine Learning",
+     "authors": [
+      "Ben Earle {Ben Earle Dblpcecxjfie}",
+      "Ala'A Al-Habashna {Ala'a Al-Habashna Dblpbexijgi}",
+      "Gabriel Wainer {Gabriel A. Wainer Dblpwxgawainer}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Epistemology and Ontology using Experimental Frames",
+     "authors": [
+      "Talal Qamar",
+      "Gabriel Wainer {Gabriel A. Wainer Dblpwxgawainer}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Natural Language Understanding in Support of Semi-Automatic Model Development",
+     "authors": [
+      "David Shuttleworth {David Shuttleworth Dblpbjbxcchf}",
+      "Jose Padilla {Jose J. Padilla Dblpfdxijeb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Increasing speed and granularity of product-based scenario development through Fuzzy Cognitive system modeling and Machine Learning",
+     "authors": [
+      "Christopher Davis {Christopher W. H. Davis Dblpcfixjchc}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Breakfast with the Editor 1",
+   "chairs": [
+    "Philippe J. Giabbanelli {Philippe J. Giabbanelli Dblpaaxbagih}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Breakfast with the editor 1",
+     "authors": [
+      "Anthony Chang"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Breakfast with the Editor 2",
+   "chairs": [
+    "Krzysztof J. Rechowicz {Krzysztof J. Rechowicz Dblpihxbagbf}"
+   ],
+   "items": [
+    {
+     "kind": "invited",
+     "title": "Breakfast with the editor 2",
+     "authors": [
+      "Navonil Mustafee {Navonil Mustafee Dblpaexdgdd}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Advances in Simulation Execution",
+   "chairs": [
+    "Dhananjai Rao {Dhananjai Madhava Rao Dblpjdxjecb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Speculative Parallel Execution for Local Timestepping",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Load-Aware Dynamic Time Synchronization in Parallel Discrete Event Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Parallel Hierarchical Sort-based Interest Matching Algorithm",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Distributed Environments",
+   "chairs": [
+    "Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An IoT-oriented Multiple Data Replicas Placement Strategy in Hybrid Fog-Cloud Environment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Hot Area Targeting Dead Reckoning for Distributed Virtual Environments",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Andreas Tolk {Andreas Tolk Dblptxatolk}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Digital Patient and the Digital Neighborhood: Implications for Modeling and Simulation in Healthcare",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Discrete Event Simulations",
+   "chairs": [
+    "Rhys Goldstein {Rhys Goldstein Dblpiixehbh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DEVS-based Evaluation of UAVs-based Target-search Strategies in Realistically-modeled Missions",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "High-Performance PDES on Manycore Clusters",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "COSIDIA: An Approach for Real-Time Parallel Discrete Event Simulations Tailored for Wireless Networks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Reproducibility Reports",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Reproducibility Report for the Paper: \"Differentiable Agent-Based Simulation for Gradient-Guided Simulation-Based Optimization\"",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpjxnjapkowicz": "j/NJapkowicz",
+  "Dblpejxcbdf": "49/2135",
+  "Dblpihxddac": "87/3302",
+  "Dblpcfixjhbj": "258/9719",
+  "Dblpaaxbabcj": "00/10129",
+  "Dblpcfexdddf": "254/3335",
+  "Dblpijxggcd": "89/6623",
+  "Dblpwxgawainer": "w/GAWainer",
+  "Dblpejxeffdybb": "49/4553-11",
+  "Dblpggxdgayd": "66/360-3",
+  "Dblpbfbxagjd": "151/0693",
+  "Dblpjbxifhi": "91/8578",
+  "Dblpbccxfbah": "122/5107",
+  "Dblpiixcdhf": "88/2375",
+  "Dblpffxfjecyc": "55/5942-2",
+  "Dblpaexhbig": "04/7186",
+  "Dblpbdexjfja": "134/9590",
+  "Dblpdccxehej": "322/4749",
+  "Dblpgbxgdj": "61/639",
+  "Dblpiaxbajaj": "80/10909",
+  "Dblpbcaxifaf": "120/8505",
+  "Dblpcecxjfie": "242/9584",
+  "Dblpbexijgi": "14/8968",
+  "Dblpbjbxcchf": "191/2275",
+  "Dblpfdxijeb": "53/8941",
+  "Dblpcfixjchc": "258/9272",
+  "Dblpaaxbagih": "00/10687",
+  "Dblpaexdgdd": "04/3633",
+  "Dblpihxbagbf": "87/10615",
+  "Dblpjdxjecb": "93/9421",
+  "Dblpgaxfhhb": "60/5771",
+  "Dblptxatolk": "t/ATolk",
+  "Dblpiixehbh": "88/4717"
+ }
+}

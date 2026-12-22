@@ -1,0 +1,52 @@
+# PADS 2017
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2017-Program.htm (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 27 papers of the proceedings placed in their sessions, 8 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+@session Ph.D. Colloquium Keynote | Kevin Jin {Dong Jin Dblpggxdgayd}
+@keynote Scholarship and the Modern Professor | Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+@session Ph.D. Colloquium 1 | Wentong Cai {Wentong Cai Dblpidxdbhj}
+@poster Software reversibility techniques for dependable computing | Davide Cingolani {Davide Cingolani Dblpbgdxifji}
+@poster Devising lock/wait-free algorithms for thread coordination in parallel discrete event simulation | Mauro Ianni {Mauro Ianni Dblpbhfxfhdi}
+@poster A modeling and simulation method for multi-layered supply chain management in shipbuilding industries | Yong-Kuk Jeong {Yong-Kuk Jeong Dblpbjdxhgfe}
+@poster Abstracting data plane end-to-end latency behavior in a software-defined network | Xin Liu {Xin Liu Dblphgxbicayfi}
+@session Ph.D. Colloquium 2 | Philip Wilsey {Philip A. Wilsey Dblpibxgceb}
+@poster Adaptive non-blocking coordination algorithms in multi-core platforms | Romolo Marotta {Romolo Marotta Dblpbcjxbcdi}
+@poster A domain-specific modeling language for simulating linked lives | Oliver Reinhardt {Oliver Reinhardt Dblpbhexjbbf}
+@poster Hybrid simulation of supply chain | Wen Jun Tan {Wen Jun Tan Dblpbbhxgjih}
+@session Keynote 1 | Wentong Cai {Wentong Cai Dblpidxdbhj}
+@keynote Towards Simulating the Human Brain | Marc-Oliver Gewaltig {Marc-Oliver Gewaltig Dblpghxdfba}
+@session Parallel Simulation I | Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Multi-tier Priority Queues and 2-tier Ladder Queue for Managing Pending Events in Sequential and Optimistic Parallel Simulations | Julius Higiro {Julius Higiro Dblpcaaxdbce}; Meseret Gebre {Meseret Gebre Dblpcaaxdadd}; Dhananjai Madhava Rao {Dhananjai Madhava Rao Dblpjdxjecb}
+A Conflict-Resilient Lock-Free Calendar Queue for Scalable Share-Everything PDES Platforms | Romolo Marotta {Romolo Marotta Dblpbcjxbcdi}; Mauro Ianni {Mauro Ianni Dblpbhfxfhdi}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Quantitative Driven Optimization of a Time Warp Kernel | Sounak Gupta {Sounak Gupta Dblpaexhehj}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+@session Keynote 2 | Kevin Jin {Dong Jin Dblpggxdgayd}
+@keynote An Integrated Human Decision Making Model under Extended Belief-Desire-Intention Framework | Young-Jun Son {Young-Jun Son Dblpicxfife}
+@session Parallel Simulation II | Dhananjai M. Rao {Dhananjai M. Rao Dblpcfexdcjc}
+Dealing with Reversibility of Shared Libraries in PDES | Davide Cingolani {Davide Cingolani Dblpbgdxifji}; Alessandro Pellegrini {Alessandro Pellegrini Dblpbfxcije}; Markus Schordan {Markus Schordan Dblpgjxdcbc}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}; David R. Jefferson {David R. Jefferson Dblpcbxffhj}
+Exposing Inter-Process Information for Efficient Parallel Discrete Event Simulation of Spatial Stochastic Systems | Jonatan Lindén {Jonatan Lindén Dblpbdixhdcf}; Pavol Bauer {Pavol Bauer Dblpbccxhfhg}; Stefan Engblom {Stefan Engblom Dblpebxffeb}; Bengt Jonsson {Bengt Jonsson Dblpjxbengtjonsson}
+Efficient Parallel Simulation over Social Contact Network with Skewed Degree Distribution | Yulin Wu {Yulin Wu Dblpejxjifi}; Xiangting Hou {Xiangting Hou Dblpbjdxgjfj}; Wen Jun Tan {Wen Jun Tan Dblpbbhxgjih}; Zengxiang Li {Zengxiang Li Dblpjfxgibc}; Wentong Cai {Wentong Cai Dblpidxdbhj}
+@session Performance Modeling and Simulation | David Nicol {David M. Nicol Dblpnxdavidmnicol}
+Power Efficient Distributed Simulation | Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Michael Hunter {Michael Hunter Dblpejxbaec}; Aradhya Biswas {Aradhya Biswas Dblpbgdxigdb}; Mark Jackson {Mark Jackson Dblpbigxdeib}; Sabra Neal {Sabra Neal Dblpbegxjecg}
+A Performance Model of Composite Synchronization | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Durango: Scalable Synthetic Workload Generation for Extreme-Scale Application Performance Modeling and Simulation | Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; Jeremy S. Meredith {Jeremy S. Meredith Dblpbjxedcj}; Mark P. Blanco {Mark P. Blanco Dblpbidxigdc}; Jeffrey S. Vetter {Jeffrey S. Vetter Dblpbdxfcia}; Misbah Mubarak {Misbah Mubarak Dblpdixbged}; Justin M. LaPre {Justin M. LaPre Dblpfgxgjcc}; Shirley Moore {Shirley Moore Dblpcbxeggb}
+@session GPU and Hardware Acceleration | Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Time Warp on the GPU: Design and Assessment | Xinhu Liu {Xinhu Liu Dblpcaaxdach}; Philipp Andelfinger {Philipp Andelfinger Dblpbhxiehc}
+Performance Characterization of Parallel Discrete Event Simulation on Knights Landing Processor | Barry Williams {Barry Williams Dblpcaaxdbad}; Dmitry Ponomarev {Dmitry Ponomarev Dblppxdmitryvponomarev}; Nael B. Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}; Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}
+PDES-A: a Parallel Discrete Event Simulation Accelerator for FPGAs | Shafiur Rahman {Shafiur Rahman Dblpcaaxdbdh}; Nael B. Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}; Walid A. Najjar {Walid A. Najjar Dblpnxwalidanajjar}
+@session Simulation Application I: Networking and Communication | Nael Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}
+Towards Simulating the Communication Behavior of Real-Time Interactive Applications | Tim Humernbrum {Tim Humernbrum Dblpbfcxabdi}; Christian Ahlbrand {Christian Ahlbrand Dblpcaaxdahi}; Sergei Gorlatch {Sergei Gorlatch Dblpiexfccd}
+Simulation of a Software-Defined Network as One Big Switch | Jiaqi Yan {Jiaqi Yan Dblphjxiaeb}; Xin Liu {Xin Liu Dblphgxbicayfi}; Dong Jin {Dong Jin Dblpggxdgayd}
+Code-transparent Discrete Event Simulation for Time-accurate Wireless Prototyping | Martin Serror {Martin Serror Dblpbcixicgh}; Jörg Christian Kirchhof {Jörg Christian Kirchhof Dblpcaaxdbch}; Mirko Stoffers {Mirko Stoffers Dblpgdxbbagc}; Klaus Wehrle {Klaus Wehrle Dblpwxklauswehrle}; James Gross {James Gross Dblpgxjamesgross}
+@session Modeling and Simulation Methods | Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}
+Efficient Simulation of Nested Hollow Sphere Intersections: for Dynamically Nested Compartmental Models in Cell Biology | Till Köster {Till Köster Dblpcaaxdadf}; Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+GDS: Gradient Based Density Spline Surfaces For Multiobjective Optimization In Arbitrary Simulations | Patrick Lange {Patrick Lange Dblpbfjxhcjf}; René Weller {René Weller Dblpdcxhgjg}; Gabriel Zachmann {Gabriel Zachmann Dblpzxgabrielzachmann}
+A Framework for Validation of Network-based Simulation Models: an Application to Modeling Interventions of Pandemics | Sichao Wu {Sichao Wu Dblphfxjegc}; Henning S. Mortveit {Henning S. Mortveit Dblpbfxdfjj}; Sandeep Gupta {Sandeep Gupta Dblpgcxdiejye}
+@session Simulation Application II | Jiaqi Yan {Jiaqi Yan Dblphjxiaeb}
+A Graph Partitioning Algorithm for Parallel Agent-Based Road Traffic Simulation | Yadong Xu {Yadong Xu Dblpbbjxaigb}; Wentong Cai {Wentong Cai Dblpidxdbhj}; David Eckhoff {David Eckhoff Dblpecxjifb}; Suraj Nair {Suraj Nair Dblpfcxfbfcyc}; Alois C. Knoll {Alois C. Knoll Dblpkxaloisknoll}
+Lightweight WebSIM Rendering Framework Based on Cloud-Baking | Chang Liu {Chang Liu Dblpfcxfhbgydh}; Jinyuan Jia {Jinyuan Jia Dblpcexfbceyc}; Qian Zhang {Qian Zhang Dblpaexcace}; Lei Zhao {Lei Zhao Dblpihxhde}
+Analyzing Emergency Evacuation Strategies for Mass Gatherings using Crowd Simulation And Analysis framework: Hajj Scenario | Imran Mahmood {Imran Mahmood Dblpeixhdjc}; Muhammad Haris {Muhammad Haris Dblpbecxbgbeyb}; Hessam S. Sarjoughian {Hessam S. Sarjoughian Dblpaixfffg}
+@session Miscellaneous | Jared Ivey {Jared S. Ivey Dblpbfbxegbh}
+Online Analysis of Simulation Data with Stream-based Data Mining | Niclas Feldkamp {Niclas Feldkamp Dblpbfjxbabd}; Sören Bergmann {Sören Bergmann Dblpebxjiaf}; Steffen Strassburger {Steffen Strassburger Dblpecxbgbe}
+Spatial and Temporal Charging Infrastructure Planning Using Discrete Event Simulation | Marco Pruckner {Marco Pruckner Dblpbcfxgbfb}; Reinhard German {Reinhard German Dblpagxdfab}; David Eckhoff {David Eckhoff Dblpecxjifb}
+Automatic State Saving and Rollback in ns-3 | Euna Kim {Euna Kim Dblpbcixhjcc}; George F. Riley {George F. Riley Dblpcaxgigc}
+Towards a Benchmark for the Quantitative Evaluation of Traffic Simulators | Priya Toshniwal {Priya Toshniwal Dblpcaaxdagg}; Masatoshi Hanai {Masatoshi Hanai Dblpbffxejfi}; Elvis S. Liu {Elvis S. Liu Dblpefxbida}

@@ -1,0 +1,45 @@
+# All PADS meetings. n = the number of the meeting. The first was the conference "Distributed Simulation" of 1985; there was none in 1986 and 1987.
+# From 1988 on n = year - 1986: PADS 2012 was the 26th workshop, PADS 2024 the 38th.
+# Until 2012 it was a workshop (Parallel and Distributed Simulation; from 2006 Principles of Advanced and Distributed Simulation).
+# Since 2013 it is the ACM SIGSIM Conference on Principles of Advanced Discrete Simulation, with the same short name.
+# Dates and places: https://sigsim.acm.org/conf/pads/2016/previousPADS.htm and the records of the proceedings in dblp. web: the record of the proceedings.
+- {n: 1, year: 1985, dates: "January 24-26, 1985", place: "San Diego, CA, USA", web: "https://sigsim.acm.org/conf/pads/2016/previousPADS.htm", program: "", checked: false}   # its list of papers is not found yet
+- {n: 2, year: 1988, dates: "February 3-5, 1988", place: "San Diego, CA, USA", web: "https://sigsim.acm.org/conf/pads/2016/previousPADS.htm", program: "", checked: false}   # its list of papers is not found yet
+- {n: 3, year: 1989, dates: "March 28-31, 1989", place: "Tampa, FL, USA", web: "https://sigsim.acm.org/conf/pads/2016/previousPADS.htm", program: "", checked: false}   # its list of papers is not found yet
+- {n: 4, year: 1990, dates: "January 17-19, 1990", place: "San Diego, CA, USA", web: "https://sigsim.acm.org/conf/pads/2016/previousPADS.htm", program: "", checked: false}   # its list of papers is not found yet
+- {n: 5, year: 1991, dates: "January 23-25, 1991", place: "Anaheim, CA, USA", web: "https://sigsim.acm.org/conf/pads/2016/previousPADS.htm", program: "", checked: false}   # its list of papers is not found yet
+- {n: 6, year: 1992, dates: "January 20-22, 1992", place: "Newport Beach, CA, USA", web: "https://sigsim.acm.org/conf/pads/2016/previousPADS.htm", program: "", checked: false}   # its list of papers is not found yet
+- {n: 7, year: 1993, dates: "May 16-19, 1993", place: "San Diego, CA, USA", web: "https://doi.org/10.1145/158459", program: "pads1993.txt", checked: true}
+- {n: 8, year: 1994, dates: "July 6-8, 1994", place: "Edinburgh, UK", web: "https://doi.org/10.1145/182478", program: "pads1994.txt", checked: true}
+- {n: 9, year: 1995, dates: "June 13-16, 1995", place: "Lake Placid, NY, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/3194/proceeding", program: "pads1995.txt", checked: true}
+- {n: 10, year: 1996, dates: "May 22-24, 1996", place: "Philadelphia, PA, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/6162/proceeding", program: "pads1996.txt", checked: true}
+- {n: 11, year: 1997, dates: "June 10-13, 1997", place: "Lockenhaus, Austria", web: "https://ieeexplore.ieee.org/xpl/conhome/4623/proceeding", program: "pads1997.txt", checked: true}
+- {n: 12, year: 1998, dates: "May 26-29, 1998", place: "Banff, Canada", web: "https://ieeexplore.ieee.org/xpl/conhome/5611/proceeding", program: "pads1998.txt", checked: true}
+- {n: 13, year: 1999, dates: "May 1-4, 1999", place: "Atlanta, GA, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/6213/proceeding", program: "pads1999.txt", checked: true}
+- {n: 14, year: 2000, dates: "May 28-31, 2000", place: "Bologna, Italy", web: "https://ieeexplore.ieee.org/xpl/conhome/6840/proceeding", program: "pads2000.txt", checked: true}
+- {n: 15, year: 2001, dates: "May 15-18, 2001", place: "Lake Arrowhead, CA, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/7370/proceeding", program: "pads2001.txt", checked: true}
+- {n: 16, year: 2002, dates: "May 12-15, 2002", place: "Arlington, VA, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/7866/proceeding", program: "pads2002.txt", checked: true}
+- {n: 17, year: 2003, dates: "June 10-13, 2003", place: "San Diego, CA, USA", web: "http://www.computer.org/csdl/proceedings/pads/2003/1970/00/index.html", program: "pads2003.txt", checked: true}
+- {n: 18, year: 2004, dates: "May 16-19, 2004", place: "Kufstein, Austria", web: "https://ieeexplore.ieee.org/xpl/conhome/9119/proceeding", program: "pads2004.txt", checked: true}
+- {n: 19, year: 2005, dates: "June 1-3, 2005", place: "Monterey, CA, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/9855/proceeding", program: "pads2005.txt", checked: true}
+- {n: 20, year: 2006, dates: "May 24-26, 2006", place: "Singapore", web: "https://ieeexplore.ieee.org/xpl/conhome/10854/proceeding", program: "pads2006.txt", checked: true}
+- {n: 21, year: 2007, dates: "June 12-15, 2007", place: "San Diego, CA, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/4262777/proceeding", program: "pads2007.txt", checked: true}
+- {n: 22, year: 2008, dates: "June 3-6, 2008", place: "Rome, Italy", web: "https://ieeexplore.ieee.org/xpl/conhome/4545309/proceeding", program: "pads2008.txt", checked: true}
+- {n: 23, year: 2009, dates: "June 22-25, 2009", place: "Lake Placid, NY, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/5158302/proceeding", program: "pads2009.txt", checked: true}
+- {n: 24, year: 2010, dates: "May 17-19, 2010", place: "Atlanta, GA, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/5471198/proceeding", program: "pads2010.txt", checked: true}
+- {n: 25, year: 2011, dates: "June 14-17, 2011", place: "Nice, France", web: "https://ieeexplore.ieee.org/xpl/conhome/5936496/proceeding", program: "pads2011.txt", checked: true}
+- {n: 26, year: 2012, dates: "July 15-19, 2012", place: "Zhangjiajie, China", web: "https://ieeexplore.ieee.org/xpl/conhome/6305054/proceeding", program: "pads2012.txt", checked: true}
+- {n: 27, year: 2013, dates: "May 19-22, 2013", place: "Montreal, Canada", web: "http://dl.acm.org/citation.cfm?id=2486092", program: "pads2013.txt", checked: true}
+- {n: 28, year: 2014, dates: "May 18-21, 2014", place: "Denver, CO, USA", web: "http://dl.acm.org/citation.cfm?id=2601381", program: "pads2014.txt", checked: true}
+- {n: 29, year: 2015, dates: "June 10-12, 2015", place: "London, UK", web: "http://dl.acm.org/citation.cfm?id=2769458", program: "pads2015.txt", checked: true}
+- {n: 30, year: 2016, dates: "May 15-18, 2016", place: "Banff, Canada", web: "https://doi.org/10.1145/2901378", program: "pads2016.txt", checked: true}
+- {n: 31, year: 2017, dates: "May 24-26, 2017", place: "Singapore", web: "https://doi.org/10.1145/3064911", program: "pads2017.txt", checked: true}
+- {n: 32, year: 2018, dates: "May 23-25, 2018", place: "Rome, Italy", web: "https://doi.org/10.1145/3200921", program: "pads2018.txt", checked: true}
+- {n: 33, year: 2019, dates: "June 3-5, 2019", place: "Chicago, IL, USA", web: "https://dl.acm.org/citation.cfm?id=3316480", program: "pads2019.txt", checked: true}
+- {n: 34, year: 2020, dates: "June 15-17, 2020", place: "Miami, FL, USA (held online)", web: "https://doi.org/10.1145/3384441", program: "pads2020.txt", checked: true}
+- {n: 35, year: 2021, dates: "May 31 - June 2, 2021", place: "Suffolk, VA, USA (held online)", web: "https://doi.org/10.1145/3437959", program: "pads2021.txt", checked: true}
+- {n: 36, year: 2022, dates: "June 8-10, 2022", place: "Atlanta, GA, USA", web: "https://doi.org/10.1145/3518997", program: "pads2022.txt", checked: true}
+- {n: 37, year: 2023, dates: "June 21-23, 2023", place: "Orlando, FL, USA", web: "https://doi.org/10.1145/3573900", program: "pads2023.txt", checked: true}
+- {n: 38, year: 2024, dates: "June 24-26, 2024", place: "Atlanta, GA, USA", web: "https://doi.org/10.1145/3615979", program: "pads2024.txt", checked: true}
+- {n: 39, year: 2025, dates: "June 23-26, 2025", place: "Santa Fe, NM, USA", web: "https://doi.org/10.1145/3726301", program: "pads2025.txt", checked: true}
+- {n: 40, year: 2026, dates: "June 24-26, 2026", place: "Vienna, Austria", web: "https://doi.org/10.1145/3806789", program: "pads2026.txt", checked: true}

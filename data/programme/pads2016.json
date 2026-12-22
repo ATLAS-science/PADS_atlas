@@ -1,0 +1,309 @@
+{
+ "year": 2016,
+ "source": "https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2016-Program.htm",
+ "read": "2026-12-22",
+ "note": "the chairs of the sessions come from the proceedings (Crossref); the members of the panel \"Challenges and Opportunities in Modeling and Simulation\" are not named in the programme",
+ "sessions": [
+  {
+   "title": "Ph.D. Colloquium",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Early Career Experiences",
+     "authors": [
+      "Kevin Jin {Dong Jin Dblpggxdgayd}"
+     ]
+    },
+    {
+     "kind": "poster",
+     "title": "An Efficient Multi-Agent Scheduling Approach for Parallel Simulation Under Resource Constraints",
+     "authors": [
+      "Do Gyun Kim"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Providing a GPU Virtualization Mechanism for Network Simulation in ns-3 with DCE",
+     "authors": [
+      "Jared Ivey {Jared S. Ivey Dblpbfbxegbh}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Cerberus: A Three-Phase Based Burst Buffering Aware Scheduler for High Performance Computing",
+     "authors": [
+      "Jiaqi Yan {Jiaqi Yan Dblphjxiaeb}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Contract-Based Emergency and Economic Demand Response Participation of Multi-Tenant Colocation Data Center",
+     "authors": [
+      "Kishwar Ahmed {Kishwar Ahmed Dblpbedxahfe}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Intelligent Realtime 3D Simulations",
+     "authors": [
+      "Patrick Lange {Patrick Lange Dblpbfjxhcjf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Modeling and Designing a Self-Healing PMU Network",
+     "authors": [
+      "Christopher Hannon {Christopher Hannon Dblpbiaxbihf}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "InfoSymbioticSystems/DDDAS and Large-Scale Dynamic Data and Large-Scale Big Computing for Smart Systems",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "DDDAS",
+   "chairs": [
+    "Kevin Jin {Dong Jin Dblpggxdgayd}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An Adaptive Road Traffic Regulation with Simulation and Internet of Things",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Data-Driven Vehicle Trajectory Prediction",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Data and Knowledge Discovery for Simulation",
+   "chairs": [
+    "Shanthini Rajendran {Shanthini Rajendran Dblpbiaxbiib}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "GraphPool: A High Performance Data Management For 3D Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Knowledge Discovery for Pareto Based Multiobjective Optimization in Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Coupling Simulation with Machine Learning: A Hybrid Approach for Elderly Discharge Planning",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Crowd and Agent Models",
+   "chairs": [
+    "Patrick Lange {Patrick Lange Dblpbfjxhcjf}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Granular Time Warp Objects",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Online Data Extraction for Large-Scale Agent-Based Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Simulator for Distributed Cache Managementin Friend-to-Friend Networks",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Agent-based Simulation Modeling of Low Fertility Trap Hypothesis",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "The Future of Parallel Discrete Event Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Simulation 1",
+   "chairs": [
+    "David Nicol {David M. Nicol Dblpnxdavidmnicol}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Role-dependent Data-driven Approach for High Density Crowd Behavior Modeling",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards PDES in a Message-Driven Paradigm: A Preliminary Case Study Using Charm++",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic Generation of Reversible C++ Code and Its Performance in a Scalable Kinetic Monte-Carlo Application",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Development and Experimentation of PDES-based Analytic Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "SPOCK: Exact Parallel Kinetic Monte-Carlo on 1.5 Million Tasks",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "M&S of Software Defined Networks",
+   "chairs": [
+    "Peter Barnes {Peter D. Barnes Jr. Dblpbedxjdaa}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "DSSnet: A Smart Grid Modeling Platform Combining Electrical Power Distribution System Simulation and Software Defined Networking Emulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Monte Carlo Evaluation of SDN Resiliency",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Comparing a Scalable SDN Simulation Framework Built on ns-3 and DCE with Existing SDN Simulators and Emulators",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Simulation 2",
+   "chairs": [
+    "George Riley {George F. Riley Dblpcaxgigc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Some Properties of Events Executed in Discrete-Event Simulation Models",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "An Integrated Interconnection Network Model for Large-Scale Performance Prediction",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Modeling a Million-Node Slim Fly Network Using Parallel Discrete-Event Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "M&S Areas and Applications 1",
+   "chairs": [
+    "Philip Wilsey {Philip A. Wilsey Dblpibxgceb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Profiling Energy Consumption in Distributed Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Case Study in Using Discrete-Event Simulation to Improve the Scalability of MG-RAST",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automated Memoization for Parameter Studies Implemented in Impure Languages",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "M&S Areas and Applications 2",
+   "chairs": [
+    "Christopher Carothers {Christopher D. Carothers Dblpgaxfhhb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "NeMo: A Massively Parallel Discrete-Event Simulation Model for Neuromorphic Architectures",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Using DEv-PROMELA for Modelling and Verification of Software",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Extended Driving Simulator for Evaluation of Cooperative Intelligent Transport Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Toward Scalable Whole-Cell Modeling of Human Cells",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpggxdgayd": "66/360-3",
+  "Dblpbfbxegbh": "151/4617",
+  "Dblphjxiaeb": "79/8041",
+  "Dblpbedxahfe": "143/0754",
+  "Dblpbfjxhcjf": "159/7295",
+  "Dblpbiaxbihf": "180/1875",
+  "Dblpfxrichardmfujimoto": "f/RichardMFujimoto",
+  "Dblpbiaxbiib": "180/1881",
+  "Dblpgaxfhhb": "60/5771",
+  "Dblpnxdavidmnicol": "n/DavidMNicol",
+  "Dblpbedxjdaa": "143/9300",
+  "Dblpcaxgigc": "20/6862",
+  "Dblpibxgceb": "81/6241"
+ }
+}

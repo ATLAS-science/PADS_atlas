@@ -1,0 +1,29 @@
+# PADS 2004
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://dblp.org/db/conf/pads/ (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 1 papers of the proceedings placed in their sessions, 0 talks only in the programme, 22 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   only the keynote printed in the proceedings is known; the sessions are not found yet
+Simulation Validation Using Direct Execution of Wireless Ad-Hoc Routing Protocols | Jason Liu {Jason Liu Dblpahxgibjyb}; Yougu Yuan {Yougu Yuan Dblphhxchjc}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Robert S. Gray {Robert S. Gray Dblpgxrobertsgray}; Calvin C. Newport {Calvin C. Newport Dblpjixgjae}; David Kotz {David Kotz Dblpkxdavidkotz}; L. Felipe Perrone {L. Felipe Perrone Dblpaaxfcbd}
+Performance of a Mixed Shared/Distributed Memory Parallel Network Simulator | Cameron Kiddle {Cameron Kiddle Dblpdcxccgi}; Rob Simmonds {Rob Simmonds Dblpdbxcdec}; Brian W. Unger {Brian W. Unger Dblpuxbrianunger}
+Detailed OFDM Modeling in Network Simulation of Mobile Ad Hoc Networks | Gavin Yeung {Gavin Yeung Dblphexggha}; Mineo Takai {Mineo Takai Dblpcexbib}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}; Alireza Mehrnia {Alireza Mehrnia Dblpaixgeij}; Babak Daneshrad {Babak Daneshrad Dblpicxdbc}
+Event Reconstruction in Time Warp | Lijun Li {Lijun Li Dblpbhxcdfh}; Carl Tropper {Carl Tropper Dblptxcarltropper}
+Just-In-Time Cloning | Maria Hybinette {Maria Hybinette Dblphxmariahybinette}
+High-Speed, Scalable, Real-Time Simulation Using DSP Arrays | Roy E. Crosbie {Roy E. Crosbie Dblpjaxgbfj}; John J. Zenor {John J. Zenor Dblpfixcfda}; Richard Bednar {Richard Bednar Dblpddxcajc}; Dale Word {Dale Word Dblpgjxfjhe}; Narain G. Hingorani {Narain G. Hingorani Dblpcgxegaa}; Terry Ericsen {Terry Ericsen Dblpbaxeghd}
+Towards Grid-Aware Time Warp | Kamil Iskra {Kamil Iskra Dblphexggcc}; G. Dick van Albada {G. Dick van Albada Dblpcjxciag}; Peter M. A. Sloot {Peter M. A. Sloot Dblpibxfcjc}
+Time Warp - Connection Oriented | Nasser Kalantery {Nasser Kalantery Dblpabxghig}
+Batch Based Cancellation: A Rollback Optimal Cancellation Scheme in Time Warp Simulations | Yi Zeng {Yi Zeng Dblphfxbei}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}
+Formalization and Strictness of Simulation Event Orderings | Yong Meng Teo {Yong Meng Teo Dblpchxdcia}; Bhakti S. S. Onggo {Bhakti S. S. Onggo Dblpeexbih}
+The Effect of Detail on Ethernet Simulation | Alefiya Hussain {Alefiya Hussain Dblpbdxcdch}; Aman Kapoor {Aman Kapoor Dblpdbxfggg}; John S. Heidemann {John S. Heidemann Dblphxjohnsheidemann}
+A Utility Model for Timely State Update in Distributed Wargame Simulations | Suiping Zhou {Suiping Zhou Dblpccxcdid}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Hanfeng Zhao {Hanfeng Zhao Dblpbcxecag}; Xiaolin Pang {Xiaolin Pang Dblpbcxbagag}
+A Component-Based Simulation Layer for JAMES | Jan Himmelspach {Jan Himmelspach Dblpbhxdbab}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+Optimistic Synchronization in HLA Based Distributed Simulation | Xiaoguang Wang {Xiaoguang Wang Dblpdixcecjyc}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Yoke-Hean Low {Yoke-Hean Low Dblplxmalcolmyokeheanlow}; Boon-Ping Gan {Boon-Ping Gan Dblpcaxeeca}
+Hybrid Performability Analysis of Logistic Networks | Falko Bause {Falko Bause Dblpcixbceg}; Peter Buchholz {Peter Buchholz Dblpbxpeterbuchholz}; Markus Fischer {Markus Fischer Dblpfixehgc}; Peter Kemper {Peter Kemper Dblpaexcbdi}
+Component-Based Distributed Simulations. The Way Forward? | Alexander Verbraeck {Alexander Verbraeck Dblpdhxfeea}
+Conservative Synchronization of Large-Scale Network Simulations | Alfred Park {Alfred Park Dblpdexbefb}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+Optimizing Parallel Execution of Detailed Wireless Network Simulation | Zhengrong Ji {Zhengrong Ji Dblpajxfgif}; Junlan Zhou {Junlan Zhou Dblpgfxbfdc}; Mineo Takai {Mineo Takai Dblpcexbib}; Jay Martin {Jay Martin Dblpihxeecg}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}
+Space-Parallel Network Simulations Using Ghosts | George F. Riley {George F. Riley Dblpcaxgigc}; Talal M. Jaafar {Talal M. Jaafar Dblpgfxbjfj}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Mostafa H. Ammar {Mostafa H. Ammar Dblpaxmhammar}
+Space Uncertain Simulation Events: Some Concepts and an Application to Optimistic Synchronization | Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}; Roberto Beraldi {Roberto Beraldi Dblpcixdjjb}
+Exploiting Symmetry for Partitioning Models in Parallel Discrete Event Simulation | Jan Lemeire {Jan Lemeire Dblpigxdhbi}; Bart Smets {Bart Smets Dblpdjxgcab}; Philippe Cara {Philippe Cara Dblpjgxijg}; Erik F. Dirkx {Erik F. Dirkx Dblphaxfce}
+Time-Parallel Simulation with Approximative State Matching | Tobias Kiesling {Tobias Kiesling Dblpcixiii}; Siegfried Pohl {Siegfried Pohl Dblpihxhcj}
+@session Keynote | 
+@keynote Virtual space | Alois Ferscha {Alois Ferscha Dblpfxaloisferscha}

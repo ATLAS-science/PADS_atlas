@@ -1,0 +1,37 @@
+# PADS 2000
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://listserver.risc.jku.at/pipermail/acpc-l/2000-March/000184.html (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 21 papers of the proceedings placed in their sessions, 1 talks only in the programme, 0 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   the tutorial comes from the second announcement, https://listserver.risc.jku.at/pipermail/acpc-l/2000-April/000190.html; the chairs of the sessions are not named there
+@session Tutorial | 
+@talk Tutorial: Parallel and Distributed Simulation Systems: From Chandy/Misra to the High Level Architecture and Beyond | Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+@session Challenges for future research | 
+@keynote Advanced distributed simulation: what we learned, where to go next (keynote speech) | Wendell H. Lunceford {Wendell H. Lunceford Dblpbbxdcg}
+@session Parallel simulation for continuous and real-time applications | 
+Parallel mixed-technology simulation | Peter Frey {Peter Frey Dblpdjxejgf}; Radharamanan Radhakrishnan {Radharamanan Radhakrishnan Dblpbhxfgif}
+Applying parallel discrete event simulation to network emulation | Rob Simmonds {Rob Simmonds Dblpdbxcdec}; Russell J. Bradford {Russell J. Bradford Dblpebxghcc}; Brian W. Unger {Brian W. Unger Dblpuxbrianunger}
+Repeatability in real-time distributed simulation executions | Thom McLean {Thom McLean Dblpddxeajh}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+@session Optimistic system performance | 
+Analytic performance model for speculative, synchronous, discrete-event simulation | Bradley L. Noble {Bradley L. Noble Dblpgjxbbcc}; Roger D. Chamberlain {Roger D. Chamberlain Dblpbcxcgjg}
+Slow memory: the rising cost of optimism | Richard A. Meyer {Richard A. Meyer Dblpijxgahf}; Jay Martin {Jay Martin Dblpihxeecg}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}
+ROSS: a high-performance, low memory, modular time warp system | Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}; David W. Bauer {David W. Bauer Dblpecxfcib}; Shawn Pearce {Shawn Pearce Dblpcfxfaah}
+@session Interoperability issues | 
+An approach for federating parallel simulators | Steve L. Ferenci {Steve L. Ferenci Dblpagxghf}; Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Safe timestamps and large-scale modeling | David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Jason Liu {Jason Liu Dblpahxgibjyb}; James H. Cowie {James H. Cowie Dblpiixged}
+@session Making parallel simulation a success | 
+@keynote Strategies for success in parallel simulation applications (keynote speech) | Frederick Wieland {Frederick Wieland Dblpjbxecge}
+@session Applications | 
+Efficient distributed simulation of a communication switch with bursty sources and losses | Andrew Stephen McGough {Andrew Stephen McGough Dblpmxasmcgough}; Isi Mitrani {Isi Mitrani Dblpjcxbcg}
+Optimizing cell-size in grid-based DDM | Rassul Ayani {Rassul Ayani Dblpadxfhcd}; Farshad Moradi {Farshad Moradi Dblpgexffjg}; Gary S. H. Tan {Gary S. H. Tan Dblphhxbfaa}
+Distributed, parallel simulation of multiple, deliberative agents | Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}; K. Gugler {K. Gugler Dblpjhxfac}
+@session Miscellaneous | 
+Parallelizing a sequential logic simulator using an optimistic framework based on a global parallel heap event queue: an experience and performance report | Sushil K. Prasad {Sushil K. Prasad Dblpgcxbhji}; Nikhil Junankar {Nikhil Junankar Dblpjbxcebj}
+Network aware time management and event distribution | George F. Riley {George F. Riley Dblpcaxgigc}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Mostafa H. Ammar {Mostafa H. Ammar Dblpaxmhammar}
+@session Load balancing | 
+Locality-preserving load-balancing mechanisms for synchronous simulations on shared-memory multiprocessors | Voon-Yee Vee {Voon-Yee Vee Dblpaixgccd}; Wen-Jing Hsu {Wen-Jing Hsu Dblpcgxeifa}
+Load balancing for conservative simulation on shared memory multiprocessor systems | Boon-Ping Gan {Boon-Ping Gan Dblpcaxeeca}; Yoke-Hean Low {Yoke-Hean Low Dblplxmalcolmyokeheanlow}; Sanjay Jain {Sanjay Jain Dblpjxsanjayjaind}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Wen-Jing Hsu {Wen-Jing Hsu Dblpcgxeifa}; Shell-Ying Huang {Shell-Ying Huang Dblpgbxdbbj}
+Model structure and load balancing in optimistic parallel discrete event simulation | Tapas K. Som {Tapas K. Som Dblpffxcehi}; Robert G. Sargent {Robert G. Sargent Dblpfdxbij}
+@session Scheduling | 
+Pre-sampling as an approach for exploiting temporal uncertainty | Margaret L. Loper {Margaret L. Loper Dblpebxbgd}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+An empirical study of conservative scheduling | Ha Yoon Song {Ha Yoon Song Dblpgixcbi}; Richard A. Meyer {Richard A. Meyer Dblpijxgahf}; Rajive L. Bagrodia {Rajive L. Bagrodia Dblpbxrbagrodia}
+Grain sensitive event scheduling in time warp parallel discrete event simulation | Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}; Vittorio Cortellessa {Vittorio Cortellessa Dblpcxvittoriocortellessa}

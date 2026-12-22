@@ -1,0 +1,30 @@
+# PADS 2011
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# programme: https://dblp.org/db/conf/pads/ (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 2 papers of the proceedings placed in their sessions, 0 talks only in the programme, 22 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   only the invited talks printed in the proceedings are known; the sessions are not found yet
+Approximation of Dispatching Rules in Manufacturing Control Using Artificial Neural Networks | Sören Bergmann {Sören Bergmann Dblpebxjiaf}; Sören Stelzer {Sören Stelzer Dblpbbjxaicd}
+A Well-Balanced Time Warp System on Multi-Core Environments | Li-li Chen {Li-li Chen Dblpigxbafeh}; Ya-Shuai Lü {Ya-Shuai Lü Dblpbbjxaiif}; Yi-Ping Yao {Yiping Yao Dblpdgxfeeh}; Shaoliang Peng {Shaoliang Peng Dblpahxehca}; Ling-Da Wu {Ling-Da Wu Dblpbjxgbee}
+Parallel Discrete Event N-Body Dynamics | Matthew Holly {Matthew Holly Dblpbbjxajha}; Carl Tropper {Carl Tropper Dblptxcarltropper}
+Empirical Study on Entity Interaction Graph of Large-Scale Parallel Simulations | Bonan Hou {Bonan Hou Dblpcfxhhba}; Yiping Yao {Yiping Yao Dblpdgxfeeh}; Shaoliang Peng {Shaoliang Peng Dblpahxehca}
+On the Accuracy of Ad Hoc Distributed Simulations for Open Queueing Network | Ya-Lin Huang {Ya-Lin Huang Dblpdhxiggc}; Christos Alexopoulos {Christos Alexopoulos Dblpdcxfbcc}; Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}; Michael Hunter {Michael Hunter Dblpejxbaec}
+Two-Way Real Time Fluid Simulation Using a Heterogeneous Multicore CPU and GPU Architecture | Jose Ricardo da Silva Jr. {Jose Ricardo da Silva Jr. Dblpeexhigg}; Esteban Walter Gonzalez Clua {Esteban Walter Gonzalez Clua Dblpfjxfhhc}; Anselmo Antunes Montenegro {Anselmo Antunes Montenegro Dblpcbxgeij}; Marcos Lage {Marcos Lage Dblpegxefga}; Cristina Vasconcellos {Cristina Vasconcellos Dblpbbjxaiig}; Paulo A. Pagliosa {Paulo A. Pagliosa Dblpcbxgdef}
+Dead Reckoning-Based Update Scheduling against Message Loss for Improving Consistency in DVEs | Zengxiang Li {Zengxiang Li Dblpjfxgibc}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Xueyan Tang {Xueyan Tang Dblpcdxcega}; Suiping Zhou {Suiping Zhou Dblpccxcdid}
+Modeling Billion-Node Torus Networks Using Massively Parallel Discrete-Event Simulation | Ning Liu {Ning Liu Dblpidxgccyi}; Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}
+Collaborative Interest Management for Peer-to-Peer Networked Virtual Environment | Cheng Liu {Cheng Liu Dblpbfxccii}; Wentong Cai {Wentong Cai Dblpidxdbhj}
+Fairness Verification of BOM-Based Composed Models Using Petri Nets | Imran Mahmood {Imran Mahmood Dblpeixhdjc}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}; Vladimir Vlassov {Vladimir Vlassov Dblpehxbdig}; Farshad Moradi {Farshad Moradi Dblpgexffjg}
+A Pragmatic Approach to Wireless Channel Simulation in Built Environments | Ryan McNally {Ryan McNally Dblpfdxciaf}; Matthew Barnes {Matthew Barnes Dblpefxied}; D. K. Arvind {D. K. Arvind Dblpiaxbghj}
+Pseudo-Random Number Generation on GP-GPU | Jonathan Passerat-Palmbach {Jonathan Passerat-Palmbach Dblphaxbbcah}; Claude Mazel {Claude Mazel Dblpedxgdgg}; David R. C. Hill {David R. C. Hill Dblpfbxcbdh}
+Simulation of Complex Manufacturing Systems via HLA-Based Infrastructure | Giulia Pedrielli {Giulia Pedrielli Dblpbbjxaicg}; Paola Scavardone {Paola Scavardone Dblpbbjxajdd}; Tullio Tolio {Tullio Tolio Dblpjcxdibe}; Marco Sacco {Marco Sacco Dblpgjxciee}; Walter Terkaj {Walter Terkaj Dblpbexighd}
+Application Transparent Migration of Simulation Objects with Generic Memory Layout | Sebastiano Peluso {Sebastiano Peluso Dblphixbbbee}; Diego Didona {Diego Didona Dblpijxbbbee}; Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}
+Support System for Distributed HLA Simulations in Industrial Applications | Michael Raab {Michael Raab Dblpdixgehj}; Steffen Masik {Steffen Masik Dblpiaxfief}; Thomas Schulze {Thomas Schulze Dblpsxthschulze}
+Adaptive Message Clustering for Distributed Agent-Based Systems | Cole Sherer {Cole Sherer Dblpbbgxjcjh}; Abhishek Gupta {Abhishek Gupta Dblpbixgeaeyc}; Maria Hybinette {Maria Hybinette Dblphxmariahybinette}
+Framework for Simulation of Hybrid Systems: Interoperation of Discrete Event and Continuous Simulators Using HLA/RTI | Chang Ho Sung {Chang Ho Sung Dblpafxihf}; Tag Gon Kim {Tag Gon Kim Dblpcdxfbjg}
+An Analysis of the Cost of Validating Semantic Composability | Claudia Szabo {Claudia Szabo Dblpbbxbdcf}; Yong Meng Teo {Yong Meng Teo Dblpchxdcia}
+PrimoGENI: Integrating Real-Time Network Simulation and Emulation in GENI | Nathanael Van Vorst {Nathanael Van Vorst Dblpgcxdefj}; Miguel A. Erazo {Miguel A. Erazo Dblpifxbbage}; Jason Liu {Jason Liu Dblpahxgibjyb}
+Efficiently Scheduling Multi-Core Guest Virtual Machines on Multi-Core Hosts in Network Simulation | Srikanth B. Yoginath {Srikanth B. Yoginath Dblpyxsrikanthbyoginath}; Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}
+A Virtual Time System for OpenVZ-Based Network Emulations | Yuhao Zheng {Yuhao Zheng Dblpbbjxajef}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Trading Computation Time for Synchronization Time in Spatial Distributed Simulation | Roberto Zunino {Roberto Zunino Dblpjjxcdgc}
+@session Invited Talks | 
+@invited Distribution of Random Streams in Stochastic Models in the Age of Multi-Core and Manycore Processors | David R. C. Hill {David R. C. Hill Dblpfbxcbdh}
+@invited Realising Parallel and Distributed Simulation in Industry: A Roadmap | Simon J. E. Taylor {Simon J. E. Taylor Dblpeixgiei}

@@ -1,0 +1,330 @@
+{
+ "year": 2017,
+ "source": "https://sigsim.acm.org/conf/pads/2021/Programs/PADS-2017-Program.htm",
+ "read": "2026-12-22",
+ "note": "",
+ "sessions": [
+  {
+   "title": "Ph.D. Colloquium Keynote",
+   "chairs": [
+    "Kevin Jin {Dong Jin Dblpggxdgayd}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Scholarship and the Modern Professor",
+     "authors": [
+      "Philip A. Wilsey {Philip A. Wilsey Dblpibxgceb}"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium 1",
+   "chairs": [
+    "Wentong Cai {Wentong Cai Dblpidxdbhj}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Software reversibility techniques for dependable computing",
+     "authors": [
+      "Davide Cingolani {Davide Cingolani Dblpbgdxifji}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Devising lock/wait-free algorithms for thread coordination in parallel discrete event simulation",
+     "authors": [
+      "Mauro Ianni {Mauro Ianni Dblpbhfxfhdi}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A modeling and simulation method for multi-layered supply chain management in shipbuilding industries",
+     "authors": [
+      "Yong-Kuk Jeong {Yong-Kuk Jeong Dblpbjdxhgfe}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Abstracting data plane end-to-end latency behavior in a software-defined network",
+     "authors": [
+      "Xin Liu {Xin Liu Dblphgxbicayfi}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Ph.D. Colloquium 2",
+   "chairs": [
+    "Philip Wilsey {Philip A. Wilsey Dblpibxgceb}"
+   ],
+   "items": [
+    {
+     "kind": "poster",
+     "title": "Adaptive non-blocking coordination algorithms in multi-core platforms",
+     "authors": [
+      "Romolo Marotta {Romolo Marotta Dblpbcjxbcdi}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "A domain-specific modeling language for simulating linked lives",
+     "authors": [
+      "Oliver Reinhardt {Oliver Reinhardt Dblpbhexjbbf}"
+     ],
+     "new": true
+    },
+    {
+     "kind": "poster",
+     "title": "Hybrid simulation of supply chain",
+     "authors": [
+      "Wen Jun Tan {Wen Jun Tan Dblpbbhxgjih}"
+     ],
+     "new": true
+    }
+   ]
+  },
+  {
+   "title": "Keynote 1",
+   "chairs": [
+    "Wentong Cai {Wentong Cai Dblpidxdbhj}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Towards Simulating the Human Brain",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Simulation I",
+   "chairs": [
+    "Richard Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Multi-tier Priority Queues and 2-tier Ladder Queue for Managing Pending Events in Sequential and Optimistic Parallel Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Conflict-Resilient Lock-Free Calendar Queue for Scalable Share-Everything PDES Platforms",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Quantitative Driven Optimization of a Time Warp Kernel",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Keynote 2",
+   "chairs": [
+    "Kevin Jin {Dong Jin Dblpggxdgayd}"
+   ],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "An Integrated Human Decision Making Model under Extended Belief-Desire-Intention Framework",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Parallel Simulation II",
+   "chairs": [
+    "Dhananjai M. Rao {Dhananjai M. Rao Dblpcfexdcjc}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Dealing with Reversibility of Shared Libraries in PDES",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Exposing Inter-Process Information for Efficient Parallel Discrete Event Simulation of Spatial Stochastic Systems",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Efficient Parallel Simulation over Social Contact Network with Skewed Degree Distribution",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Performance Modeling and Simulation",
+   "chairs": [
+    "David Nicol {David M. Nicol Dblpnxdavidmnicol}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Power Efficient Distributed Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Performance Model of Composite Synchronization",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Durango: Scalable Synthetic Workload Generation for Extreme-Scale Application Performance Modeling and Simulation",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "GPU and Hardware Acceleration",
+   "chairs": [
+    "Francesco Quaglia {Francesco Quaglia Dblpqxfrancescoquaglia}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Time Warp on the GPU: Design and Assessment",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Performance Characterization of Parallel Discrete Event Simulation on Knights Landing Processor",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "PDES-A: a Parallel Discrete Event Simulation Accelerator for FPGAs",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Simulation Application I: Networking and Communication",
+   "chairs": [
+    "Nael Abu-Ghazaleh {Nael B. Abu-Ghazaleh Dblpigxcgfe}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Towards Simulating the Communication Behavior of Real-Time Interactive Applications",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Simulation of a Software-Defined Network as One Big Switch",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Code-transparent Discrete Event Simulation for Time-accurate Wireless Prototyping",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Modeling and Simulation Methods",
+   "chairs": [
+    "Christopher D. Carothers {Christopher D. Carothers Dblpgaxfhhb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Efficient Simulation of Nested Hollow Sphere Intersections: for Dynamically Nested Compartmental Models in Cell Biology",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "GDS: Gradient Based Density Spline Surfaces For Multiobjective Optimization In Arbitrary Simulations",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "A Framework for Validation of Network-based Simulation Models: an Application to Modeling Interventions of Pandemics",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Simulation Application II",
+   "chairs": [
+    "Jiaqi Yan {Jiaqi Yan Dblphjxiaeb}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "A Graph Partitioning Algorithm for Parallel Agent-Based Road Traffic Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Lightweight WebSIM Rendering Framework Based on Cloud-Baking",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Analyzing Emergency Evacuation Strategies for Mass Gatherings using Crowd Simulation And Analysis framework: Hajj Scenario",
+     "authors": []
+    }
+   ]
+  },
+  {
+   "title": "Miscellaneous",
+   "chairs": [
+    "Jared Ivey {Jared S. Ivey Dblpbfbxegbh}"
+   ],
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Online Analysis of Simulation Data with Stream-based Data Mining",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Spatial and Temporal Charging Infrastructure Planning Using Discrete Event Simulation",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Automatic State Saving and Rollback in ns-3",
+     "authors": []
+    },
+    {
+     "kind": "paper",
+     "title": "Towards a Benchmark for the Quantitative Evaluation of Traffic Simulators",
+     "authors": []
+    }
+   ]
+  }
+ ],
+ "dblp": {
+  "Dblpibxgceb": "81/6241",
+  "Dblpggxdgayd": "66/360-3",
+  "Dblpbgdxifji": "163/8598",
+  "Dblpbhfxfhdi": "175/5738",
+  "Dblpbjdxhgfe": "193/7654",
+  "Dblphgxbicayfi": "76/1820-58",
+  "Dblpidxdbhj": "83/3179",
+  "Dblpbcjxbcdi": "129/1238",
+  "Dblpbhexjbbf": "174/9115",
+  "Dblpbbhxgjih": "117/6987",
+  "Dblpfxrichardmfujimoto": "f/RichardMFujimoto",
+  "Dblpcfexdcjc": "254/3292",
+  "Dblpnxdavidmnicol": "n/DavidMNicol",
+  "Dblpqxfrancescoquaglia": "q/FrancescoQuaglia",
+  "Dblpigxcgfe": "86/2654",
+  "Dblpgaxfhhb": "60/5771",
+  "Dblphjxiaeb": "79/8041",
+  "Dblpbfbxegbh": "151/4617"
+ }
+}

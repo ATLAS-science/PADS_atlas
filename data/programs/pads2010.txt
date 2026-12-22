@@ -1,0 +1,26 @@
+# PADS 2010
+# source: https://dblp.org/db/conf/pads/ (dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+# GAP: no sessions or session chairs (the proceedings list the papers only).
+# programme: https://doi.org/10.1109/PADS.2010.5471649 (read 2026-12-22)
+#   sessions, chairs, keynotes, tutorials and panels added by tools/add_programme.py: 0 papers of the proceedings placed in their sessions, 1 talks only in the programme, 18 papers of the proceedings not named in the programme (kept at the top), 0 papers of the programme not in the proceedings (left out)
+#   only the second keynote speaker is known (from Crossref); the sessions are not found yet
+Federate Fault Tolerance in HLA-Based Simulation | Zengxiang Li {Zengxiang Li Dblpjfxgibc}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Stephen John Turner {Stephen John Turner Dblptxstephenjohnturner}; Ke Pan {Ke Pan Dblpjfxfcfh}
+A Continuous Matching Algorithm for Interest Management in Distributed Virtual Environments | Elvis S. Liu {Elvis S. Liu Dblpefxbida}; Georgios K. Theodoropoulos {Georgios Theodoropoulos Dblpfbxhfbeyb}
+QoS-Aware Server Provisioning for Large-Scale Distributed Virtual Environments | Duong Nguyen Binh Ta {Ta Nguyen Binh Duong Dblphbxdcfg}; Suiping Zhou {Suiping Zhou Dblpccxcdid}; Wentong Cai {Wentong Cai Dblpidxdbhj}; Xueyan Tang {Xueyan Tang Dblpcdxcega}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}
+A Methodology to Predict the Performance of Distributed Simulations | Daniele Gianni {Daniele Gianni Dblpaixdcch}; Giuseppe Iazeolla {Giuseppe Iazeolla Dblpixgiazeolla}; Andrea D'Ambrogio {Andrea D'Ambrogio Dblpjfxfbdc}
+Optimizing a Business Process Model by Using Simulation | Farzad Kamrani {Farzad Kamrani Dblpggxccef}; Rassul Ayani {Rassul Ayani Dblpadxfhcd}; Anvar Karimson {Anvar Karimson Dblpbbjxaifb}
+Selecting Simulation Algorithm Portfolios by Genetic Algorithms | Roland Ewald {Roland Ewald Dblpdaxfaec}; Rene Schulz {Rene Schulz Dblpbbjxajia}; Adelinde M. Uhrmacher {Adelinde M. Uhrmacher Dblpuxadelindeuhrmacher}
+Ad Hoc Distributed Simulation of Queueing Networks | Ya-Lin Huang {Ya-Lin Huang Dblpdhxiggc}; Christos Alexopoulos {Christos Alexopoulos Dblpdcxfbcc}; Michael Hunter {Michael Hunter Dblpejxbaec}; Richard M. Fujimoto {Richard M. Fujimoto Dblpfxrichardmfujimoto}
+Exploring Multi-Grained Parallelism in Compute-Intensive DEVS Simulations | Qi Liu {Qi Liu Dblpjfxceegyj}; Gabriel A. Wainer {Gabriel A. Wainer Dblpwxgawainer}
+On Validation of Semantic Composability in Data-Driven Simulation | Claudia Szabo {Claudia Szabo Dblpbbxbdcf}; Yong Meng Teo {Yong Meng Teo Dblpchxdcia}
+Functional-Level Hardware Simulation with Pull-Model Data Flow | George F. Riley {George F. Riley Dblpcaxgigc}; Brian Hayes {Brian Hayes Dblphbxghgc}; Elizabeth Whitaker Lynch {Elizabeth Whitaker Lynch Dblpbjxhdjc}
+P-GAS: Parallelizing a Cycle-Accurate Event-Driven Many-Core Processor Simulator Using Parallel Discrete Event Simulation | Huiwei Lv {Huiwei Lv Dblpaaxhfec}; Yuan Cheng {Yuan Cheng Dblpbfxfbdf}; Lu Bai {Lu Bai Dblpcgxbbdh}; Mingyu Chen {Mingyu Chen Dblpgcxfffi}; Dongrui Fan {Dongrui Fan Dblpdfxcefg}; Ninghui Sun {Ninghui Sun Dblpcdxgdce}
+Flow: A Stream Processing System Simulator | Alfred J. Park {Alfred Park Dblpdexbefb}; Cheng-Hong Li {Cheng-Hong Li Dblpgbxehhi}; Ravi Nair {Ravi Nair Dblpcfxiac}; Nobuyuki Ohba {Nobuyuki Ohba Dblpoxnobuyukiohba}; Uzi Shvadron {Uzi Shvadron Dblpgaxgecj}; Ayal Zaks {Ayal Zaks Dblpiaxcdeh}; Eugen Schenfeld {Eugen Schenfeld Dblpdgxchhh}
+Reversible Parallel Discrete-Event Execution of Large-Scale Epidemic Outbreak Models | Kalyan S. Perumalla {Kalyan S. Perumalla Dblpbfxeacg}; Sudip K. Seal {Sudip K. Seal Dblpdbxhdjb}
+Validation of Radio Channel Models Using an Anechoic Chamber | Yuhao Zheng {Yuhao Zheng Dblpbbjxajef}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}
+Efficient Gigabit Ethernet Switch Models for Large-Scale Simulation | Dong (Kevin) Jin {Dong (Kevin) Jin Dblpbbixiabc}; David M. Nicol {David M. Nicol Dblpnxdavidmnicol}; Matthew Caesar {Matthew Caesar Dblpajxdie}
+Simulating Routing Schemes on Large-Scale Topologies | Luc Hogie {Luc Hogie Dblpdaxejbg}; Dimitri Papadimitriou {Dimitri Papadimitriou Dblpcjxbicf}; Issam Tahiri {Issam Tahiri Dblpddxbaaif}; Frédéric Majorczyk {Frédéric Majorczyk Dblpahxbcdd}
+A Multi-State Q-Learning Approach for the Dynamic Load Balancing of Time Warp | Sina Meraji {Sina Meraji Dblpefxdeji}; Wei Zhang {Wei Zhang Dblpbaxeggbyde}; Carl Tropper {Carl Tropper Dblptxcarltropper}
+Explicit Spatial Scattering for Load Balancing in Conservatively Synchronized Parallel Discrete Event Simulations | Sunil Thulasidasan {Sunil Thulasidasan Dblpajxdfah}; Shiva Prasad Kasiviswanathan {Shiva Prasad Kasiviswanathan Dblpghxbdaa}; Stephan J. Eidenbenz {Stephan J. Eidenbenz Dblpfexfjcj}; Philip Romero {Philip Romero Dblpijxidfg}
+@session Keynote II | 
+@keynote Keynote II | James Lara

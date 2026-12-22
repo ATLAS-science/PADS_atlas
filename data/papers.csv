@@ -1,0 +1,1256 @@
+edition,year,kind,title,people,session,track,programme
+7,1993,paper,Selecting the checkpoint interval in time warp simulation,Yi-Bing Lin; Bruno R. Preiss; Wayne M. Loucks; Edward D. Lazowska,,,pads1993.txt
+7,1993,paper,Parallel algorithms for simulating continuous time Markov chains,David M. Nicol; Philip Heidelberger,,,pads1993.txt
+7,1993,paper,Determining initial states for time-parallel simulations,Jain J. Wang; Marc Abrams,,,pads1993.txt
+7,1993,paper,Global synchronization for optimistic parallel discrete event simulation,David M. Nicol,,,pads1993.txt
+7,1993,paper,An algorithm for minimally latent global virtual time,Alexander I. Tomlinson; Vijay K. Garg,,,pads1993.txt
+7,1993,paper,On a parallel partitioning technique for use with conservative parallel simulation,Biswajit Nandy; Wayne M. Loucks,,,pads1993.txt
+7,1993,paper,Disseminating critical target-specific synchronization information in parallel discrete event simulations,Carmen M. Pancerella; Paul F. Reynolds Jr.,,,pads1993.txt
+7,1993,paper,Several unsolved problems in large-scale discrete event simulations,Boris D. Lubachevsky,,,pads1993.txt
+7,1993,paper,Shared variables in distributed simulation,Horst Mehl; Stefan Hammes,,,pads1993.txt
+7,1993,paper,High performance parallel logic simulations on a network of workstations,Naraig Manjikian; Wayne M. Loucks,,,pads1993.txt
+7,1993,paper,Corolla partitioning for distributed logic simulation of VLSI-circuits,Christian Sporrer; Herbert Bauer,,,pads1993.txt
+7,1993,paper,How using busses in multicomputer programs affects conservative parallel simulation,Mary L. Bailey; Michael A. Pagels; Kachung Kevin Wong,,,pads1993.txt
+7,1993,paper,Efficient implementation of event sets in Time Warp,Robert Rönngren; Rassul Ayani; Richard M. Fujimoto; Samir R. Das,,,pads1993.txt
+7,1993,paper,Breathing Time Warp,Jeff S. Steinman,,,pads1993.txt
+7,1993,paper,The local Time Warp approach to parallel simulation,Hassan Rajaei; Rassul Ayani; Lars-Erik Thorelli,,,pads1993.txt
+7,1993,paper,An analytical comparison of periodic checkpointing and incremental state saving,Avinash C. Palaniswamy; Philip A. Wilsey,,,pads1993.txt
+7,1993,paper,A performance study of the cancelback protocol for Time Warp,Samir R. Das; Richard M. Fujimoto,,,pads1993.txt
+7,1993,paper,Parallel simulation of communicating finite state machines,Carl Tropper; Azzedine Boukerche,,,pads1993.txt
+7,1993,paper,The effect of synchronization requirements on the performance of distributed simulations,Murali S. Shanker; Butje Eddy Patuwo,,,pads1993.txt
+7,1993,paper,Performance of a riskfree Time Warp operating system,Steve Bellenot,,,pads1993.txt
+7,1993,paper,Restructuring a parallel simulation to improve cache behavior in a shared-memory multiprocessor: the value of distributed synchronization,David R. Cheriton; Hendrik A. Goosen; Hugh W. Holbrook; Philip Machanick,,,pads1993.txt
+7,1993,paper,Time Warp simulation in time constrained systems,Kaushik Ghosh; Richard M. Fujimoto; Karsten Schwan,,,pads1993.txt
+8,1994,paper,Parallel proximity detection and the distribution list algorithm,Jeff S. Steinman; Frederick Wieland,,,pads1994.txt
+8,1994,paper,A unified framework for conservative and optimistic distributed simulation,Vikas Jha; Rajive L. Bagrodia,,,pads1994.txt
+8,1994,paper,Investigations in adaptive distributed simulation,Donald O. Hamnes; Anand Tripathi,,,pads1994.txt
+8,1994,paper,"PORTS: a parallel, optimistic, real-time simulator",Kaushik Ghosh; Richard M. Fujimoto; Karsten Schwan,,,pads1994.txt
+8,1994,paper,A distributed memory LAPSE: parallel simulation of message-passing programs,Phillip M. Dickens; Philip Heidelberger; David M. Nicol,,,pads1994.txt
+8,1994,paper,Discrete-event simulation and the event horizon,Jeff S. Steinman,,,pads1994.txt
+8,1994,paper,A generalized carrier-null method for conservative parallel simulation,Kenneth R. Wood; Stephen John Turner,,,pads1994.txt
+8,1994,paper,Cooperative acceleration: robust conservative distributed discrete event simulation,Timothy David Blanchard; Thomas W. Lake; Stephen John Turner,,,pads1994.txt
+8,1994,paper,Stability of event synchronisation in distributed discrete event simulation,Anurag Kumar; Rajeev Shorey,,,pads1994.txt
+8,1994,paper,Parallel independent replicated simulation on a network of workstations,Yi-Bing Lin,,,pads1994.txt
+8,1994,paper,Understanding supercritical speedup,Michial A. Gunter,,,pads1994.txt
+8,1994,paper,Parallel discrete event simulation: a modeling methodological perspective,Ernest H. Page; Richard E. Nance,,,pads1994.txt
+8,1994,paper,Cost of state saving & rollback,John G. Cleary; Fabian Gomes; Brian W. Unger; Zhonge Xiao; Raimar Thudt,,,pads1994.txt
+8,1994,paper,pGVT: an algorithm for accurate GVT estimation,Loy M. D'Souza; Xianzhi Fan; Philip A. Wilsey,,,pads1994.txt
+8,1994,paper,Adaptive checkpointing in Time Warp,Robert Rönngren; Rassul Ayani,,,pads1994.txt
+8,1994,paper,Effect of communication overheads on Time Warp performance: an experimental study,Christopher D. Carothers; Richard M. Fujimoto; Paul England,,,pads1994.txt
+8,1994,paper,The pessimism behind optimistic simulation,George Varghese; Roger D. Chamberlain; William E. Weihl,,,pads1994.txt
+8,1994,paper,Parallel simulation of a high speed LAN,Robert Rönngren; Hassan Rajaei; Adrian Popescu; Michael Liljenstam; Yuri Ismailov; Rassul Ayani,,,pads1994.txt
+8,1994,paper,Evaluating the use of pre-simulation in VLSI circuit partitioning,Roger D. Chamberlain; Cheryl D. Henderson,,,pads1994.txt
+8,1994,paper,An evaluation system for distributed-time VHDL simulation,Alessandra Costa; Alessandro De Gloria; Paolo Faraboschi; Mauro Olivieri,,,pads1994.txt
+8,1994,paper,Maya: a simulation platform for distributed shared memories,Divyakant Agrawal; Manhoi Choy; Hong Va Leong; Ambuj K. Singh,,,pads1994.txt
+8,1994,paper,Improved parallel architectural simulations on shared-memory multiprocessors,Pavlos Konas; Pen-Chung Yew,,,pads1994.txt
+8,1994,paper,Reconfigurable technology: an innovative solution for parallel discrete event simulation support,Christophe Beaumont; Pablo Boronat; Joël Champeau; Jean Marie Filloque; Bernard Pottier,,,pads1994.txt
+8,1994,paper,A static partitioning and mapping algorithm for conservative parallel simulations,Azzedine Boukerche; Carl Tropper,,,pads1994.txt
+8,1994,paper,Cost/performance of a parallel computer simulator,Babak Falsafi; David A. Wood,,,pads1994.txt
+8,1994,paper,Domain decomposition methods for circuit simulation,Uwe Kleis; Olaf Wallat; Utz Wever; Qinghua Zheng,,,pads1994.txt
+8,1994,paper,Efficient massively parallel simulation of dynamic channel assignment schemes for wireless cellular communications,Albert G. Greenberg; Boris D. Lubachevsky; David M. Nicol; Paul E. Wright,,,pads1994.txt
+9,1995,paper,Parallel and distributed simulation of free choice Petri nets,François Baccelli; Nathalie Furmento; Bruno Gaujal,,,pads1995.txt
+9,1995,paper,An algorithm for speculative parallel execution of rendezvous-synchronized simulation,Bruno R. Preiss,,,pads1995.txt
+9,1995,paper,Performance predictions for parallel diagonal-implicitly iterated Runge-Kutta methods,Thomas Rauber; Gudula Rünger,,,pads1995.txt
+9,1995,paper,Memory management techniques for time warp on a distributed memory machine,Bruno R. Preiss; Wayne M. Loucks,,,pads1995.txt
+9,1995,paper,The treatment of state in optimistic systems,David Bruce,,,pads1995.txt
+9,1995,paper,Comparative analysis of periodic state saving techniques in time warp simulators,Josef Fleischmann; Philip A. Wilsey,,,pads1995.txt
+9,1995,paper,On extending parallelism to serial simulators,David M. Nicol; Philip Heidelberger,,,pads1995.txt
+9,1995,paper,SGTNE: semi-global time of the next event algorithm,Azzedine Boukerche; Carl Tropper,,,pads1995.txt
+9,1995,paper,An improved cost function for static partitioning of parallel circuit simulations using a conservative synchronization protocol,Kevin L. Kapp; Thomas C. Hartrum; Tom S. Wailes,,,pads1995.txt
+9,1995,paper,A case study in simulating PCS networks using time warp,Christopher D. Carothers; Richard M. Fujimoto; Yi-Bing Lin,,,pads1995.txt
+9,1995,paper,The ultimate bead counter: efficient massively parallel simulation of ballistic deposition,Boris D. Lubachevsky; Vladimir Privman; Subhas C. Roy,,,pads1995.txt
+9,1995,paper,"Parallel discrete-event simulation (PDES): a case study in design, development, and performance using SPEEDES",Frederick Wieland; Eric L. Blair; Anthony E. Zukas,,,pads1995.txt
+9,1995,paper,Clustered time warp and logic simulation,Hervé Avril; Carl Tropper,,,pads1995.txt
+9,1995,paper,Probabilistic adaptive direct optimism control in time warp,Alois Ferscha,,,pads1995.txt
+9,1995,paper,Super-criticality revisited,Sudhir Srinivasan; Paul F. Reynolds Jr.,,,pads1995.txt
+9,1995,paper,Global virtual time and distributed synchronization,Jeff S. Steinman; Craig A. Lee; Linda F. Wilson; David M. Nicol,,,pads1995.txt
+9,1995,paper,Buffer management in shared-memory time warp systems,Richard M. Fujimoto; Kiran S. Panesar,,,pads1995.txt
+9,1995,paper,Predicting the future: resource requirements and predictive optimism,Bradley L. Noble; Roger D. Chamberlain,,,pads1995.txt
+9,1995,paper,Empirical study of parallel trace-driven LRU cache simulators,David M. Nicol; Eric Carr,,,pads1995.txt
+9,1995,paper,Parallel gate-level circuit simulation on shared memory architectures,Rajive L. Bagrodia; Yuan Chen; Vikas Jha; Nicki Sonpar,,,pads1995.txt
+9,1995,paper,Dynamic load balancing of a multi-cluster simulator on a network of workstations,Rolf Schlagenhaft; Martin K. Ruhwandl; Christian Sporrer; Herbert Bauer,,,pads1995.txt
+9,1995,paper,Partitioning for synchronous parallel simulation,Pavlos Konas; Pen-Chung Yew,,,pads1995.txt
+9,1995,paper,Effectiveness of global event queues in rollback reduction and load balancing,Sushil K. Prasad; Basem Naqib,,,pads1995.txt
+9,1995,paper,"XTracker, a graphical tool for parallel simulations",Steve Bellenot; Li Duty,,,pads1995.txt
+9,1995,paper,Distributed simulation with locality,Timothy David Blanchard; Thomas W. Lake,,,pads1995.txt
+9,1995,paper,Prediction of memory consumption in conservative parallel simulation,Yung-Chang Wong; Shu-Yuen Hwang,,,pads1995.txt
+9,1995,paper,A fast asynchronous GVT algorithm for shared memory multiprocessor architectures,Zhonge Xiao; Fabian Gomes; Brian W. Unger; John G. Cleary,,,pads1995.txt
+10,1996,paper,Experiments in Automated Load Balancing,Linda F. Wilson; David M. Nicol,,,pads1996.txt
+10,1996,paper,Background Execution of Time Warp Programs,Christopher D. Carothers; Richard M. Fujimoto,,,pads1996.txt
+10,1996,paper,The Dynamic Load Balancing of Clustered Time Warp for Logic Simulation,Hervé Avril; Carl Tropper,,,pads1996.txt
+10,1996,paper,Conservative Parallel Simulation of ATM Networks,John G. Cleary; Jya-Jang Tsai,,,pads1996.txt
+10,1996,paper,Massively Parallel Simulations of ATM Systems,Krishnan Kumaran; Boris D. Lubachevsky; Anwar Elwalid,,,pads1996.txt
+10,1996,paper,Parallel Simulation of a High-Speed Wormhole Routing Network,Rajive L. Bagrodia; Yuan Chen; Mario Gerla; Bruce Kwan; Jay Martin; Prasasth Palnati; Simon Walton,,,pads1996.txt
+10,1996,paper,Time Management in the DoD High Level Architecture,Richard M. Fujimoto; Richard M. Weatherly,,,pads1996.txt
+10,1996,paper,Transparent Incremental State Saving in Time Warp Parallel Discrete Event Simulation,Robert Rönngren; Michael Liljenstam; Rassul Ayani; Johan Montagnat,,,pads1996.txt
+10,1996,paper,Automatic Incremental State Saving,Darrin West; Kiran S. Panesar,,,pads1996.txt
+10,1996,paper,Reducing Synchronization Overhead in Parallel Simulation,Ulana Legedza; William E. Weihl,,,pads1996.txt
+10,1996,paper,Concurrency Preserving Rartitioning (CPP) for Parallel Logic Simulation,Hong K. Kim; Jack S. N. Jean,,,pads1996.txt
+10,1996,paper,Hierarchical Strategy of Model Partitioning for VLSI-Design Using an Improved Mixture of Experts Approach,Klaus Hering; Reiner Haupt; Thomas Villmann,,,pads1996.txt
+10,1996,paper,The APOSTLE Simulation Language: Granularity Control and Performance Data,Paul Wonnacott; David Bruce,,,pads1996.txt
+10,1996,paper,Conservative Circuit Simulation on Shared-Memory Multiprocessors,Jörg Keller; Thomas Rauber; Bernd Rederlechner,,,pads1996.txt
+10,1996,paper,Actor Based Parallel VHDL Simulation Using Time Warp,Venkatram Krishnaswamy; Prithviraj Banerjee,,,pads1996.txt
+10,1996,paper,Optimistic Simulation of Parallel Architectures Using Program Executables,Sashikanth Chandrasekaran; Mark D. Hill,,,pads1996.txt
+10,1996,paper,Design of High Level Modelling / High Performance Simulation Environments,Bernard P. Zeigler; Doohwan Kim,,,pads1996.txt
+10,1996,paper,Queueing Models and Stability of Message Flows in Distributed Simulators of Open Queueing Networks,Manish Gupta; Anurag Kumar; Rajeev Shorey,,,pads1996.txt
+10,1996,paper,Discrete-Event Simulation and the Event Horizon Part 2: Event List Management,Jeff S. Steinman,,,pads1996.txt
+10,1996,paper,A Performance Evaluation Methodology for Parallel Simulation Protocols,Vikas Jha; Rajive L. Bagrodia,,,pads1996.txt
+10,1996,paper,Estimating the Cost of Throttled Execution in Time Warp,Samir R. Das,,,pads1996.txt
+10,1996,paper,Parallel Simulation of Billiard Balls Using Shared Variables,Peter A. MacKenzie; Carl Tropper,,,pads1996.txt
+10,1996,paper,Improving Conservative VHDL Simulation Performance by Reduction of Feedback,Joel F. Hurford; Thomas C. Hartrum,,,pads1996.txt
+10,1996,paper,On Extending More Parallelism to Serial Simulators,David M. Nicol; Philip Heidelberger,,,pads1996.txt
+11,1997,paper,A Distributed Numerical/Simulative Algorithm for the Analysis of Large Continuous Time Markov Chains,Peter Buchholz,,,pads1997.txt
+11,1997,paper,Conservative Synchronization in Object-Oriented Parallel Battlefield Discrete Event Simulations,James B. Hiller; Thomas C. Hartrum,,,pads1997.txt
+11,1997,paper,Dynamic Load Balancing Strategies for Conservative Parallel Simulations,Azzedine Boukerche; Sajal K. Das,,,pads1997.txt
+11,1997,paper,Asynchronous Parallel Algorithms for Test Set Partitioned Fault Simulation,Dilip Krishnaswamy; Prithviraj Banerjee; Elizabeth M. Rudnick; Janak H. Patel,,,pads1997.txt
+11,1997,paper,Performance Modeling of the IDES Framework,David M. Nicol; Michael M. Johnson; Ann S. Yoshimura; Michael E. Goldsby,,,pads1997.txt
+11,1997,paper,A Multidimensional Study on the Feasibility of Parallel Switch-Level Circuit Simulation,Yuan Chen; Vikas Jha; Rajive L. Bagrodia,,,pads1997.txt
+11,1997,paper,The Threshold of Event Simultaneity,Frederick Wieland,,,pads1997.txt
+11,1997,paper,Distributed Simulation of Spatially Explicit Ecological Models,Kevin Glass; Marilynn Livingston; John S. Conery,,,pads1997.txt
+11,1997,paper,A New Approach for Partitioning VLSI Circuits on Transistor Level,Norbert Fröhlich; Rolf Schlagenhaft; Josef Fleischmann,,,pads1997.txt
+11,1997,paper,State Saving for Interactive Optimistic Simulation,Steve Franks; Fabian Gomes; Brian W. Unger; John G. Cleary,,,pads1997.txt
+11,1997,paper,SQTW: A Mechanism for State-Dependent Parallel Simulation. Description and Experimental Study,Alessandro Fabbri; Lorenzo Donatiello,,,pads1997.txt
+11,1997,paper,Optimistic Distributed Simulation Based on Transitive Dependency Tracking,Om P. Damani; Yi-Min Wang; Vijay K. Garg,,,pads1997.txt
+11,1997,paper,Timestamp Representations for Virtual Sequences,John G. Cleary; J. A. David McWha; Murray Pearson,,,pads1997.txt
+11,1997,paper,Adaptive Flow Control in Time Warp,Kiran S. Panesar; Richard M. Fujimoto,,,pads1997.txt
+11,1997,paper,Speculative Parallel Simulation with an Adaptive Throttle Scheme,Seng Chuan Tay; Yong Meng Teo; Siew Theng Kong,,,pads1997.txt
+11,1997,paper,Breadth-First Rollback in Spatially Explicit Simulations,Ewa Deelman; Boleslaw K. Szymanski,,,pads1997.txt
+11,1997,paper,Using Agents for Simulating and Implementing Petri Nets,Tom Holvoet; Pierre Verbaeten,,,pads1997.txt
+11,1997,paper,Tolerant Synchronization for Distributed Simulations of Interconnected Computer Networks,Peter Martini; Markus Rümekasten; Jens Tölle,,,pads1997.txt
+11,1997,paper,Performance of a Conservative Simulator of ATM Networks,John G. Cleary; Jya-Jang Tsai,,,pads1997.txt
+11,1997,paper,Hierarchical Modeling and Distributed Simulation with HIT,A. M. Warda; M. Sczittnick,,,pads1997.txt
+11,1997,paper,MRE: A Flexible Approach to Multi-Resolution Modeling,Anand Natrajan; Paul F. Reynolds Jr.; Sudhir Srinivasan,,,pads1997.txt
+11,1997,paper,Billiards and Related Systems on the Bulk-Synchronous Parallel Model,Mauricio Marín,,,pads1997.txt
+11,1997,paper,A Workstation-Based Parallel Direct-Execution Simulator,Phillip M. Dickens,,,pads1997.txt
+11,1997,paper,Dag Consistent Parallel Simulation: A Predictable and Robust Conservative Algorithm,Wentong Cai; Emmanuelle Letertre; Stephen John Turner,,,pads1997.txt
+11,1997,paper,Stack-Free Process-Oriented Simulation,Chris J. M. Booth; Donald I. Bruce,,,pads1997.txt
+11,1997,paper,The Dark Side of Risk (what your mother never told you about Time Warp),David M. Nicol; X. Liu,,,pads1997.txt
+12,1998,session,Optimism,Brian W. Unger,,,pads1998.txt
+12,1998,keynote,Optimism on a Global Scale,David R. Jefferson,Optimism,,pads1998.txt
+12,1998,session,Concurrency Analysis and Conservative Methods,Richard M. Fujimoto,,,pads1998.txt
+12,1998,paper,"Scalability, Locality, Partitioning and Synchronization PDES",David M. Nicol,Concurrency Analysis and Conservative Methods,,pads1998.txt
+12,1998,paper,Generalizing Lookahead - Behavioral Prediction in Distributed Simulation,Jörn W. Janneck,Concurrency Analysis and Conservative Methods,,pads1998.txt
+12,1998,paper,A Nonblocking Algorithm for the Distributed Simulation of FCFS Queueing Networks with Irreducible Markovian Routing,Manish Gupta; Anurag Kumar,Concurrency Analysis and Conservative Methods,,pads1998.txt
+12,1998,session,Optimistic Methods I,Stephen John Turner,,,pads1998.txt
+12,1998,paper,Performance Analysis of Time Warp Simulation with Cascading Rollbacks,Seng Chuan Tay; Yong Meng Teo; Rassul Ayani,Optimistic Methods I,,pads1998.txt
+12,1998,paper,Fault-Tolerant Distributed Simulation,Om P. Damani; Vijay K. Garg,Optimistic Methods I,,pads1998.txt
+12,1998,paper,Dynamic Load Balancing in Parallel Discrete Event Simulation for Spatially Explicit Problems,Ewa Deelman; Boleslaw K. Szymanski,Optimistic Methods I,,pads1998.txt
+12,1998,session,Optimistic Methods II,Sudhir Srinivasan,,,pads1998.txt
+12,1998,paper,A Probabilistic Event Scheduling Policy for Optimistic Parallel Discrete Event Simulation,Tapas K. Som; Robert G. Sargent,Optimistic Methods II,,pads1998.txt
+12,1998,paper,Optimizing Communication in Time-Warp Simulators,Malolan Chetlur; Nael B. Abu-Ghazaleh; Radharamanan Radhakrishnan; Philip A. Wilsey,Optimistic Methods II,,pads1998.txt
+12,1998,paper,Event History Based Sparse State Saving in Time Warp,Francesco Quaglia,Optimistic Methods II,,pads1998.txt
+12,1998,session,Pseudorandom Number Generation,Alois Ferscha,,,pads1998.txt
+12,1998,keynote,Don't Trust Parallel Monte Carlo!,Peter Hellekalek,Pseudorandom Number Generation,,pads1998.txt
+12,1998,paper,Linear and Inversive Pseudorandom Numbers for Parallel and Distributed Simulation,Karl Entacher; Andreas Uhl; Stefan Wegenkittl,Pseudorandom Number Generation,,pads1998.txt
+12,1998,session,Run-Time Support,David Bruce,,,pads1998.txt
+12,1998,paper,Dynamic Virtual Logical Processes,Maria Hybinette; Richard M. Fujimoto,Run-Time Support,,pads1998.txt
+12,1998,paper,Synchronized Data Distribution Management in Distributed Simulations,Ivan Tacic; Richard M. Fujimoto,Run-Time Support,,pads1998.txt
+12,1998,paper,Implementation of Reductions in Support of PDES on a Network of Workstations,Sudhir Srinivasan; Margaret J. Lyell; Paul F. Reynolds Jr.; Jeff Wehrwein,Run-Time Support,,pads1998.txt
+12,1998,session,Applications,Philip A. Wilsey,,,pads1998.txt
+12,1998,paper,A Methodology for Automating the Parallelization of Manufacturing Simulations,Stephen John Turner; Wentong Cai; Chu-Cheow Lim; Yoke-Hean Low; Wen-Jing Hsu; Shell-Ying Huang,Applications,,pads1998.txt
+12,1998,paper,Shared Memory Implementation of a Parallel Switch-Level Circuit Simulator,Yuan Chen; Rajive L. Bagrodia,Applications,,pads1998.txt
+12,1998,paper,Conservative Simulation of Load-Balanced Routing in a Large ATM Network model,Cong Duc Pham; H. Brunst; Serge Fdida,Applications,,pads1998.txt
+12,1998,session,Work in Progress,David M. Nicol,,,pads1998.txt
+12,1998,session,Simulating Wireless Systems,Robert Rönngren,,,pads1998.txt
+12,1998,paper,GloMoSim: A Library for Parallel Simulation of Large-Scale Wireless Networks,Xiang Zeng; Rajive L. Bagrodia; Mario Gerla,Simulating Wireless Systems,,pads1998.txt
+12,1998,paper,"WiPPET, a Virtual Testbed for Parallel Simulations of Wireless Networks",Jignesh S. Panchal; Owen Kelly; Jie Lai; Narayan B. Mandayam; Andrew T. Ogielski; Roy D. Yates,Simulating Wireless Systems,,pads1998.txt
+12,1998,paper,Rapid Simulation of Wireless Systems,L. Felipe Perrone; David M. Nicol,Simulating Wireless Systems,,pads1998.txt
+12,1998,session,Simulating Communication Systems,Rajive L. Bagrodia,,,pads1998.txt
+12,1998,paper,Nops: A Conservative Parallel Simulation Engine for TeD,Anna L. Poplawski; David M. Nicol,Simulating Communication Systems,,pads1998.txt
+12,1998,paper,Applying a Modified Chandy-Misra Algorithm to the Distributed Simulation of a Cellular Network,Jari Porras; Jouni Ikonen; Jarmo Harju,Simulating Communication Systems,,pads1998.txt
+13,1999,paper,Path Lookahead: A Data Flow view of PDES Models,Richard A. Meyer; Rajive L. Bagrodia,,,pads1999.txt
+13,1999,paper,Scheduling Critical Channels in Conservative Parallel Discrete Event Simulation,Zhonge Xiao; Brian W. Unger; Rob Simmonds; John G. Cleary,,,pads1999.txt
+13,1999,paper,Case Study: Parallelizing a Sequential Simulation Model,Lokesh Bajaj; Rajive L. Bagrodia; Richard A. Meyer,,,pads1999.txt
+13,1999,paper,On Event Ordering in Parallel Discrete Event Simulation,Robert Rönngren; Michael Liljenstam,,,pads1999.txt
+13,1999,paper,Exploiting Temporal Uncertainty in Parallel and Distributed Simulations,Richard M. Fujimoto,,,pads1999.txt
+13,1999,paper,GVT and Scheduling in Space Time Memory Based Techniques,Alessandro Fabbri,,,pads1999.txt
+13,1999,paper,The High Level Architecture and Beyond: Technology Challenges,Judith S. Dahmann,,,pads1999.txt
+13,1999,paper,Experience in Retrofiting a Large Sequential Ada Simulator to Two Versions of Time Warp,Ray Smith; Randal Andress; George M. Parsons,,,pads1999.txt
+13,1999,paper,An Auto-Adaptive Dead Reckoning Algorithm for Distributed Interactive Simulation,Wentong Cai; Francis B. S. Lee; L. Chen,,,pads1999.txt
+13,1999,paper,Shock Resistant Time Warp,Alois Ferscha; James Johnson,,,pads1999.txt
+13,1999,paper,On Learning Algorithms and Balancing Loads in Time Warp,Myongsu Choe; Carl Tropper,,,pads1999.txt
+13,1999,paper,Combining Periodic and Probabilistic Checkpointing in Optimistic Simulation,Francesco Quaglia,,,pads1999.txt
+13,1999,paper,Fast-Software-Checkpointing in Optimistic Simulation: Embedding State Saving into the Event Routine Instructions,Francesco Quaglia,,,pads1999.txt
+13,1999,paper,Efficient Optimistic Parallel Simulations Using Reverse Computation,Christopher D. Carothers; Kalyan S. Perumalla; Richard M. Fujimoto,,,pads1999.txt
+13,1999,paper,Optimism: Not Just for Event Execution Anymore,Christopher H. Young; Radharamanan Radhakrishnan; Philip A. Wilsey,,,pads1999.txt
+13,1999,paper,Performance Prediction Tools for Parallel Discrete-Event Simulation,Chu-Cheow Lim; Yoke-Hean Low; Boon-Ping Gan; Sanjay Jain; Wentong Cai; Wen-Jing Hsu; Shell-Ying Huang,,,pads1999.txt
+13,1999,paper,Performance Prediction of a Parallel Simulator,Jason Liu; David M. Nicol; Brian J. Premore; Anna L. Poplawski,,,pads1999.txt
+13,1999,paper,Exploiting Model Independence for Parallel PCS Network Simulation,Azzedine Boukerche; Sajal K. Das; Alessandro Fabbri; Oktay Yildiz,,,pads1999.txt
+13,1999,paper,Time Warp Simulation on Clumps,Girindra D. Sharma; Radharamanan Radhakrishnan; Umesh Kumar V. Rajasekaran; Nael B. Abu-Ghazaleh; Philip A. Wilsey,,,pads1999.txt
+13,1999,paper,Active Virtual Network Management Protocol,Stephen F. Bush,,,pads1999.txt
+13,1999,session,Keynote,,,,pads1999.txt
+13,1999,keynote,"Beyond Speedup: PADS, the HLA and Web-based Simulation",Ernest H. Page,Keynote,,pads1999.txt
+14,2000,session,Tutorial,,,,pads2000.txt
+14,2000,talk,Tutorial: Parallel and Distributed Simulation Systems: From Chandy/Misra to the High Level Architecture and Beyond,Richard M. Fujimoto,Tutorial,,pads2000.txt
+14,2000,session,Challenges for future research,,,,pads2000.txt
+14,2000,keynote,"Advanced distributed simulation: what we learned, where to go next (keynote speech)",Wendell H. Lunceford,Challenges for future research,,pads2000.txt
+14,2000,session,Parallel simulation for continuous and real-time applications,,,,pads2000.txt
+14,2000,paper,Parallel mixed-technology simulation,Peter Frey; Radharamanan Radhakrishnan,Parallel simulation for continuous and real-time applications,,pads2000.txt
+14,2000,paper,Applying parallel discrete event simulation to network emulation,Rob Simmonds; Russell J. Bradford; Brian W. Unger,Parallel simulation for continuous and real-time applications,,pads2000.txt
+14,2000,paper,Repeatability in real-time distributed simulation executions,Thom McLean; Richard M. Fujimoto,Parallel simulation for continuous and real-time applications,,pads2000.txt
+14,2000,session,Optimistic system performance,,,,pads2000.txt
+14,2000,paper,"Analytic performance model for speculative, synchronous, discrete-event simulation",Bradley L. Noble; Roger D. Chamberlain,Optimistic system performance,,pads2000.txt
+14,2000,paper,Slow memory: the rising cost of optimism,Richard A. Meyer; Jay Martin; Rajive L. Bagrodia,Optimistic system performance,,pads2000.txt
+14,2000,paper,"ROSS: a high-performance, low memory, modular time warp system",Christopher D. Carothers; David W. Bauer; Shawn Pearce,Optimistic system performance,,pads2000.txt
+14,2000,session,Interoperability issues,,,,pads2000.txt
+14,2000,paper,An approach for federating parallel simulators,Steve L. Ferenci; Kalyan S. Perumalla; Richard M. Fujimoto,Interoperability issues,,pads2000.txt
+14,2000,paper,Safe timestamps and large-scale modeling,David M. Nicol; Jason Liu; James H. Cowie,Interoperability issues,,pads2000.txt
+14,2000,session,Making parallel simulation a success,,,,pads2000.txt
+14,2000,keynote,Strategies for success in parallel simulation applications (keynote speech),Frederick Wieland,Making parallel simulation a success,,pads2000.txt
+14,2000,session,Applications,,,,pads2000.txt
+14,2000,paper,Efficient distributed simulation of a communication switch with bursty sources and losses,Andrew Stephen McGough; Isi Mitrani,Applications,,pads2000.txt
+14,2000,paper,Optimizing cell-size in grid-based DDM,Rassul Ayani; Farshad Moradi; Gary S. H. Tan,Applications,,pads2000.txt
+14,2000,paper,"Distributed, parallel simulation of multiple, deliberative agents",Adelinde M. Uhrmacher; K. Gugler,Applications,,pads2000.txt
+14,2000,session,Miscellaneous,,,,pads2000.txt
+14,2000,paper,Parallelizing a sequential logic simulator using an optimistic framework based on a global parallel heap event queue: an experience and performance report,Sushil K. Prasad; Nikhil Junankar,Miscellaneous,,pads2000.txt
+14,2000,paper,Network aware time management and event distribution,George F. Riley; Richard M. Fujimoto; Mostafa H. Ammar,Miscellaneous,,pads2000.txt
+14,2000,session,Load balancing,,,,pads2000.txt
+14,2000,paper,Locality-preserving load-balancing mechanisms for synchronous simulations on shared-memory multiprocessors,Voon-Yee Vee; Wen-Jing Hsu,Load balancing,,pads2000.txt
+14,2000,paper,Load balancing for conservative simulation on shared memory multiprocessor systems,Boon-Ping Gan; Yoke-Hean Low; Sanjay Jain; Stephen John Turner; Wentong Cai; Wen-Jing Hsu; Shell-Ying Huang,Load balancing,,pads2000.txt
+14,2000,paper,Model structure and load balancing in optimistic parallel discrete event simulation,Tapas K. Som; Robert G. Sargent,Load balancing,,pads2000.txt
+14,2000,session,Scheduling,,,,pads2000.txt
+14,2000,paper,Pre-sampling as an approach for exploiting temporal uncertainty,Margaret Loper; Richard M. Fujimoto,Scheduling,,pads2000.txt
+14,2000,paper,An empirical study of conservative scheduling,Ha Yoon Song; Richard A. Meyer; Rajive L. Bagrodia,Scheduling,,pads2000.txt
+14,2000,paper,Grain sensitive event scheduling in time warp parallel discrete event simulation,Francesco Quaglia; Vittorio Cortellessa,Scheduling,,pads2000.txt
+15,2001,session,Keynote Address,,,,pads2001.txt
+15,2001,keynote,Keynote Address,Sri Kumar,Keynote Address,,pads2001.txt
+15,2001,session,Conservative Simulation,,,,pads2001.txt
+15,2001,paper,Improving lookahead in parallel discrete event simulations of large-scale applications using compiler analysis,Ewa Deelman; Rajive L. Bagrodia; Rizos Sakellariou; Vikram S. Adve,Conservative Simulation,,pads2001.txt
+15,2001,paper,Looking ahead of real time in Hybrid component networks,Kaixin Xu; Mineo Takai; Jay Martin; Rajive L. Bagrodia,Conservative Simulation,,pads2001.txt
+15,2001,paper,Lock-free scheduling of logical processes in parallel simulation,Jason Liu; David M. Nicol; King Tan,Conservative Simulation,,pads2001.txt
+15,2001,session,Optimistic Simulation I,,,,pads2001.txt
+15,2001,paper,The dependence list in time warp,Jing Lei Zhang; Carl Tropper,Optimistic Simulation I,,pads2001.txt
+15,2001,paper,Learning not to share,Jason Liu; David M. Nicol,Optimistic Simulation I,,pads2001.txt
+15,2001,paper,Semi-asynchronous checkpointing for optimistic simulation on a Myrinet based NOW,Francesco Quaglia; Andrea Santoro,Optimistic Simulation I,,pads2001.txt
+15,2001,session,HLA,,,,pads2001.txt
+15,2001,paper,Hierarchical federations: an architecture for information hiding,Wentong Cai; Stephen John Turner; Boon-Ping Gan,HLA,,pads2001.txt
+15,2001,paper,An agent-based DDM for high level architecture,Gary S. H. Tan; Liang Xu; Farshad Moradi; Simon J. E. Taylor,HLA,,pads2001.txt
+15,2001,paper,A causality based time management mechanism for federated simulation,Bu-Sung Lee; Wentong Cai; Junlan Zhou,HLA,,pads2001.txt
+15,2001,paper,The resource sharing system: dynamic federate mapping for HLA-based distributed simulation,Johannes Lüthi; Steffen Großmann,HLA,,pads2001.txt
+15,2001,session,Applications,,,,pads2001.txt
+15,2001,paper,A parallel object-oriented manufacturing simulation language,Ye Zhang; Wentong Cai; Stephen John Turner,Applications,,pads2001.txt
+15,2001,paper,Practical parallel simulation applied to aviation modeling,Frederick Wieland,Applications,,pads2001.txt
+15,2001,paper,Using quad trees for parallelizing conflict detection in a sequential simulation,Frederick Wieland; David Carnes; Gregory Schultz,Applications,,pads2001.txt
+15,2001,session,Optimistic Simulation II,,,,pads2001.txt
+15,2001,paper,Virtual time synchronization over unreliable network transport,Kalyan S. Perumalla; Richard M. Fujimoto,Optimistic Simulation II,,pads2001.txt
+15,2001,paper,Consistent modeling of distributed mutual exclusion protocol using optimistic simulation,Yoke-Hean Low; David M. Nicol,Optimistic Simulation II,,pads2001.txt
+15,2001,paper,Spatio-temporal correlations and rollback distributions in optimistic simulations,Benno J. Overeinder; Arjen Schoneveld; Peter M. A. Sloot,Optimistic Simulation II,,pads2001.txt
+15,2001,session,Optimistic Simulation III,,,,pads2001.txt
+15,2001,paper,A scaled version of the elastic time algorithm,Francesco Quaglia,Optimistic Simulation III,,pads2001.txt
+15,2001,paper,Causality representation and cancellation mechanism in time warp simulations,Malolan Chetlur; Philip A. Wilsey,Optimistic Simulation III,,pads2001.txt
+15,2001,paper,Optimistic simulation of parallel message-passing applications,Thomas Phan; Rajive L. Bagrodia,Optimistic Simulation III,,pads2001.txt
+15,2001,session,Optimizing Parallel Simulation,,,,pads2001.txt
+15,2001,paper,Synchronous relaxation for parallel Ising spin simulations,Boris D. Lubachevsky; Alan Weiss,Optimizing Parallel Simulation,,pads2001.txt
+15,2001,paper,Speedup of a sparse system simulation,James J. Nutaro; Hessam S. Sarjoughian,Optimizing Parallel Simulation,,pads2001.txt
+15,2001,paper,A probabilistic performance model for conservative simulation protocol,Ha Yoon Song,Optimizing Parallel Simulation,,pads2001.txt
+16,2002,session,Tutorial,,,,pads2002.txt
+16,2002,talk,Tutorial on PADS,David M. Nicol,Tutorial,,pads2002.txt
+16,2002,session,Keynote,,,,pads2002.txt
+16,2002,keynote,Opening keynote,David M. Nicol,Keynote,,pads2002.txt
+16,2002,session,Conservative Simulation,,,,pads2002.txt
+16,2002,paper,Conservative simulation using distributed-shared memory,Yong Meng Teo; Y. K. Ng; Bhakti S. S. Onggo,Conservative Simulation,,pads2002.txt
+16,2002,paper,The lookahead in a user-transparent conservative parallel simulator,Viliam Solcany; Jirí Safarík,Conservative Simulation,,pads2002.txt
+16,2002,paper,Addressing blocking and scalability in critical channel traversing,Rob Simmonds; Cameron Kiddle; Brian W. Unger,Conservative Simulation,,pads2002.txt
+16,2002,session,Optimistic Simulation I,,,,pads2002.txt
+16,2002,paper,XSim: real-time analytic parallel simulations,Christopher D. Carothers,Optimistic Simulation I,,pads2002.txt
+16,2002,paper,Pal: a new fossil collector for time warp,Voon-Yee Vee; Wen-Jing Hsu,Optimistic Simulation I,,pads2002.txt
+16,2002,paper,Early cancellation: an active NIC optimization for time-warp,Ranjit Noronha; Nael B. Abu-Ghazaleh,Optimistic Simulation I,,pads2002.txt
+16,2002,session,Virtual Environments and HLA,,,,pads2002.txt
+16,2002,paper,Critical causality in distributed virtual environments,Suiping Zhou; Wentong Cai; Stephen John Turner; Francis B. S. Lee,Virtual Environments and HLA,,pads2002.txt
+16,2002,paper,A scalable architecture for supporting interactive games on the internet,Wentong Cai; Percival Xavier; Stephen John Turner; Bu-Sung Lee,Virtual Environments and HLA,,pads2002.txt
+16,2002,paper,Evaluation of a sort-based matching algorithm for DDM,Jun Yu; Come Raczy; Gary S. H. Tan,Virtual Environments and HLA,,pads2002.txt
+16,2002,session,Network Simulation,,,,pads2002.txt
+16,2002,paper,Lookahead revisited in wireless network simulations,Jason Liu; David M. Nicol,Network Simulation,,pads2002.txt
+16,2002,paper,Genesis: a system for large-scale parallel network simulation,Boleslaw K. Szymanski; Adnan Saifee; Anand Sastry; Yu Liu; Kiran Madnani,Network Simulation,,pads2002.txt
+16,2002,paper,Experiences applying parallel and interoperable network simulation techniques in on-line simulations of military networks,Kalyan S. Perumalla; Richard M. Fujimoto; Thom McLean; George F. Riley,Network Simulation,,pads2002.txt
+16,2002,session,Miscellaneous I,,,,pads2002.txt
+16,2002,paper,Updateable simulation of communication networks,Steve L. Ferenci; Richard M. Fujimoto; Mostafa H. Ammar; Kalyan S. Perumalla; George F. Riley,Miscellaneous I,,pads2002.txt
+16,2002,paper,Analysis of composite synchronization,David M. Nicol,Miscellaneous I,,pads2002.txt
+16,2002,paper,Stone axes and warhammers: a decade of distributed simulation in aviation research,Frank M. Sogandares,Miscellaneous I,,pads2002.txt
+16,2002,session,Panel Discussion,,,,pads2002.txt
+16,2002,panel,Panel discussion,Ernest H. Page (moderator); Wendell H. Lunceford (moderator),Panel Discussion,,pads2002.txt
+16,2002,session,Optimistic Simulation II,,,,pads2002.txt
+16,2002,paper,Software control systems for parallel simulation,Radharamanan Radhakrishnan; Philip A. Wilsey,Optimistic Simulation II,,pads2002.txt
+16,2002,paper,Conditional checkpoint abort: an alternative semantic for re-synchronization in CCL,Francesco Quaglia; Andrea Santoro; Bruno Ciciani,Optimistic Simulation II,,pads2002.txt
+16,2002,session,Miscellaneous II,,,,pads2002.txt
+16,2002,paper,Lookback: a new way of exploiting parallelism in discrete event simulation,Gilbert Chen; Boleslaw K. Szymanski,Miscellaneous II,,pads2002.txt
+16,2002,paper,Experiment scheduling in faster-than-real-time simulation,Dimosthenis Anagnostopoulos,Miscellaneous II,,pads2002.txt
+17,2003,paper,Four Types of Lookback,Gilbert Chen; Boleslaw K. Szymanski,,,pads2003.txt
+17,2003,paper,The SPEEDES Persistence Framework and the Standard Simulation Architecture,Jeff S. Steinman; Jennifer W. Wong,,,pads2003.txt
+17,2003,paper,CCL v3.0: Multiprogrammed Semi-Asynchronous Checkpoints,Francesco Quaglia; Andrea Santoro,,,pads2003.txt
+17,2003,paper,Performance Experiments with the High Level Architecture and the Total Airport and Airspace Model (TAAM),David J. Bodoh; Frederick Wieland,,,pads2003.txt
+17,2003,paper,HLA-based Adaptive Distributed Simulation of Wireless Mobile Systems,Luciano Bononi; Gabriele D'Angelo; Lorenzo Donatiello,,,pads2003.txt
+17,2003,paper,Implementation of Federation Management Services over Federation Community Networks,Wentong Cai; Guangya Li; Stephen John Turner; Bu-Sung Lee; Li Liu,,,pads2003.txt
+17,2003,paper,Parallel Network Simulation under Distributed Genesis,Boleslaw K. Szymanski; Yu Liu; Rashim Gupta,,,pads2003.txt
+17,2003,paper,Enabling Large-Scale Multicast Simulation by Reducing Memory Requirements,Donghua Xu; George F. Riley; Mostafa H. Ammar; Richard M. Fujimoto,,,pads2003.txt
+17,2003,paper,An Implementation of the SSF Scalable Simulation Framework on the Cray MTA,Robert R. Henry; Simon Kahan; Jason Liu; David M. Nicol,,,pads2003.txt
+17,2003,paper,Predictable Time Management for Real-Time Distributed Simulation,Thom McLean; Richard M. Fujimoto,,,pads2003.txt
+17,2003,paper,Scalable RTI-Based Parallel Simulation of Networks,Kalyan S. Perumalla; Alfred Park; Richard M. Fujimoto; George F. Riley,,,pads2003.txt
+17,2003,paper,Time-Parallel Trace-Driven Simulation of CSMA/CD,Hao Wu; Richard M. Fujimoto; Mostafa H. Ammar,,,pads2003.txt
+17,2003,paper,Reducing the Size of Routing Tables for Large-scale Network Simulation,Akihito Hiromori; Hirozumi Yamaguchi; Keiichi Yasumoto; Teruo Higashino; Kenichi Taniguchi,,,pads2003.txt
+17,2003,paper,Utility Analysis of Parallel Simulation,David M. Nicol,,,pads2003.txt
+17,2003,paper,A Macroscopic Behavior Model for Self-Timed Pipeline Systems,Shuji Sannomiya; Yoichi Omori; Makoto Iwata,,,pads2003.txt
+17,2003,paper,Hybrid Packet/Fluid Flow Network Simulation,Cameron Kiddle; Rob Simmonds; Carey L. Williamson; Brian W. Unger,,,pads2003.txt
+17,2003,paper,Large-Scale TCP Models Using Optimistic Parallel Simulation,Garrett R. Yaun; Christopher D. Carothers; Shivkumar Kalyanaraman,,,pads2003.txt
+17,2003,paper,Maya: a Multi-Paradigm Network Modeling Framework,Junlan Zhou; Zhengrong Ji; Mineo Takai; Rajive L. Bagrodia,,,pads2003.txt
+17,2003,paper,DVS: An Object-Oriented Framework for Distributed Verilog Simulation,Lijun Li; Hai Huang; Carl Tropper,,,pads2003.txt
+17,2003,poster,Power-aware State Dissemination in Mobile Distributed Virtual Environments,Weidong Shi; Kalyan S. Perumalla; Richard M. Fujimoto,,,pads2003.txt
+18,2004,paper,Simulation Validation Using Direct Execution of Wireless Ad-Hoc Routing Protocols,Jason Liu; Yougu Yuan; David M. Nicol; Robert S. Gray; Calvin C. Newport; David Kotz; L. Felipe Perrone,,,pads2004.txt
+18,2004,paper,Performance of a Mixed Shared/Distributed Memory Parallel Network Simulator,Cameron Kiddle; Rob Simmonds; Brian W. Unger,,,pads2004.txt
+18,2004,paper,Detailed OFDM Modeling in Network Simulation of Mobile Ad Hoc Networks,Gavin Yeung; Mineo Takai; Rajive L. Bagrodia; Alireza Mehrnia; Babak Daneshrad,,,pads2004.txt
+18,2004,paper,Event Reconstruction in Time Warp,Lijun Li; Carl Tropper,,,pads2004.txt
+18,2004,paper,Just-In-Time Cloning,Maria Hybinette,,,pads2004.txt
+18,2004,paper,"High-Speed, Scalable, Real-Time Simulation Using DSP Arrays",Roy E. Crosbie; John J. Zenor; Richard Bednar; Dale Word; Narain G. Hingorani; Terry Ericsen,,,pads2004.txt
+18,2004,paper,Towards Grid-Aware Time Warp,Kamil Iskra; G. Dick van Albada; Peter M. A. Sloot,,,pads2004.txt
+18,2004,paper,Time Warp - Connection Oriented,Nasser Kalantery,,,pads2004.txt
+18,2004,paper,Batch Based Cancellation: A Rollback Optimal Cancellation Scheme in Time Warp Simulations,Yi Zeng; Wentong Cai; Stephen John Turner,,,pads2004.txt
+18,2004,paper,Formalization and Strictness of Simulation Event Orderings,Yong Meng Teo; Bhakti S. S. Onggo,,,pads2004.txt
+18,2004,paper,The Effect of Detail on Ethernet Simulation,Alefiya Hussain; Aman Kapoor; John S. Heidemann,,,pads2004.txt
+18,2004,paper,A Utility Model for Timely State Update in Distributed Wargame Simulations,Suiping Zhou; Stephen John Turner; Wentong Cai; Hanfeng Zhao; Xiaolin Pang,,,pads2004.txt
+18,2004,paper,A Component-Based Simulation Layer for JAMES,Jan Himmelspach; Adelinde M. Uhrmacher,,,pads2004.txt
+18,2004,paper,Optimistic Synchronization in HLA Based Distributed Simulation,Xiaoguang Wang; Stephen John Turner; Yoke-Hean Low; Boon-Ping Gan,,,pads2004.txt
+18,2004,paper,Hybrid Performability Analysis of Logistic Networks,Falko Bause; Peter Buchholz; Markus Fischer; Peter Kemper,,,pads2004.txt
+18,2004,paper,Component-Based Distributed Simulations. The Way Forward?,Alexander Verbraeck,,,pads2004.txt
+18,2004,paper,Conservative Synchronization of Large-Scale Network Simulations,Alfred Park; Richard M. Fujimoto; Kalyan S. Perumalla,,,pads2004.txt
+18,2004,paper,Optimizing Parallel Execution of Detailed Wireless Network Simulation,Zhengrong Ji; Junlan Zhou; Mineo Takai; Jay Martin; Rajive L. Bagrodia,,,pads2004.txt
+18,2004,paper,Space-Parallel Network Simulations Using Ghosts,George F. Riley; Talal M. Jaafar; Richard M. Fujimoto; Mostafa H. Ammar,,,pads2004.txt
+18,2004,paper,Space Uncertain Simulation Events: Some Concepts and an Application to Optimistic Synchronization,Francesco Quaglia; Roberto Beraldi,,,pads2004.txt
+18,2004,paper,Exploiting Symmetry for Partitioning Models in Parallel Discrete Event Simulation,Jan Lemeire; Bart Smets; Philippe Cara; Erik F. Dirkx,,,pads2004.txt
+18,2004,paper,Time-Parallel Simulation with Approximative State Matching,Tobias Kiesling; Siegfried Pohl,,,pads2004.txt
+18,2004,session,Keynote,,,,pads2004.txt
+18,2004,keynote,Virtual space,Alois Ferscha,Keynote,,pads2004.txt
+19,2005,paper,Towards Time-Parallel Road Traffic Simulation,Tobias Kiesling; Johannes Lüthi,,,pads2005.txt
+19,2005,paper,Parallel Event-Driven Neural Network Simulations Using the Hodgkin-Huxley Neuron Model,Collin J. Lobb; Zenas C. Chao; Richard M. Fujimoto; Steve M. Potter,,,pads2005.txt
+19,2005,paper,Optimistic Parallel Discrete Event Simulations of Physical Systems Using Reverse Computation,Yarong Tang; Kalyan S. Perumalla; Richard M. Fujimoto; Homa Karimabadi; Jonathan Driscoll; Yuri A. Omelchenko,,,pads2005.txt
+19,2005,paper,Seven-O'Clock: A New Distributed GVT Algorithm Using Network Atomic Operations,David W. Bauer; Garrett R. Yaun; Christopher D. Carothers; Murat Yuksel; Shivkumar Kalyanaraman,,,pads2005.txt
+19,2005,paper,Optimistic Protocol Analysis in a Performance Analyzer and Prediction Tool,Peihan Teo; Stephen John Turner; Zoltan Juhasz,,,pads2005.txt
+19,2005,paper,µsik - A Micro-Kernel for Parallel/Distributed Simulation Systems,Kalyan S. Perumalla,,,pads2005.txt
+19,2005,paper,Distributed Worm Simulation with a Realistic Internet Model,Songjie Wei; Jelena Mirkovic; D. Martin Swany,,,pads2005.txt
+19,2005,paper,Mobile Contagion: Simulation of Infection and Defense,Everett Anderson; Kevin Eustice; Shane Markstrum; Mark H. Hansen; Peter L. Reiher,,,pads2005.txt
+19,2005,paper,Comparative Study between Analytical Models and Packet-Level Worm Simulations,Monirul Islam Sharif; George F. Riley; Wenke Lee,,,pads2005.txt
+19,2005,paper,Performance Benchmark of a Parallel and Distributed Network Simulator,Samson Lee; John Leaney; Tim O'Neill; Mark Hunter,,,pads2005.txt
+19,2005,paper,Performance Prediction Using Simulation of Large-Scale Interconnection Networks in POSE,Terry Wilmarth; Gengbin Zheng; Eric J. Bohm; Yogesh Mehta; Nilesh Choudhury; Praveen Jagadishprasad; Laxmikant V. Kalé,,,pads2005.txt
+19,2005,paper,RINSE: The Real-Time Immersive Network Simulation Environment for Network Security Exercises,Michael Liljenstam; Jason Liu; David M. Nicol; Yougu Yuan; Guanhua Yan; Chris Grier,,,pads2005.txt
+19,2005,paper,Efficient Simulation of Wireless Networks Using Lazy MAC State Update,Young J. Lee; George F. Riley,,,pads2005.txt
+19,2005,paper,Simulation of Network Traffic at Coarse Timescales,David M. Nicol; Guanhua Yan,,,pads2005.txt
+19,2005,paper,Simulating Realistic Packet Routing without Routing Protocols,George F. Riley; Dheeraj Reddy,,,pads2005.txt
+19,2005,paper,The WarpIV Simulation Kernel,Jeff S. Steinman,,,pads2005.txt
+19,2005,paper,Transparent State Management for Optimistic Synchronization in the High Level Architecture,Andrea Santoro; Francesco Quaglia,,,pads2005.txt
+19,2005,paper,"XTW, A Parallel and Distributed Logic Simulator",Qing Xu; Carl Tropper,,,pads2005.txt
+19,2005,paper,A Preliminary Simulation of the Effect of Scanning Worm Activity on Multicast,Ihab Hamadeh; Jason Hart; George Kesidis; Venkat Pothamsetty,,,pads2005.txt
+19,2005,paper,"Routing Worm: A Fast, Selective Attack Worm Based on IP Address Information",Cliff Changchun Zou; Donald F. Towsley; Weibo Gong; Songlin Cai,,,pads2005.txt
+19,2005,paper,Requirements on Worm Mitigation Technologies in MANETS,Robert G. Cole; Nam Phamdo; Moheeb Abu Rajab; Andreas Terzis,,,pads2005.txt
+19,2005,paper,Sequential Performance of Asynchronous Conservative PDES Algorithms,Roger Curry; Cameron Kiddle; Rob Simmonds; Brian W. Unger,,,pads2005.txt
+19,2005,paper,Merging Parallel Simulation Programs,Abhishek Agarwal; Maria Hybinette,,,pads2005.txt
+19,2005,paper,Concurrent Replication of Parallel and Distributed Simulations,Luciano Bononi; Michele Bracuto; Gabriele D'Angelo; Lorenzo Donatiello,,,pads2005.txt
+19,2005,paper,Software Diversity as a Defense against Viral Propagation: Models and Simulations,Adam J. O'Donnell; Harish Sethu,,,pads2005.txt
+19,2005,paper,Microscopic Simulation of a Group Defense Strategy,Linda Briesemeister; Phillip A. Porras,,,pads2005.txt
+19,2005,paper,Simulation and Analysis on the Resiliency and Efficiency of Malnets,Jun Li; Toby Ehrenkranz; Geoffrey H. Kuenning; Peter L. Reiher,,,pads2005.txt
+19,2005,paper,An Adaptive Interest Management Scheme for Distributed Virtual Environments,Rob Minson; Georgios Theodoropoulos,,,pads2005.txt
+19,2005,paper,Servicing Provisioning for HLA-Based Distributed Simulation on the Grid,Yong Xie; Yong Meng Teo; Wentong Cai; Stephen John Turner,,,pads2005.txt
+19,2005,paper,Dynamically Adaptive Partition-Based Data Distribution Management,Bora I. Kumova,,,pads2005.txt
+19,2005,session,Keynote,,,,pads2005.txt
+19,2005,keynote,Modeling and Simulating the Brain as a System,Doug DeGroot,Keynote,,pads2005.txt
+20,2006,session,Parallel Simulation,,,,pads2006.txt
+20,2006,paper,Aurora: An Approach to High Throughput Parallel Simulation,Alfred Park; Richard M. Fujimoto,Parallel Simulation,,pads2006.txt
+20,2006,paper,Improving Lookahead in Parallel Multiprocessor Simulation Using Dynamic Execution Path Prediction,Moo-Kyoung Chung; Chong-Min Kyung,Parallel Simulation,,pads2006.txt
+20,2006,paper,The Distributed Open Network Emulator: Using Relativistic Time for Distributed Scalable Simulation,Craig Bergstrom; Srinidhi Varadarajan; Godmar Back,Parallel Simulation,,pads2006.txt
+20,2006,session,Performance Analysis,,,,pads2006.txt
+20,2006,paper,Performance Analysis of Shared Data Access Algorithms for Distributed Simulation of Multi-Agent Systems,Roland Ewald; Dan Chen; Georgios Theodoropoulos; Michael Lees; Brian S. Logan; Ton Oguara; Adelinde M. Uhrmacher,Performance Analysis,,pads2006.txt
+20,2006,paper,Analysing the Performance of Optimistic Synchronisation Algorithms in Simulations of Multi-Agent Systems,Michael Lees; Brian S. Logan; Dan Chen; Ton Oguara; Georgios Theodoropoulos,Performance Analysis,,pads2006.txt
+20,2006,paper,Predicting Performance of Resolution Changes in Parallel Simulations,Dhananjai Madhava Rao; Philip A. Wilsey,Performance Analysis,,pads2006.txt
+20,2006,session,Keynote Presentation,,,,pads2006.txt
+20,2006,keynote,What Comes After the Semantic Web - PADS Implications for the Dynamic Web,Andreas Tolk,Keynote Presentation,,pads2006.txt
+20,2006,session,Advanced Techniques and Applications,,,,pads2006.txt
+20,2006,paper,SOAr-DSGrid: Service-Oriented Architecture for Distributed Simulation on the Grid,Xinjun Chen; Wentong Cai; Stephen John Turner; Yong Wang,Advanced Techniques and Applications,,pads2006.txt
+20,2006,paper,Discrete-event Execution Alternatives on General Purpose Graphical Processing Units (GPGPUs),Kalyan S. Perumalla,Advanced Techniques and Applications,,pads2006.txt
+20,2006,paper,Progressive Time-Parallel Simulation,Tobias Kiesling,Advanced Techniques and Applications,,pads2006.txt
+20,2006,paper,Developing An Hierarchical Simulator for Beta-binders,Jan Himmelspach; Paola Lecca; Davide Prandi; Corrado Priami; Paola Quaglia; Adelinde M. Uhrmacher,Advanced Techniques and Applications,,pads2006.txt
+20,2006,session,Distributed Virtual Environments,,,,pads2006.txt
+20,2006,paper,Greedy Algorithms for Client Assignment in Large-Scale Distributed Virtual Environments,Ta Nguyen Binh Duong; Suiping Zhou; Haifeng Shen,Distributed Virtual Environments,,pads2006.txt
+20,2006,paper,Interest Operators: Facilitating Attribute Interest Criteria for Formula-Based Interest Management in Distributed Virtual Environments,Robert Bartlett,Distributed Virtual Environments,,pads2006.txt
+20,2006,paper,Using Abstraction in the Verification of Simulation Coercion,Xinyu Liu; Paul F. Reynolds Jr.; David C. Brogan,Distributed Virtual Environments,,pads2006.txt
+20,2006,session,Work in Progress Abstracts,,,,pads2006.txt
+20,2006,poster,Model-Based Services for Computing Grid Performance Analyses & Tuning,Rob Simmonds; Brian W. Unger,Work in Progress Abstracts,,pads2006.txt
+20,2006,poster,The Reconfiguration Problem in Sensor Networks: An Optimization Approach,ElMoustapha Ould-Ahmed-Vall; George F. Riley; Bonnie S. Heck,Work in Progress Abstracts,,pads2006.txt
+20,2006,poster,A Generic Symbiotic Simulation Framework,Shell-Ying Huang; Wentong Cai; Stephen John Turner; Wen-Jing Hsu; Suiping Zhou; Yoke-Hean Low; Richard M. Fujimoto; Rassul Ayani,Work in Progress Abstracts,,pads2006.txt
+20,2006,poster,Intelligent Management of Data Driven Simulations to Support Model Building,Catriona M. Kennedy; Georgios Theodoropoulos,Work in Progress Abstracts,,pads2006.txt
+20,2006,poster,Towards an Efficient Branching Mechanism for Simultaneous Events in Distributed Simulation,Patrick Peschlow; Peter Martini,Work in Progress Abstracts,,pads2006.txt
+20,2006,poster,Parallel Execution of Region-Scale Evacuation Traffic Models,Kalyan S. Perumalla,Work in Progress Abstracts,,pads2006.txt
+20,2006,poster,NBS Supply Chain Simulation using Simul8 and HLA,Navonil Mustafee; Simon J. E. Taylor; Korina Katsaliaki; Sally C. Brailsford,Work in Progress Abstracts,,pads2006.txt
+20,2006,session,Keynote Presentation,,,,pads2006.txt
+20,2006,keynote,Distributed Simulation in Manufacturing and Logistics,Peter Lendermann,Keynote Presentation,,pads2006.txt
+20,2006,session,Network Simulation,,,,pads2006.txt
+20,2006,paper,Modeling Autonomous-System Relationships,Xenofontas A. Dimitropoulos; George F. Riley,Network Simulation,,pads2006.txt
+20,2006,paper,An Efficient Routing Mechanism in Network Simulation,Zhiyu Hao; Xiao-chun Yun; Hongli Zhang,Network Simulation,,pads2006.txt
+20,2006,paper,A Case Study in Understanding OSPF and BGP Interactions Using Efficient Experiment Design,David W. Bauer; Murat Yuksel; Christopher D. Carothers; Shivkumar Kalyanaraman,Network Simulation,,pads2006.txt
+20,2006,paper,Empirical Models of TCP and UDP End-User Network Traffic from NETI@home Data Analysis,Charles R. Simpson; Dheeraj Reddy; George F. Riley,Network Simulation,,pads2006.txt
+20,2006,session,High Level Architecture,,,,pads2006.txt
+20,2006,paper,Evaluation of a Fault-Tolerance Mechanism for HLA-Based Distributed Simulations,Martin Eklöf; Rassul Ayani; Farshad Moradi,High Level Architecture,,pads2006.txt
+20,2006,paper,A Framework for Robust HLA-based Distributed Simulations,Dan Chen; Stephen John Turner; Wentong Cai,High Level Architecture,,pads2006.txt
+20,2006,paper,Transparent Optimistic Synchronization in HLA via a Time-Management Converter,Andrea Santoro; Francesco Quaglia,High Level Architecture,,pads2006.txt
+20,2006,paper,COTS Simulation Package (CSP) Interoperability -A Solution to Synchronous Entity Passing,Xiaoguang Wang; Stephen John Turner; Simon J. E. Taylor,High Level Architecture,,pads2006.txt
+21,2007,paper,Smallpox over San Diego: Joint Real-Time Federations of Distributed Simulations and Simulation Users under a Common Scenario,John M. Linebarger; Michael E. Goldsby; Daniel Fellig; Marilyn F. Hawley; Patrick C. Moore; Timothy J. Sa,,,pads2007.txt
+21,2007,paper,Ad Hoc Distributed Simulations,Richard M. Fujimoto; Michael Hunter; Jason Sirichoke; Mahesh Palekar; Hoe Kyoung Kim; Wonho Suh,,,pads2007.txt
+21,2007,paper,A Second Order Accurate Adams-Bashforth Type Discrete Event Integration Scheme,James J. Nutaro,,,pads2007.txt
+21,2007,paper,Comparing Synchronous and Asynchronous Variable Step Size Explicit ODE Solvers: A Simulation Study,Fernando J. Barros,,,pads2007.txt
+21,2007,paper,Stability of Asynchronous Variational Integrators,William Fong; Eric Darve; Adrian Lew,,,pads2007.txt
+21,2007,paper,A Generic Pattern for Modifying Traditional PDE Solvers to Exploit Heterogeneity in Asynchronous Behavior,Rajanikanth Jammalamadaka; Bernard P. Zeigler,,,pads2007.txt
+21,2007,paper,Adaptive Support of Range Queries via Push-Pull Algorithms,Rob Minson; Georgios Theodoropoulos,,,pads2007.txt
+21,2007,paper,The Multi-Agent Data Collection in HLA-Based Simulation System,Hengjie Song; Zhiqi Shen; Chunyan Miao; Ah-Hwee Tan; Guopeng Zhao,,,pads2007.txt
+21,2007,paper,An Efficient Sort-Based DDM Matching Algorithm for HLA Applications with a Large Spatial Environment,Ke Pan; Stephen John Turner; Wentong Cai; Zengxiang Li,,,pads2007.txt
+21,2007,paper,Asynchronous Event-Driven Particle Algorithms,Aleksandar Donev,,,pads2007.txt
+21,2007,paper,Formal Validation of Asynchronous Interaction-Agents Algorithms for Reaction-Diffusion Problems,Pascal Redou; Sébastien Kerdélo; Gireg Desmeulles; Jean François Abgrall; Vincent Rodin; Jacques Tisseau,,,pads2007.txt
+21,2007,paper,Macro-Micro Economic System Simulation,Bhakti S. S. Onggo; K. Kusano; Tetsuya Sato,,,pads2007.txt
+21,2007,paper,Explanation Exploration: Exploring Emergent Behavior,Ross Gore; Paul F. Reynolds Jr.; Lingjia Tang; David C. Brogan,,,pads2007.txt
+21,2007,paper,Modeling and Simulations of TCP MANET Worms,Mohamed Abdelhafez; George F. Riley; Robert G. Cole; Nam Phamdo,,,pads2007.txt
+21,2007,paper,GPU-Accelerated Evaluation Platform for High Fidelity Network Modeling,Zhiguo Xu; Rajive L. Bagrodia,,,pads2007.txt
+21,2007,paper,Parallel Simulation of Hybrid Network Traffic Models,Jason Liu,,,pads2007.txt
+21,2007,paper,An Abstract Internet Topology Model for Simulating Peer-to-Peer Content Distribution,Ryan LaFortune; Christopher D. Carothers; William D. Smith; Michael J. Hartman,,,pads2007.txt
+21,2007,paper,Local Time Warp: An Implementation and Performance Analysis,Hassan Rajaei,,,pads2007.txt
+21,2007,paper,An Approach for Incorporating Rollback through Perfectly Reversible Computation in a Stream Simulator,David W. Bauer; Ernest H. Page,,,pads2007.txt
+21,2007,paper,Using Reversible Computation Techniques in a Parallel Optimistic Simulation of a Multi-Processor Computing System,Andriy Naborskyy; Richard M. Fujimoto,,,pads2007.txt
+21,2007,paper,SimBA: A Discrete Event Simulator for Performance Prediction of Volunteer Computing Projects,Michela Taufer; Andre Kerstens; Trilce Estrada; David A. Flores; Patricia J. Teller,,,pads2007.txt
+21,2007,paper,A Federated Simulation Environment for Hybrid Systems,Saurabh Gayen; Eric J. Tyson; Mark A. Franklin; Roger D. Chamberlain,,,pads2007.txt
+21,2007,paper,A Design-Driven Partitioning Algorithm for Distributed Verilog Simulation,Lijun Li; Carl Tropper,,,pads2007.txt
+21,2007,paper,A Flexible Dynamic Partitioning Algorithm for Optimistic Distributed Simulation,Patrick Peschlow; Tobias Honecker; Peter Martini,,,pads2007.txt
+21,2007,session,Keynote,,,,pads2007.txt
+21,2007,keynote,A Look at the Future of Networked and Mobile Entertainment,Michael Zyda,Keynote,,pads2007.txt
+22,2008,paper,Time Jails: A Hybrid Approach to Scalable Network Emulation,Andreas Grau; Steffen Maier; Klaus Herrmann; Kurt Rothermel,,,pads2008.txt
+22,2008,paper,Adaptive Model Update Algorithms for Remote Network Emulation,Yan Gu; Richard M. Fujimoto,,,pads2008.txt
+22,2008,paper,Toward Scalable Routing Experiments with Real-Time Network Simulation,Yue Li; Jason Liu; Raju Rangaswami,,,pads2008.txt
+22,2008,paper,Parallel Vehicular Traffic Simulation using Reverse Computation-based Optimistic Execution,Srikanth B. Yoginath; Kalyan S. Perumalla,,,pads2008.txt
+22,2008,paper,Modelling and Simulation of Pedestrian Behaviours,Wee Lit Koh; Lin Lin; Suiping Zhou,,,pads2008.txt
+22,2008,paper,Parallel and Distributed Spatial Simulation of Chemical Reactions,Matthias Jeschke; Alfred Park; Roland Ewald; Richard M. Fujimoto; Adelinde M. Uhrmacher,,,pads2008.txt
+22,2008,paper,Secure Referee Selection for Fair and Responsive Peer-to-Peer Gaming,Steven Daniel Webb; Sieteng Soh; Jerry L. Trahan,,,pads2008.txt
+22,2008,paper,Stochastic Process Models for Packet/Analytic-Based Network Simulations,Robert G. Cole; George F. Riley; Derya Cansever; William Yurcik,,,pads2008.txt
+22,2008,paper,Performance Analysis of Real Traffic Carried with Encrypted Cover Flows,Nabil Schear; David M. Nicol,,,pads2008.txt
+22,2008,paper,An Algorithm Selection Approach for Simulation Systems,Roland Ewald; Jan Himmelspach; Adelinde M. Uhrmacher,,,pads2008.txt
+22,2008,paper,Interval Branching,Patrick Peschlow; Peter Martini; Jason Liu,,,pads2008.txt
+22,2008,paper,Symbiotic Simulation Systems: An Extended Definition Motivated by Symbiosis in Biology,Heiko Aydt; Stephen John Turner; Wentong Cai; Yoke-Hean Low,,,pads2008.txt
+22,2008,paper,Evaluating the Performance of Real Time Videoconferencing in Ad Hoc Networks Through Emulation,Jorge Hortelano; Juan-Carlos Cano; Carlos Miguel Tavares Calafate; Pietro Manzoni,,,pads2008.txt
+22,2008,paper,Scalable versus Accurate Physical Layer Modeling in Wireless Network Simulations,Elyes Ben Hamida; Guillaume Chelius; Jean-Marie Gorce,,,pads2008.txt
+22,2008,paper,Hybrid Testbed Enabling Run-Time Operations for Wireless Applications,Kumiko Maeda; Keisuke Nakata; Takaaki Umedu; Hirozumi Yamaguchi; Keiichi Yasumoto; Teruo Higashino,,,pads2008.txt
+22,2008,poster,Federated Agent Based Modeling and Simulation: an Approach for Complex Critical Systems Analysis,Emiliano Casalicchio; Emanuele Galli,,,pads2008.txt
+22,2008,poster,Parallel and Distributed Simulation of Coalition Structure Generation in Cooperative Multi-agent Systems,Gabriele D'Angelo; Giovanni Rossi,,,pads2008.txt
+22,2008,poster,A Formal Definition of Dynamic Structure Hybrid Simulation Model,Fernando J. Barros,,,pads2008.txt
+22,2008,poster,A Dynamic Publish-Subscribe Network for Distributed Simulation,Patrick Crowley,,,pads2008.txt
+22,2008,poster,Managing Computational Complexity of Large-Scale Traffic Micro-Simulations,Tom Holvoet; Rutger Claes,,,pads2008.txt
+22,2008,poster,A Parallel Simulator for Quantum Fault Tolerance in the Presence of Correlated Errors,Dan C. Marinescu; Gabriela M. Marinescu,,,pads2008.txt
+22,2008,poster,Clarifying Interoperability: The SISO CSPI PDG Standard for Commercial Off-The-Shelf Simulation Package Interoperability Reference Models,Simon J. E. Taylor; Stephen John Turner; Steffen Strassburger,,,pads2008.txt
+22,2008,poster,Efficient Execution on GPUs of Field-Based Vehicular Mobility Models,Kalyan S. Perumalla,,,pads2008.txt
+22,2008,paper,A Comparison of Interest Manager Mechanisms for Agent-Based Simulations Using a Time Warp Executive,Tianhao He; Maria Hybinette,,,pads2008.txt
+22,2008,paper,DyMeLoR: Dynamic Memory Logger and Restorer Library for Optimistic Simulation Objects with Generic Memory Layout,Roberto Toccaceli; Francesco Quaglia,,,pads2008.txt
+22,2008,paper,An Agent-Based Environment for Simulation Model Composition,Farshad Moradi; Rassul Ayani; Imran Mahmood,,,pads2008.txt
+22,2008,paper,Advancing the Layered Approach to Agent-Based Crowd Simulation,Bikramjit Banerjee; Ahmed Abukmail; Landon Kraemer,,,pads2008.txt
+22,2008,paper,Micro-Synchronization in Conservative Parallel Network Simulation,Siming Lin; Xueqi Cheng; Jianming Lv,,,pads2008.txt
+22,2008,paper,A Hybrid HLA Time Management Algorithm Based on Both Conditional and Unconditional Information,Ke Pan; Stephen John Turner; Wentong Cai; Zengxiang Li,,,pads2008.txt
+22,2008,session,Keynote,,,,pads2008.txt
+22,2008,keynote,"Mobility Models for Wireless Networks: Challenges, Pitfalls, and Successes",Donald F. Towsley,Keynote,,pads2008.txt
+23,2009,paper,An Approach for Validation of Semantic Composability in Simulation Models,Claudia Szabo; Yong Meng Teo,,,pads2009.txt
+23,2009,paper,Symbiotic Simulation Model Validation for Radiation Detection Applications,Heiko Aydt; Stephen John Turner; Wentong Cai; Yoke-Hean Low; Rassul Ayani,,,pads2009.txt
+23,2009,paper,Causal Program Slicing,Ross Gore; Paul F. Reynolds Jr.,,,pads2009.txt
+23,2009,paper,A Performance Evaluation of the Lightweight Time Warp Protocol in Optimistic Parallel Simulation of DEVS-Based Environmental Models,Qi Liu; Gabriel A. Wainer,,,pads2009.txt
+23,2009,paper,Scalable Time Warp on Blue Gene Supercomputers,David W. Bauer; Christopher D. Carothers; Akintayo Holder,,,pads2009.txt
+23,2009,paper,Di-DyMeLoR: Logging only Dirty Chunks for Efficient Management of Dynamic Memory Based Optimistic Simulation Objects,Alessandro Pellegrini; Roberto Vitali; Francesco Quaglia,,,pads2009.txt
+23,2009,paper,Real-Time Security Exercises on a Realistic Interdomain Routing Experiment Platform,Yue Li; Michael Liljenstam; Jason Liu,,,pads2009.txt
+23,2009,paper,Modeling and Evaluation of Rescue Operations Using Mobile Communication Devices,Keisuke Nakata; Kumiko Maeda; Takaaki Umedu; Akihito Hiromori; Hirozumi Yamaguchi; Teruo Higashino,,,pads2009.txt
+23,2009,paper,Modeling the Internet Routing Topology - In Less than 24h,Rolf Winter,,,pads2009.txt
+23,2009,paper,Parallelizing SystemC Kernel for Fast Hardware Simulation on SMP Machines,P. Ezudheen; Priya Chandran; Joy Chandra; Biju Puthur Simon; Deepak Ravi,,,pads2009.txt
+23,2009,paper,Hardware Supported Time Synchronization in Multi-core Architectures,Elizabeth Whitaker Lynch; George F. Riley,,,pads2009.txt
+23,2009,paper,GPU-based Real-Time Execution of Vehicular Mobility Models in Large-Scale Road Network Scenarios,Kalyan S. Perumalla; Brandon G. Aaby; Srikanth B. Yoginath; Sudip K. Seal,,,pads2009.txt
+23,2009,paper,An Efficient and Adaptive Mechanism for Parallel Simulation Replication,Roland Ewald; Stefan Leye; Adelinde M. Uhrmacher,,,pads2009.txt
+23,2009,paper,Using REST Web-Services Architecture for Distributed Simulation,Khaldoon Al-Zoubi; Gabriel A. Wainer,,,pads2009.txt
+23,2009,paper,On Determining How Many Computers to Use in Parallel VLSI Simulation,Qing Xu; Carl Tropper,,,pads2009.txt
+23,2009,paper,Communication-Efficient Support for Spatial Filtering of State Updates in Distributed Virtual Environments,Xueyan Tang; Wentong Cai,,,pads2009.txt
+23,2009,paper,Efficient Zone Mapping Algorithms for Distributed Virtual Environments,Ta Nguyen Binh Duong; Suiping Zhou; Wentong Cai; Xueyan Tang; Rassul Ayani,,,pads2009.txt
+23,2009,paper,Efficient Master/Worker Parallel Discrete Event Simulation,Alfred Park; Richard M. Fujimoto,,,pads2009.txt
+24,2010,paper,Federate Fault Tolerance in HLA-Based Simulation,Zengxiang Li; Wentong Cai; Stephen John Turner; Ke Pan,,,pads2010.txt
+24,2010,paper,A Continuous Matching Algorithm for Interest Management in Distributed Virtual Environments,Elvis S. Liu; Georgios Theodoropoulos,,,pads2010.txt
+24,2010,paper,QoS-Aware Server Provisioning for Large-Scale Distributed Virtual Environments,Ta Nguyen Binh Duong; Suiping Zhou; Wentong Cai; Xueyan Tang; Rassul Ayani,,,pads2010.txt
+24,2010,paper,A Methodology to Predict the Performance of Distributed Simulations,Daniele Gianni; Giuseppe Iazeolla; Andrea D'Ambrogio,,,pads2010.txt
+24,2010,paper,Optimizing a Business Process Model by Using Simulation,Farzad Kamrani; Rassul Ayani; Anvar Karimson,,,pads2010.txt
+24,2010,paper,Selecting Simulation Algorithm Portfolios by Genetic Algorithms,Roland Ewald; Rene Schulz; Adelinde M. Uhrmacher,,,pads2010.txt
+24,2010,paper,Ad Hoc Distributed Simulation of Queueing Networks,Ya-Lin Huang; Christos Alexopoulos; Michael Hunter; Richard M. Fujimoto,,,pads2010.txt
+24,2010,paper,Exploring Multi-Grained Parallelism in Compute-Intensive DEVS Simulations,Qi Liu; Gabriel A. Wainer,,,pads2010.txt
+24,2010,paper,On Validation of Semantic Composability in Data-Driven Simulation,Claudia Szabo; Yong Meng Teo,,,pads2010.txt
+24,2010,paper,Functional-Level Hardware Simulation with Pull-Model Data Flow,George F. Riley; Brian Hayes; Elizabeth Whitaker Lynch,,,pads2010.txt
+24,2010,paper,P-GAS: Parallelizing a Cycle-Accurate Event-Driven Many-Core Processor Simulator Using Parallel Discrete Event Simulation,Huiwei Lv; Yuan Cheng; Lu Bai; Mingyu Chen; Dongrui Fan; Ninghui Sun,,,pads2010.txt
+24,2010,paper,Flow: A Stream Processing System Simulator,Alfred Park; Cheng-Hong Li; Ravi Nair; Nobuyuki Ohba; Uzi Shvadron; Ayal Zaks; Eugen Schenfeld,,,pads2010.txt
+24,2010,paper,Reversible Parallel Discrete-Event Execution of Large-Scale Epidemic Outbreak Models,Kalyan S. Perumalla; Sudip K. Seal,,,pads2010.txt
+24,2010,paper,Validation of Radio Channel Models Using an Anechoic Chamber,Yuhao Zheng; David M. Nicol,,,pads2010.txt
+24,2010,paper,Efficient Gigabit Ethernet Switch Models for Large-Scale Simulation,Dong Jin; David M. Nicol; Matthew Caesar,,,pads2010.txt
+24,2010,paper,Simulating Routing Schemes on Large-Scale Topologies,Luc Hogie; Dimitri Papadimitriou; Issam Tahiri; Frédéric Majorczyk,,,pads2010.txt
+24,2010,paper,A Multi-State Q-Learning Approach for the Dynamic Load Balancing of Time Warp,Sina Meraji; Wei Zhang; Carl Tropper,,,pads2010.txt
+24,2010,paper,Explicit Spatial Scattering for Load Balancing in Conservatively Synchronized Parallel Discrete Event Simulations,Sunil Thulasidasan; Shiva Prasad Kasiviswanathan; Stephan J. Eidenbenz; Philip Romero,,,pads2010.txt
+24,2010,session,Keynote II,,,,pads2010.txt
+24,2010,keynote,Keynote II,James Lara,Keynote II,,pads2010.txt
+25,2011,paper,Approximation of Dispatching Rules in Manufacturing Control Using Artificial Neural Networks,Sören Bergmann; Sören Stelzer,,,pads2011.txt
+25,2011,paper,A Well-Balanced Time Warp System on Multi-Core Environments,Li-li Chen; Ya-Shuai Lü; Yiping Yao; Shaoliang Peng; Ling-Da Wu,,,pads2011.txt
+25,2011,paper,Parallel Discrete Event N-Body Dynamics,Matthew Holly; Carl Tropper,,,pads2011.txt
+25,2011,paper,Empirical Study on Entity Interaction Graph of Large-Scale Parallel Simulations,Bonan Hou; Yiping Yao; Shaoliang Peng,,,pads2011.txt
+25,2011,paper,On the Accuracy of Ad Hoc Distributed Simulations for Open Queueing Network,Ya-Lin Huang; Christos Alexopoulos; Richard M. Fujimoto; Michael Hunter,,,pads2011.txt
+25,2011,paper,Two-Way Real Time Fluid Simulation Using a Heterogeneous Multicore CPU and GPU Architecture,Jose Ricardo da Silva Jr.; Esteban Walter Gonzalez Clua; Anselmo Antunes Montenegro; Marcos Lage; Cristina Vasconcellos; Paulo A. Pagliosa,,,pads2011.txt
+25,2011,paper,Dead Reckoning-Based Update Scheduling against Message Loss for Improving Consistency in DVEs,Zengxiang Li; Wentong Cai; Xueyan Tang; Suiping Zhou,,,pads2011.txt
+25,2011,paper,Modeling Billion-Node Torus Networks Using Massively Parallel Discrete-Event Simulation,Ning Liu; Christopher D. Carothers,,,pads2011.txt
+25,2011,paper,Collaborative Interest Management for Peer-to-Peer Networked Virtual Environment,Cheng Liu; Wentong Cai,,,pads2011.txt
+25,2011,paper,Fairness Verification of BOM-Based Composed Models Using Petri Nets,Imran Mahmood; Rassul Ayani; Vladimir Vlassov; Farshad Moradi,,,pads2011.txt
+25,2011,paper,A Pragmatic Approach to Wireless Channel Simulation in Built Environments,Ryan McNally; Matthew Barnes; D. K. Arvind,,,pads2011.txt
+25,2011,paper,Pseudo-Random Number Generation on GP-GPU,Jonathan Passerat-Palmbach; Claude Mazel; David R. C. Hill,,,pads2011.txt
+25,2011,paper,Simulation of Complex Manufacturing Systems via HLA-Based Infrastructure,Giulia Pedrielli; Paola Scavardone; Tullio Tolio; Marco Sacco; Walter Terkaj,,,pads2011.txt
+25,2011,paper,Application Transparent Migration of Simulation Objects with Generic Memory Layout,Sebastiano Peluso; Diego Didona; Francesco Quaglia,,,pads2011.txt
+25,2011,paper,Support System for Distributed HLA Simulations in Industrial Applications,Michael Raab; Steffen Masik; Thomas Schulze,,,pads2011.txt
+25,2011,paper,Adaptive Message Clustering for Distributed Agent-Based Systems,Cole Sherer; Abhishek Gupta; Maria Hybinette,,,pads2011.txt
+25,2011,paper,Framework for Simulation of Hybrid Systems: Interoperation of Discrete Event and Continuous Simulators Using HLA/RTI,Chang Ho Sung; Tag Gon Kim,,,pads2011.txt
+25,2011,paper,An Analysis of the Cost of Validating Semantic Composability,Claudia Szabo; Yong Meng Teo,,,pads2011.txt
+25,2011,paper,PrimoGENI: Integrating Real-Time Network Simulation and Emulation in GENI,Nathanael Van Vorst; Miguel A. Erazo; Jason Liu,,,pads2011.txt
+25,2011,paper,Efficiently Scheduling Multi-Core Guest Virtual Machines on Multi-Core Hosts in Network Simulation,Srikanth B. Yoginath; Kalyan S. Perumalla,,,pads2011.txt
+25,2011,paper,A Virtual Time System for OpenVZ-Based Network Emulations,Yuhao Zheng; David M. Nicol,,,pads2011.txt
+25,2011,paper,Trading Computation Time for Synchronization Time in Spatial Distributed Simulation,Roberto Zunino,,,pads2011.txt
+25,2011,session,Invited Talks,,,,pads2011.txt
+25,2011,invited,Distribution of Random Streams in Stochastic Models in the Age of Multi-Core and Manycore Processors,David R. C. Hill,Invited Talks,,pads2011.txt
+25,2011,invited,Realising Parallel and Distributed Simulation in Industry: A Roadmap,Simon J. E. Taylor,Invited Talks,,pads2011.txt
+26,2012,session,Keynotes,,,,pads2012.txt
+26,2012,keynote,Keynote 1,David M. Nicol,Keynotes,,pads2012.txt
+26,2012,keynote,Keynote 2,Richard M. Fujimoto,Keynotes,,pads2012.txt
+26,2012,session,Parallel Simulation Methods,,,,pads2012.txt
+26,2012,paper,Hierarchical Composite Synchronization,Jason Liu; Rong Rong,Parallel Simulation Methods,,pads2012.txt
+26,2012,paper,Fair and Efficient Dead Reckoning-Based Update Dissemination for Distributed Virtual Environments,Zengxiang Li; Xueyan Tang; Wentong Cai; Stephen John Turner,Parallel Simulation Methods,,pads2012.txt
+26,2012,paper,Multi-level Parallelism for Time- and Cost-Efficient Parallel Discrete Event Simulation on GPUs,Georg Kunz; Daniel Schemmel; James Gross; Klaus Wehrle,Parallel Simulation Methods,,pads2012.txt
+26,2012,session,Multi-Core,,,,pads2012.txt
+26,2012,paper,Dynamically Adjusting Core Frequencies to Accelerate Time Warp Simulations in Many-Core Processors,Ryan Child; Philip A. Wilsey,Multi-Core,,pads2012.txt
+26,2012,paper,A New Approach to Zero-Copy Message Passing with Reversible Memory Allocation in Multi-core Architectures,Brian Paul Swenson; George F. Riley,Multi-Core,,pads2012.txt
+26,2012,paper,Characterizing and Understanding PDES Behavior on Tilera Architecture,Deepak Jagtap; Ketan Bahulkar; Dmitry Ponomarev; Nael B. Abu-Ghazaleh,Multi-Core,,pads2012.txt
+26,2012,session,Short Papers and Emerging Research I,,,,pads2012.txt
+26,2012,paper,HLA-Based Parallel Simulation: A Case Study,Buquan Liu; Yiping Yao; Zhiwen Jiang; Laibin Yan; Qingjun Qu; Shaoliang Peng,Short Papers and Emerging Research I,,pads2012.txt
+26,2012,paper,Discrete Event Simulation for Antisubmarine Searching,Jinshu Wang; Bin Xiao,Short Papers and Emerging Research I,,pads2012.txt
+26,2012,paper,Cloud-Based Simulation: The State-of-the-Art Computer Simulation Paradigm,Xiaocheng Liu; Xiaogang Qiu; Bin Chen; Kedi Huang,Short Papers and Emerging Research I,,pads2012.txt
+26,2012,paper,SafeBTW: A Scalable Optimistic Yet Non-risky Synchronization Algorithm,Yaocheng Zhang; Ge Li,Short Papers and Emerging Research I,,pads2012.txt
+26,2012,paper,Vector Time Management Based on Topology Information for HLA/RTI,Chunpeng Chen; Hongjin Jia,Short Papers and Emerging Research I,,pads2012.txt
+26,2012,paper,A Bug Locating Method for the Debugging of Parallel Discrete Event Simulation,Feng Zhu; Yiping Yao,Short Papers and Emerging Research I,,pads2012.txt
+26,2012,paper,Research on GPU-Based Computation Method for Line-of-Sight Queries,Bin Liu; Yiping Yao; Wenjie Tang; Yang Lu,Short Papers and Emerging Research I,,pads2012.txt
+26,2012,paper,A Simplified Belonging Tree for Optimizing Information Transmission on Large-Scale Distributed Simulations,Chen Liu; Jihong Cai; Kai Yang; Duzheng Qing; Mingwen Chen,Short Papers and Emerging Research I,,pads2012.txt
+26,2012,paper,Offline Road Network Partitioning in Distributed Transportation Simulation,Xu Yan; Gary S. H. Tan,Short Papers and Emerging Research I,,pads2012.txt
+26,2012,paper,Performance Analysis of a Multithreaded PDES Simulator on Multicore Clusters,Jingjing Wang; Dmitry Ponomarev; Nael B. Abu-Ghazaleh,Short Papers and Emerging Research I,,pads2012.txt
+26,2012,paper,Feasibility Study on Distributed Simulations of BGP,David Coudert; Luc Hogie; Aurélien Lancin; Dimitri Papadimitriou; Stéphane Pérennes; Issam Tahiri,Short Papers and Emerging Research I,,pads2012.txt
+26,2012,session,Network Simulation,,,,pads2012.txt
+26,2012,paper,Open Network Emulator: A Parallel Direct Code Execution Network Simulator,Vedavyas Duggirala; Srinidhi Varadarajan,Network Simulation,,pads2012.txt
+26,2012,paper,Hybrid Simulation of Packet-Level Networks and Functional-Level Routers,Mirko Stoffers; George F. Riley,Network Simulation,,pads2012.txt
+26,2012,paper,Realizing Large-Scale Interactive Network Simulation via Model Splitting,Nathanael Van Vorst; Jason Liu,Network Simulation,,pads2012.txt
+26,2012,session,Interest Management and Miscellaneous,,,,pads2012.txt
+26,2012,paper,Measuring Information Exposure Attacks on Interest Management,Jianan Hao; Wentong Cai,Interest Management and Miscellaneous,,pads2012.txt
+26,2012,paper,Enhancement of Collaborative Interest Management Mechanism for P2P Networked Virtual Environment,Cheng Liu; Wentong Cai,Interest Management and Miscellaneous,,pads2012.txt
+26,2012,paper,An Objective-Based Approach for Semantic Validation of Emergence in Component-Based Simulation Models,Claudia Szabo; Yong Meng Teo,Interest Management and Miscellaneous,,pads2012.txt
+26,2012,session,Short Papers and Emerging Research II,,,,pads2012.txt
+26,2012,paper,Knowledge-Based Simulation Experiment Data Integrative Analysis Technology,Song Jiao; Wei Li; Ping Ma; Ming Yang,Short Papers and Emerging Research II,,pads2012.txt
+26,2012,paper,Sensing-Based Modeling and Service for Conditional Connection of EDEVS Component,Yang Lu; Yiping Yao; Gang Liu; Longchen Qi,Short Papers and Emerging Research II,,pads2012.txt
+26,2012,paper,A Simulation System Based on OGRE and PhysX for Flexible Aircraft Assembly,Dong Wang; Linxuan Zhang; Mian Wang; Tianyuan Xiao; Zhixia Hou; Fang Zou,Short Papers and Emerging Research II,,pads2012.txt
+26,2012,paper,Parallel Simulation of Large-Scale Artificial Society on CPU/GPU Mixed Architecture,Gang Guo; Bin Chen; Xiaogang Qiu; Zhen Li,Short Papers and Emerging Research II,,pads2012.txt
+26,2012,paper,SEMSim: A Distributed Architecture for Multi-scale Traffic Simulation,Yadong Xu; Heiko Aydt; Michael Lees,Short Papers and Emerging Research II,,pads2012.txt
+26,2012,paper,Research on a Method of Combat Simulation Creditability Evaluation Based on Event Logic Analysis,Ming Sun; Hui-xian Tao; Lei Zhang,Short Papers and Emerging Research II,,pads2012.txt
+26,2012,paper,A Two-Tier Parallel Architecture for Artificial Society Simulation,Bin Chen; Gang Guo,Short Papers and Emerging Research II,,pads2012.txt
+26,2012,paper,A Latency-Hiding Algorithm for ABMS on Parallel/Distributed Computing Environment,Lili Chen; Jian-xin Huang; Jing Zhang,Short Papers and Emerging Research II,,pads2012.txt
+26,2012,paper,A Radio-Driven Time Synchronization Protocol in Hybrid Simulation Systems,Zhiyu Huang,Short Papers and Emerging Research II,,pads2012.txt
+26,2012,paper,Research on Quality-Based Data Creditability Evaluating Method in Complex Systems Simulation,Ying-Chao Zhang; Jing Zhang; Wei Li; Feng Ye,Short Papers and Emerging Research II,,pads2012.txt
+26,2012,paper,Data-Driven 4D Visualization for Simulating Highway Construction Processes,Guojun Chen; Yan Liu; Jingxiang Chen; Wei Wu,Short Papers and Emerging Research II,,pads2012.txt
+26,2012,session,Parallel Simulation,,,,pads2012.txt
+26,2012,paper,Virtual Time Integration of Emulation and Parallel Simulation,Dong Jin; Yuhao Zheng; Huaiyu Zhu; David M. Nicol; Lenhard Winterrowd,Parallel Simulation,,pads2012.txt
+26,2012,paper,Towards Symmetric Multi-threaded Optimistic Simulation Kernels,Roberto Vitali; Alessandro Pellegrini; Francesco Quaglia,Parallel Simulation,,pads2012.txt
+26,2012,paper,Partitioning on Dynamic Behavior for Parallel Discrete Event Simulation,Ketan Bahulkar; Jingjing Wang; Nael B. Abu-Ghazaleh; Dmitry Ponomarev,Parallel Simulation,,pads2012.txt
+26,2012,session,Miscellaneous,,,,pads2012.txt
+26,2012,paper,A New Opportunity to Urban Evacuation Analysis: Very Large Scale Simulations of Social Agent Systems in Repast HPC,Kashif Zia; Andreas Riener; Katayoun Farrahi; Alois Ferscha,Miscellaneous,,pads2012.txt
+26,2012,paper,Exploiting Sensor Spatial Correlation for Dynamic Data Driven Simulation of Wildfire,Haidong Xue; Xiaolin Hu,Miscellaneous,,pads2012.txt
+26,2012,paper,Verifying Dynamic Semantic Composability of BOM-Based Composed Models Using Colored Petri Nets,Imran Mahmood; Rassul Ayani; Vladimir Vlassov; Farshad Moradi,Miscellaneous,,pads2012.txt
+27,2013,session,Ph.D. Colloquium,,,,pads2013.txt
+27,2013,keynote,Keynote of the Ph.D. Colloquium,Gabriel A. Wainer,Ph.D. Colloquium,,pads2013.txt
+27,2013,poster,A Forthcoming Useful Tool: Enhancing Understanding of Models through Analysis,Kara Olson; Michael Overstreet,Ph.D. Colloquium,,pads2013.txt
+27,2013,poster,Capacity Planning Methodology for Web Search Engines,Alonso Inostrosa Psijas; Veronica Gil-Costa; Mauricio Marín,Ph.D. Colloquium,,pads2013.txt
+27,2013,poster,Parallel simulation of large population dynamics,Cristina Montañola-Sales; Josep Casanovas-Garcia; Jose Maria Cela-Espín; Adriana Kaplan-Marcusán; Bhakti S. S. Onggo,Ph.D. Colloquium,,pads2013.txt
+27,2013,poster,Using DEVS models to define fluid based uTP model,Damian Vicino; Olivier Dalle; Gabriel A. Wainer,Ph.D. Colloquium,,pads2013.txt
+27,2013,poster,Parallelization and GPU-Acceleration for FEM Simulations of High Velocity Impacts,Arash Ramezani; Daniel Huber; Hendrik Rothe,Ph.D. Colloquium,,pads2013.txt
+27,2013,poster,"Integrating Building Information Modeling, Remote DEVS Simulation and 3D Visualization",Sixuan Wang; Gabriel A. Wainer,Ph.D. Colloquium,,pads2013.txt
+27,2013,poster,A Method for the Distributed Simulation of Cyber-Physical Systems,Dylan Pfeifer; Andreas Gerstlauer; Jonathan Valvano,Ph.D. Colloquium,,pads2013.txt
+27,2013,poster,Event-flow stability demonstration for a hybrid GPU-CPU scheduling in large scale network,Bilel Ben Romdhanne; Navid Nikaein,Ph.D. Colloquium,,pads2013.txt
+27,2013,poster,Validation for Campaign-Level Simulations,John Young,Ph.D. Colloquium,,pads2013.txt
+27,2013,poster,DEVS-based Modeling of Coordinated Multipoint Techniques for LTE-Advanced,Misagh Tavanpour; Gabriel A. Wainer; Gary Boudreau; Ronald Casselman,Ph.D. Colloquium,,pads2013.txt
+27,2013,session,Keynote,,,,pads2013.txt
+27,2013,keynote,Keynote,Pierre L'Ecuyer,Keynote,,pads2013.txt
+27,2013,session,Automated Simulation Methods,Qi Liu,,,pads2013.txt
+27,2013,paper,Semi-automatic extraction of software skeletons for benchmarking large-scale parallel applications,Matthew J. Sottile; Amruth Rudraiah Dakshinamurthy; Gilbert Hendry; Damian Dechev,Automated Simulation Methods,,pads2013.txt
+27,2013,paper,A generic adaptive simulation algorithm for component-based simulation systems,Tobias Helms; Roland Ewald; Stefan Rybacki; Adelinde M. Uhrmacher,Automated Simulation Methods,,pads2013.txt
+27,2013,paper,Supporting robust system analysis with the test matrix tool framework,Edward Clarkson; Jennifer Hurt; Jason Zutty; Christopher Skeels; Brian Parise; Greg Rohling,Automated Simulation Methods,,pads2013.txt
+27,2013,session,Heterogeneous Parallel Simulation,Jason Liu,,,pads2013.txt
+27,2013,paper,Can PDES scale in environments with heterogeneous delays?,Jingjing Wang; Ketan Bahulkar; Dmitry Ponomarev; Nael B. Abu-Ghazaleh,Heterogeneous Parallel Simulation,,pads2013.txt
+27,2013,paper,Hybrid scheduling for event-driven simulation over heterogeneous computers,Bilel Ben Romdhanne; Mohamed Said Mosli Bouksiaa; Navid Nikaein; Christian Bonnet,Heterogeneous Parallel Simulation,,pads2013.txt
+27,2013,paper,GPU accelerated three-stage execution model for event-parallel simulation,Xiaosong Li; Wentong Cai; Stephen John Turner,Heterogeneous Parallel Simulation,,pads2013.txt
+27,2013,session,Networking and Communication,Philip A. Wilsey,,,pads2013.txt
+27,2013,paper,Modeling communication software execution for accurate simulation of distributed systems,Stein Kristiansen; Thomas Plagemann; Vera Goebel,Networking and Communication,,pads2013.txt
+27,2013,paper,Leveraging symbiotic relationship between simulation and emulation for scalable network experimentation,Miguel A. Erazo; Jason Liu,Networking and Communication,,pads2013.txt
+27,2013,paper,Parallel simulation of software defined networks,Dong Jin; David M. Nicol,Networking and Communication,,pads2013.txt
+27,2013,session,Parallel Simulation in Multicore Architectures,Wentong Cai,,,pads2013.txt
+27,2013,paper,Event pool structures for PDES on many-core Beowulf clusters,Tom Dickman; Sounak Gupta; Philip A. Wilsey,Parallel Simulation in Multicore Architectures,,pads2013.txt
+27,2013,paper,Interference resilient PDES on multi-core systems: towards proportional slowdown,Jingjing Wang; Nael B. Abu-Ghazaleh; Dmitry Ponomarev,Parallel Simulation in Multicore Architectures,,pads2013.txt
+27,2013,paper,Optimizing parallel simulation of multicore systems using domain-specific knowledge,Jun Wang; Zhenjiang Dong; Sudhakar Yalamanchili; George F. Riley,Parallel Simulation in Multicore Architectures,,pads2013.txt
+27,2013,session,Activity Management,Yiping Yao,,,pads2013.txt
+27,2013,paper,Hierarchical interest management for distributed virtual environments,Ke Pan; Xueyan Tang; Wentong Cai; Suiping Zhou; Hanying Zheng,Activity Management,,pads2013.txt
+27,2013,paper,Bayesian-based scenario generation method for human activities,Yunsick Sung; Abdelsalam Helal; Jaewoong Lee; Kyungeun Cho,Activity Management,,pads2013.txt
+27,2013,paper,Modeling and simulation of crowd using cellular discrete event systems theory,Ronnie Farrell; Mohammad Moallemi; Sixuan Wang; Wang Xiang; Gabriel A. Wainer,Activity Management,,pads2013.txt
+27,2013,session,Parallel Simulation Algorithms,Christopher D. Carothers,,,pads2013.txt
+27,2013,paper,Parallel stepwise stochastic simulation: harnessing GPUs to explore possible futures states of a chromosome folding model thanks to the possible futures algorithm (PFA),Jonathan Passerat-Palmbach; Jonathan Caux; Yannick Le Pennec; Romain Reuillon; Ivan Junier; François Képès; David R. C. Hill,Parallel Simulation Algorithms,,pads2013.txt
+27,2013,paper,On the parallel simulation of scale-free networks,Robert S. Pienta; Richard M. Fujimoto,Parallel Simulation Algorithms,,pads2013.txt
+27,2013,paper,Approximate parallel simulation of web search engines,Mauricio Marín; Veronica Gil-Costa; Carolina Bonacic; Roberto Solar,Parallel Simulation Algorithms,,pads2013.txt
+27,2013,session,Invited Talk,,,,pads2013.txt
+27,2013,invited,Invited talk,Aran Hegarty,Invited Talk,,pads2013.txt
+27,2013,session,Distributed Simulation,Richard M. Fujimoto,,,pads2013.txt
+27,2013,paper,Empirical evaluation of conservative and optimistic discrete event execution on cloud and VM platforms,Srikanth B. Yoginath; Kalyan S. Perumalla,Distributed Simulation,,pads2013.txt
+27,2013,paper,Accelerating optimistic HLA-based simulations in virtual execution environments,Zengxiang Li; Xiaorong Li; Ta Nguyen Binh Duong; Wentong Cai; Stephen John Turner,Distributed Simulation,,pads2013.txt
+27,2013,paper,Towards performance evaluation of conservative distributed discrete-event network simulations using second-order simulation,Philipp Andelfinger; Hannes Hartenstein,Distributed Simulation,,pads2013.txt
+27,2013,session,Theoretical Aspects and Emergent Behavior,Gabriel A. Wainer,,,pads2013.txt
+27,2013,paper,Formalization of emergence in multi-agent systems,Yong Meng Teo; Ba Linh Luong; Claudia Szabo,Theoretical Aspects and Emergent Behavior,,pads2013.txt
+27,2013,paper,Post-mortem analysis of emergent behavior in complex simulation models,Claudia Szabo; Yong Meng Teo,Theoretical Aspects and Emergent Behavior,,pads2013.txt
+27,2013,paper,Simulation-based verification of hybrid automata stochastic logic formulas for stochastic symmetric nets,Elvio Gilberto Amparore; Benoît Barbot; Marco Beccuti; Susanna Donatelli; Giuliana Franceschinis,Theoretical Aspects and Emergent Behavior,,pads2013.txt
+27,2013,session,Hardware-in-the-loop Simulation,Kalyan S. Perumalla,,,pads2013.txt
+27,2013,paper,A time management optimization framework for large-scale distributed hardware-in-the-loop simulation,Wei Dong,Hardware-in-the-loop Simulation,,pads2013.txt
+27,2013,paper,Dynamic resolution in distributed cyber-physical system simulation,Dylan Pfeifer; Andreas Gerstlauer; Jonathan Valvano,Hardware-in-the-loop Simulation,,pads2013.txt
+27,2013,paper,CoAP-mediated hybrid simulation and visualisation environment for specknets,Diana Alexandra Crisan; Ion Emilian Radoi; D. K. Arvind,Hardware-in-the-loop Simulation,,pads2013.txt
+27,2013,session,Work-in-Progress 1: Theoretical Aspects,Olivier Michel,,,pads2013.txt
+27,2013,paper,Topological computation of activity regions,Martin Potier; Antoine Spicher; Olivier Michel,Work-in-Progress 1: Theoretical Aspects,,pads2013.txt
+27,2013,paper,Software test automation using DEVSimPy environment,Laurent Capocchi; Jean François Santucci; Timothée Ville,Work-in-Progress 1: Theoretical Aspects,,pads2013.txt
+27,2013,paper,Discrete event design patterns,Maâmar El-Amine Hamri; Rabah Messouci; Claudia S. Frydman,Work-in-Progress 1: Theoretical Aspects,,pads2013.txt
+27,2013,session,Work-in-Progress 2: Parallel Simulation,Jean François Santucci,,,pads2013.txt
+27,2013,paper,A flexible simulation framework for multicore schedulers: work in progress paper,Alex Aravind; Viswanathan Manickam,Work-in-Progress 2: Parallel Simulation,,pads2013.txt
+27,2013,paper,TerraME HPA: parallel simulation of multi-agent systems over SMPs,Saulo Cabral Silva; Tiago G. S. Carneiro; Joubert de Castro Lima; Rodrigo Reis Pereira,Work-in-Progress 2: Parallel Simulation,,pads2013.txt
+27,2013,paper,An expansion-aided synchronous conservative time management algorithm on GPU,Wenjie Tang; Yiping Yao; Feng Zhu,Work-in-Progress 2: Parallel Simulation,,pads2013.txt
+27,2013,session,Applications: Logistics and Optimistic PDES,George F. Riley,,,pads2013.txt
+27,2013,paper,A marine traffic simulation system for hub ports,Shell-Ying Huang; Wen-Jing Hsu; Hui Fang; Tiancheng Song,Applications: Logistics and Optimistic PDES,,pads2013.txt
+27,2013,paper,Reducing simulation costs of embedded simulation in yard crane dispatching in container terminals,Shell-Ying Huang; Xi Guo,Applications: Logistics and Optimistic PDES,,pads2013.txt
+27,2013,paper,Consistent and efficient output-streams management in optimistic simulation platforms,Francesco Antonacci; Alessandro Pellegrini; Francesco Quaglia,Applications: Logistics and Optimistic PDES,,pads2013.txt
+27,2013,paper,"Warp speed: executing time warp on 1, 966, 080 cores",Peter D. Barnes Jr.; Christopher D. Carothers; David R. Jefferson; Justin M. LaPre,Applications: Logistics and Optimistic PDES,,pads2013.txt
+27,2013,session,Work-in-Progress 3: Agent-based Simulation,Alex Aravind,,,pads2013.txt
+27,2013,paper,A context-driven approach to scalable human activity simulation,Jaewoong Lee; Abdelsalam Helal; Yunsick Sung; Kyungeun Cho,Work-in-Progress 3: Agent-based Simulation,,pads2013.txt
+27,2013,paper,Data assimilation in agent based simulation of smart environment,Minghao Wang; Xiaolin Hu,Work-in-Progress 3: Agent-based Simulation,,pads2013.txt
+27,2013,session,Work-in-Progress 4: Distributed Simulation,Dong Jin,,,pads2013.txt
+27,2013,paper,Designing computational steering facilities for distributed agent based simulations,Gennaro Cordasco; Rosario De Chiara; Francesco Raia; Vittorio Scarano; Carmine Spagnuolo; Luca Vicidomini,Work-in-Progress 4: Distributed Simulation,,pads2013.txt
+27,2013,paper,Research and application on ontology-based layered cloud simulation service description framework,Tan Li; Xudong Chai; Baocun Hou; Bohu Li,Work-in-Progress 4: Distributed Simulation,,pads2013.txt
+27,2013,paper,Supporting end-to-end internet QoS for DDS-based large-scale distributed simulation,Akram Hakiri; Pascal Berthou; Slim Abdellatif; Michel Diaz; Thierry Gayraud,Work-in-Progress 4: Distributed Simulation,,pads2013.txt
+27,2013,session,Grand Challenges Panel,,,,pads2013.txt
+27,2013,paper,Grand challenges in modeling and simulation: expanding our horizons,Simon J. E. Taylor; Osman Balci; Wentong Cai; Margaret Loper; David M. Nicol; George F. Riley,Grand Challenges Panel,,pads2013.txt
+27,2013,panel,Grand Challenges Panel,Simon J. E. Taylor (moderator); Osman Balci; Wentong Cai; Margaret Loper; David M. Nicol; George F. Riley,Grand Challenges Panel,,pads2013.txt
+28,2014,session,Ph.D. Colloquium,,,,pads2014.txt
+28,2014,keynote,Keynote of the Ph.D. Colloquium,Paul A. Fishwick,Ph.D. Colloquium,,pads2014.txt
+28,2014,poster,A Trio of Interactive Representations of a Predator Prey Dynamic System,Karen Doore,Ph.D. Colloquium,,pads2014.txt
+28,2014,poster,Equivalent Source Model of Low-Frequency Sounds over a Soft Undulating Surface,Daniel Ocansey,Ph.D. Colloquium,,pads2014.txt
+28,2014,poster,Using Parallel Simulation for Extreme-Scale Network Co-design,Misbah Mubarak,Ph.D. Colloquium,,pads2014.txt
+28,2014,poster,Entropy-based Evaluation Framework of Information Exposure Attacks in Network Games,Jianan Hao,Ph.D. Colloquium,,pads2014.txt
+28,2014,session,Tutorial,,,,pads2014.txt
+28,2014,talk,"Tutorial: Parallel Discrete Event Simulation using Supercomputers, Cloud/VM, and Accelerators",Kalyan S. Perumalla,Tutorial,,pads2014.txt
+28,2014,session,Keynote 1,George F. Riley,,,pads2014.txt
+28,2014,keynote,The earth system modeling framework: interoperability infrastructure for high performance weather and climate models,Cecelia DeLuca,Keynote 1,,pads2014.txt
+28,2014,session,Optimistic Simulation Methods,Jason Liu,,,pads2014.txt
+28,2014,paper,LORAIN: a step closer to the PDES 'holy grail',Justin M. LaPre; Elsa Gonsiorowski; Christopher D. Carothers,Optimistic Simulation Methods,,pads2014.txt
+28,2014,paper,Lock-free pending event set management in time warp,Sounak Gupta; Philip A. Wilsey,Optimistic Simulation Methods,,pads2014.txt
+28,2014,paper,A case study in using massively parallel simulation for extreme-scale torus network codesign,Misbah Mubarak; Christopher D. Carothers; Robert B. Ross; Philip H. Carns,Optimistic Simulation Methods,,pads2014.txt
+28,2014,session,Traffic Simulation,Wentong Cai,,,pads2014.txt
+28,2014,paper,Mesoscopic traffic simulation on CPU/GPU,Yan Xu; Gary S. H. Tan; Xiaosong Li; Xiao Song,Traffic Simulation,,pads2014.txt
+28,2014,paper,Sim-Tree: indexing moving objects in large-scale parallel microscopic traffic simulation,Yan Xu; Gary S. H. Tan,Traffic Simulation,,pads2014.txt
+28,2014,paper,GPU-assisted hybrid network traffic model,Jason Liu; Yuan Liu; Zhihui Du; Ting Li,Traffic Simulation,,pads2014.txt
+28,2014,session,Miscellaneous,Alessandro Pellegrini,,,pads2014.txt
+28,2014,paper,Modeling and simulation of data center networks,Reem Alshahrani; Hassan Peyravi,Miscellaneous,,pads2014.txt
+28,2014,paper,A stream-based architecture for the management and on-line analysis of unbounded amounts of simulation data,Johannes Schützel; Holger Meyer; Adelinde M. Uhrmacher,Miscellaneous,,pads2014.txt
+28,2014,session,Keynote 2,Richard M. Fujimoto,,,pads2014.txt
+28,2014,keynote,Applying modeling and simulation for development of embedded systems,Gabriel A. Wainer,Keynote 2,,pads2014.txt
+28,2014,session,Multi-Core,Danhua Peng,,,pads2014.txt
+28,2014,paper,Exploring many-core architecture design space for parallel discrete event simulation,Yi Zhang; Jingjing Wang; Dmitry Ponomarev; Nael B. Abu-Ghazaleh,Multi-Core,,pads2014.txt
+28,2014,paper,Transparent multi-core speculative parallelization of DES models with event and cross-state dependencies,Alessandro Pellegrini; Francesco Quaglia,Multi-Core,,pads2014.txt
+28,2014,paper,Synchronisation for dynamic load balancing of decentralised conservative distributed simulation,Quentin Bragard; Anthony Ventresque; Liam Murphy,Multi-Core,,pads2014.txt
+28,2014,session,Simulation Methods,Philip A. Wilsey,,,pads2014.txt
+28,2014,paper,Accelerating parallel agent-based epidemiological simulations,Dhananjai Madhava Rao,Simulation Methods,,pads2014.txt
+28,2014,paper,Multi-fidelity modeling & simulation methodology for simulation speed up,Seon Han Choi; Sun Ju Lee; Tag Gon Kim,Simulation Methods,,pads2014.txt
+28,2014,paper,Towards semantic model composition via experiments,Danhua Peng; Roland Ewald; Adelinde M. Uhrmacher,Simulation Methods,,pads2014.txt
+28,2014,session,Work-in-Progress,Richard M. Fujimoto,,,pads2014.txt
+28,2014,poster,Phold performance for distributed network simulation under conservative synchronization methods in ns-3,Jared S. Ivey; George F. Riley; Brian Paul Swenson,Work-in-Progress,,pads2014.txt
+28,2014,poster,Securing industrial control systems with a simulation-based verification system,Dong Jin; Ying Ni,Work-in-Progress,,pads2014.txt
+28,2014,session,Time Management and Miscellaneous,Paul A. Fishwick,,,pads2014.txt
+28,2014,paper,Integrated simulation and emulation using adaptive time dilation,Hee Won Lee; David Thuente; Mihail L. Sichitiu,Time Management and Miscellaneous,,pads2014.txt
+28,2014,paper,TimeKeeper: a lightweight virtual time system for linux,Jereme Lamps; David M. Nicol; Matthew Caesar,Time Management and Miscellaneous,,pads2014.txt
+28,2014,paper,Hierarchical resource management for enhancing performance of large-scale simulations on data centers,Zengxiang Li; Xiaorong Li; Long Wang; Wentong Cai,Time Management and Miscellaneous,,pads2014.txt
+28,2014,session,Miscellaneous II,Zengxiang Li,,,pads2014.txt
+28,2014,paper,Power consumption of data distribution management for on-line simulations,Sabra Neal; Gaurav Kantikar; Richard M. Fujimoto,Miscellaneous II,,pads2014.txt
+28,2014,paper,Computing as model-based empirical science,Paul A. Fishwick,Miscellaneous II,,pads2014.txt
+29,2015,session,Keynote 1,Navonil Mustafee,,,pads2015.txt
+29,2015,keynote,Simulation in the era of Big Data: Trends and Challenges,Georgios Theodoropoulos,Keynote 1,,pads2015.txt
+29,2015,session,Manufacturing Applications,Richard M. Fujimoto,,,pads2015.txt
+29,2015,paper,Knowledge Discovery in Manufacturing Simulations,Niclas Feldkamp; Sören Bergmann; Steffen Strassburger,Manufacturing Applications,,pads2015.txt
+29,2015,paper,Cost Efficient Short Term Capacity Planning for MTO Enterprises,Ketki Kulkarni; Pallavi Manohar,Manufacturing Applications,,pads2015.txt
+29,2015,session,Education,Steffen Strassburger,,,pads2015.txt
+29,2015,paper,A Media-Rich Curriculum for Modeling and Simulation,Karen Doore; David Vega; Paul A. Fishwick,Education,,pads2015.txt
+29,2015,paper,Microcontroller Based Water Computer: An Experiment with Tangible System Dynamics Modeling,David Vega; Michael J. Howell; Karen Doore; Paul A. Fishwick,Education,,pads2015.txt
+29,2015,poster,Layered Simluations for Teaching Methodologies,Michael J. Howell; Brian Merlo; Paul A. Fishwick,Education,,pads2015.txt
+29,2015,poster,A Prototype HLA Development Kit: Results from the 2015 Simulation Exploration Experience,Alfredo Garro; Alberto Falcone; Nauman R. Chaudhry; Omar-Alfred Salah; Anastasia Anagnostou; Simon J. E. Taylor,Education,,pads2015.txt
+29,2015,session,Distributed Simulation I,David M. Nicol,,,pads2015.txt
+29,2015,paper,Time-Sharing Time Warp via Lightweight Operating System Support,Alessandro Pellegrini; Francesco Quaglia,Distributed Simulation I,,pads2015.txt
+29,2015,paper,NUMA Time Warp,Alessandro Pellegrini; Francesco Quaglia,Distributed Simulation I,,pads2015.txt
+29,2015,poster,Fidelity Evaluation based Time Dilation in Hybrid Network Emulation,Siming Lin; Zhouyi Zhou; Wenyang Deng; Liang Chang; Chao Wang; Liang Liang,Distributed Simulation I,,pads2015.txt
+29,2015,poster,Analyzing Data Dependencies for Increased Parallelism in Discrete Event Simulation,Mirko Stoffers; Torsten Sehy; James Gross; Klaus Wehrle,Distributed Simulation I,,pads2015.txt
+29,2015,session,Distributed Simulation II,Francesco Quaglia,,,pads2015.txt
+29,2015,paper,Experiments with Hardware-based Transactional Memory in Parallel Simulation,Joshua Hay; Philip A. Wilsey,Distributed Simulation II,,pads2015.txt
+29,2015,paper,Improving Accuracy and Performance Through Automatic Model Generation for Gate-Level Circuit PDES with Reverse Computation,Elsa Gonsiorowski; Justin M. LaPre; Christopher D. Carothers,Distributed Simulation II,,pads2015.txt
+29,2015,poster,Towards HLA-based Optimistic Synchronization with CSPs,Steffen Strassburger,Distributed Simulation II,,pads2015.txt
+29,2015,poster,On Energy Consumption in Distributed Simulations,Richard M. Fujimoto; Aradhya Biswas,Distributed Simulation II,,pads2015.txt
+29,2015,session,Networks and Operating Systems,Philip A. Wilsey,,,pads2015.txt
+29,2015,paper,Towards a DEVS-based Operating System,Daniella Niyonkuru; Gabriel A. Wainer,Networks and Operating Systems,,pads2015.txt
+29,2015,paper,Conjoining Emulation and Network Simulators on Linux Multiprocessors,Jereme Lamps; Vladimir Adam; David M. Nicol; Matthew Caesar,Networks and Operating Systems,,pads2015.txt
+29,2015,session,Keynote 2,Young-Jun Son,,,pads2015.txt
+29,2015,keynote,Enabling Distributed Simulations Using Big Data and Clouds,Péter Kacsuk,Keynote 2,,pads2015.txt
+29,2015,session,Biological Systems,Navonil Mustafee,,,pads2015.txt
+29,2015,paper,An Agent-Based Simulation Model to Evaluate the Efficiency of a Synthetic Biology System,Fernando Cea-Olvera; Adrian Ramirez-Nafarrate; Begoña Albizuri-Romero,Biological Systems,,pads2015.txt
+29,2015,paper,Syntax and Semantics of a Multi-Level Modeling Language,Tom Warnke; Tobias Helms; Adelinde M. Uhrmacher,Biological Systems,,pads2015.txt
+29,2015,session,General Applications,Dong Jin,,,pads2015.txt
+29,2015,paper,Exploring the Relationship between Adherence to Treatment and Viral Load through a New Discrete Simulation Model of HIV Infectivity,Ela Rana; Philippe J. Giabbanelli; Naga H. Balabhadrapathruni; Xiaoyu Li; Vijay Kumar Mago,General Applications,,pads2015.txt
+29,2015,paper,NTW-MT: a Multi-threaded Simulator for Reaction Diffusion Simulations in NEURON,Zhongwei Lin; Carl Tropper; Mohammand Nazrul Ishlam Patoary; Robert A. McDougal; William W. Lytton; Michael L. Hines,General Applications,,pads2015.txt
+29,2015,poster,Management of Ubiquitous Systems with a Mobile Application Using Discrete Event Simulations,Souhila Sehili; Laurent Capocchi; Jean François Santucci,General Applications,,pads2015.txt
+29,2015,poster,An Application of Distributed Simulation for Hybrid Modeling of Offshore Wind Farms,Navonil Mustafee; M'hammed Sahnoun; Philip Andi Smart; Phil Godsiff,General Applications,,pads2015.txt
+29,2015,session,Distributed Simulation III,Carl Tropper,,,pads2015.txt
+29,2015,paper,Cloning Agent-based Simulation on GPU,Xiaosong Li; Wentong Cai; Stephen John Turner,Distributed Simulation III,,pads2015.txt
+29,2015,paper,Efficient Inter-Process Synchronization for Parallel Discrete Event Simulation on Multicores,Pavol Bauer; Jonatan Lindén; Stefan Engblom; Bengt Jonsson,Distributed Simulation III,,pads2015.txt
+29,2015,poster,Improving Computational Performance of Simulation-based Heuristic Algorithms for Job Sequencing,Shell-Ying Huang; Ya Li,Distributed Simulation III,,pads2015.txt
+29,2015,poster,Agent-based Modeling of Large-scale Complex Social Interactions,Mingxin Zhang; Alexander Verbraeck; Rongqing Meng; Xiaogang Qiu,Distributed Simulation III,,pads2015.txt
+29,2015,session,Policy Simulation,Simon J. E. Taylor,,,pads2015.txt
+29,2015,talk,Bridging Relevance with Rigour in the Policy Modelling of Political Participation,Bruce Edmonds; Luis Fernandez Lafuerza; Louise Dyson; Laurence Lessard-Phillips; Ed Fieldhouse; Alan McKane,Policy Simulation,,pads2015.txt
+29,2015,talk,Agent-Based Modelling for Exploring Policies in Complex Socio-Environmental Systems,Gary Polhill; Jiaqi Ge; Alessandro Gimona; Nick Gotts,Policy Simulation,,pads2015.txt
+29,2015,talk,Multi-Agent Simulation and Animation with PreSage-2,Jeremy Pitt,Policy Simulation,,pads2015.txt
+29,2015,session,Distributed Simulation IV,Jonatan Lindén,,,pads2015.txt
+29,2015,paper,FatTreeSim: Modeling Large-scale Fat-Tree Networks for HPC Systems and Data Centers Using Parallel and Discrete Event Simulation,Ning Liu; Adnan Haider; Xian-He Sun; Dong Jin,Distributed Simulation IV,,pads2015.txt
+29,2015,paper,Transparently Mixing Undo Logs and Software Reversibility for State Recovery in Optimistic PDES,Davide Cingolani; Alessandro Pellegrini; Francesco Quaglia,Distributed Simulation IV,,pads2015.txt
+29,2015,session,Invited Presentation,Simon J. E. Taylor,,,pads2015.txt
+29,2015,invited,Notions and Notations: Babbage's Language of Thought,Adrian Johnstone,Invited Presentation,,pads2015.txt
+29,2015,session,Network Applications,Wentong Cai,,,pads2015.txt
+29,2015,paper,Model-Based Concurrency Analysis of Network Simulations,Philipp Andelfinger; Hannes Hartenstein,Network Applications,,pads2015.txt
+29,2015,paper,A Virtual Time System for Linux-container-based Emulation of Software-defined Networks,Jiaqi Yan; Dong Jin,Network Applications,,pads2015.txt
+29,2015,paper,Verification of Petri Nets based Simulation Models using Coverage Metrics,Markus Rabe; Maik Deininger; Anne Antonia Scheidler,Network Applications,,pads2015.txt
+29,2015,poster,Big Data Decision Making Based on Predictive Data Analysis Using DEVS Simulations,Natacha Ellul; Laurent Capocchi; Jean François Santucci,Network Applications,,pads2015.txt
+29,2015,session,Traffic Applications,Young-Jun Son,,,pads2015.txt
+29,2015,paper,An Asynchronous Synchronization Strategy for Parallel Large-scale Agent-based Traffic Simulations,Yadong Xu; Wentong Cai; Heiko Aydt; Michael Lees; Daniel Zehe,Traffic Applications,,pads2015.txt
+29,2015,paper,Exact-Differential Large-Scale Traffic Simulation,Masatoshi Hanai; Toyotaro Suzumura; Georgios Theodoropoulos; Kalyan S. Perumalla,Traffic Applications,,pads2015.txt
+29,2015,paper,Traffic Simulation Performance Optimization through Multi-Resolution Modeling of Road Segments,Daniel Zehe; David Grotzky; Heiko Aydt; Wentong Cai; Alois C. Knoll,Traffic Applications,,pads2015.txt
+30,2016,session,Ph.D. Colloquium,,,,pads2016.txt
+30,2016,keynote,Early Career Experiences,Dong Jin,Ph.D. Colloquium,,pads2016.txt
+30,2016,poster,An Efficient Multi-Agent Scheduling Approach for Parallel Simulation Under Resource Constraints,Do Gyun Kim,Ph.D. Colloquium,,pads2016.txt
+30,2016,poster,Providing a GPU Virtualization Mechanism for Network Simulation in ns-3 with DCE,Jared S. Ivey,Ph.D. Colloquium,,pads2016.txt
+30,2016,poster,Cerberus: A Three-Phase Based Burst Buffering Aware Scheduler for High Performance Computing,Jiaqi Yan,Ph.D. Colloquium,,pads2016.txt
+30,2016,poster,Contract-Based Emergency and Economic Demand Response Participation of Multi-Tenant Colocation Data Center,Kishwar Ahmed,Ph.D. Colloquium,,pads2016.txt
+30,2016,poster,Intelligent Realtime 3D Simulations,Patrick Lange,Ph.D. Colloquium,,pads2016.txt
+30,2016,poster,Modeling and Designing a Self-Healing PMU Network,Christopher Hannon,Ph.D. Colloquium,,pads2016.txt
+30,2016,session,Keynote 1,Richard M. Fujimoto,,,pads2016.txt
+30,2016,keynote,InfoSymbioticSystems/DDDAS and Large-Scale Dynamic Data and Large-Scale Big Computing for Smart Systems,Frederica Darema,Keynote 1,,pads2016.txt
+30,2016,session,DDDAS,Dong Jin,,,pads2016.txt
+30,2016,paper,An Adaptive Road Traffic Regulation with Simulation and Internet of Things,Shanthini Rajendran; Suresh Rathnaraj Chelladurai; Alex Aravind,DDDAS,,pads2016.txt
+30,2016,paper,Data-Driven Vehicle Trajectory Prediction,Philip Pecher; Michael Hunter; Richard M. Fujimoto,DDDAS,,pads2016.txt
+30,2016,session,Data and Knowledge Discovery for Simulation,Shanthini Rajendran,,,pads2016.txt
+30,2016,paper,GraphPool: A High Performance Data Management For 3D Simulations,Patrick Lange; René Weller; Gabriel Zachmann,Data and Knowledge Discovery for Simulation,,pads2016.txt
+30,2016,paper,Knowledge Discovery for Pareto Based Multiobjective Optimization in Simulation,Patrick Lange; René Weller; Gabriel Zachmann,Data and Knowledge Discovery for Simulation,,pads2016.txt
+30,2016,paper,Coupling Simulation with Machine Learning: A Hybrid Approach for Elderly Discharge Planning,Mahmoud Elbattah; Owen Molloy,Data and Knowledge Discovery for Simulation,,pads2016.txt
+30,2016,session,Crowd and Agent Models,Patrick Lange,,,pads2016.txt
+30,2016,paper,Granular Time Warp Objects,Nazzareno Marziale; Francesco Nobilia; Alessandro Pellegrini; Francesco Quaglia,Crowd and Agent Models,,pads2016.txt
+30,2016,paper,Online Data Extraction for Large-Scale Agent-Based Simulations,Daniel Zehe; Vaisagh Viswanathan; Wentong Cai; Alois C. Knoll,Crowd and Agent Models,,pads2016.txt
+30,2016,paper,A Simulator for Distributed Cache Managementin Friend-to-Friend Networks,Keynan Pratt; Carey L. Williamson,Crowd and Agent Models,,pads2016.txt
+30,2016,paper,Agent-based Simulation Modeling of Low Fertility Trap Hypothesis,Jeongsik Kim; Kasin Ransikarbum; Namhun Kim; Euihyun Paik,Crowd and Agent Models,,pads2016.txt
+30,2016,session,Keynote 2,Christopher D. Carothers,,,pads2016.txt
+30,2016,keynote,The Future of Parallel Discrete Event Simulation,David R. Jefferson,Keynote 2,,pads2016.txt
+30,2016,session,Parallel Simulation 1,David M. Nicol,,,pads2016.txt
+30,2016,paper,A Role-dependent Data-driven Approach for High Density Crowd Behavior Modeling,Mingbi Zhao; Jinghui Zhong; Wentong Cai,Parallel Simulation 1,,pads2016.txt
+30,2016,paper,Towards PDES in a Message-Driven Paradigm: A Preliminary Case Study Using Charm++,Eric Mikida; Nikhil Jain; Laxmikant V. Kalé; Elsa Gonsiorowski; Christopher D. Carothers; Peter D. Barnes Jr.; David R. Jefferson,Parallel Simulation 1,,pads2016.txt
+30,2016,paper,Automatic Generation of Reversible C++ Code and Its Performance in a Scalable Kinetic Monte-Carlo Application,Markus Schordan; Tomas Oppelstrup; David R. Jefferson; Peter D. Barnes Jr.; Daniel J. Quinlan,Parallel Simulation 1,,pads2016.txt
+30,2016,paper,Development and Experimentation of PDES-based Analytic Simulation,Yiping Yao; Dong Meng; Qingjun Qu; Jin Li; Zhiwen Jiang,Parallel Simulation 1,,pads2016.txt
+30,2016,paper,SPOCK: Exact Parallel Kinetic Monte-Carlo on 1.5 Million Tasks,Tomas Oppelstrup; David R. Jefferson; Vasily V. Bulatov; Luis A. Zepeda-Ruiz,Parallel Simulation 1,,pads2016.txt
+30,2016,session,M&S of Software Defined Networks,Peter D. Barnes Jr.,,,pads2016.txt
+30,2016,paper,DSSnet: A Smart Grid Modeling Platform Combining Electrical Power Distribution System Simulation and Software Defined Networking Emulation,Christopher Hannon; Jiaqi Yan; Dong Jin,M&S of Software Defined Networks,,pads2016.txt
+30,2016,paper,Efficient Monte Carlo Evaluation of SDN Resiliency,David M. Nicol; Rakesh Kumar,M&S of Software Defined Networks,,pads2016.txt
+30,2016,paper,Comparing a Scalable SDN Simulation Framework Built on ns-3 and DCE with Existing SDN Simulators and Emulators,Jared S. Ivey; Hemin Yang; Chuanji Zhang; George F. Riley,M&S of Software Defined Networks,,pads2016.txt
+30,2016,session,Parallel Simulation 2,George F. Riley,,,pads2016.txt
+30,2016,paper,Some Properties of Events Executed in Discrete-Event Simulation Models,Philip A. Wilsey,Parallel Simulation 2,,pads2016.txt
+30,2016,paper,An Integrated Interconnection Network Model for Large-Scale Performance Prediction,Kishwar Ahmed; Mohammad Abu Obaida; Jason Liu; Stephan J. Eidenbenz; Nandakishore Santhi; Guillaume Chapuis,Parallel Simulation 2,,pads2016.txt
+30,2016,paper,Modeling a Million-Node Slim Fly Network Using Parallel Discrete-Event Simulation,Noah Wolfe; Christopher D. Carothers; Misbah Mubarak; Robert B. Ross; Philip H. Carns,Parallel Simulation 2,,pads2016.txt
+30,2016,session,M&S Areas and Applications 1,Philip A. Wilsey,,,pads2016.txt
+30,2016,paper,Profiling Energy Consumption in Distributed Simulations,Aradhya Biswas; Richard M. Fujimoto,M&S Areas and Applications 1,,pads2016.txt
+30,2016,paper,A Case Study in Using Discrete-Event Simulation to Improve the Scalability of MG-RAST,Caitlin Ross; Misbah Mubarak; John Jenkins; Philip H. Carns; Christopher D. Carothers; Robert B. Ross; Wei Tang; Wolfgang Gerlach; Folker Meyer,M&S Areas and Applications 1,,pads2016.txt
+30,2016,paper,Automated Memoization for Parameter Studies Implemented in Impure Languages,Mirko Stoffers; Daniel Schemmel; Oscar Soria Dustmann; Klaus Wehrle,M&S Areas and Applications 1,,pads2016.txt
+30,2016,session,M&S Areas and Applications 2,Christopher D. Carothers,,,pads2016.txt
+30,2016,paper,NeMo: A Massively Parallel Discrete-Event Simulation Model for Neuromorphic Architectures,Mark Plagge; Christopher D. Carothers; Elsa Gonsiorowski,M&S Areas and Applications 2,,pads2016.txt
+30,2016,paper,Using DEv-PROMELA for Modelling and Verification of Software,Aznam Yacoub; Maâmar El-Amine Hamri; Claudia S. Frydman,M&S Areas and Applications 2,,pads2016.txt
+30,2016,paper,Extended Driving Simulator for Evaluation of Cooperative Intelligent Transport Systems,Maytheewat Aramrattana; Tony Larsson; Jonas Jansson; Arne Nåbo,M&S Areas and Applications 2,,pads2016.txt
+30,2016,paper,Toward Scalable Whole-Cell Modeling of Human Cells,Arthur P. Goldberg; Yin Hoon Chew; Jonathan R. Karr,M&S Areas and Applications 2,,pads2016.txt
+31,2017,session,Ph.D. Colloquium Keynote,Dong Jin,,,pads2017.txt
+31,2017,keynote,Scholarship and the Modern Professor,Philip A. Wilsey,Ph.D. Colloquium Keynote,,pads2017.txt
+31,2017,session,Ph.D. Colloquium 1,Wentong Cai,,,pads2017.txt
+31,2017,poster,Software reversibility techniques for dependable computing,Davide Cingolani,Ph.D. Colloquium 1,,pads2017.txt
+31,2017,poster,Devising lock/wait-free algorithms for thread coordination in parallel discrete event simulation,Mauro Ianni,Ph.D. Colloquium 1,,pads2017.txt
+31,2017,poster,A modeling and simulation method for multi-layered supply chain management in shipbuilding industries,Yong-Kuk Jeong,Ph.D. Colloquium 1,,pads2017.txt
+31,2017,poster,Abstracting data plane end-to-end latency behavior in a software-defined network,Xin Liu,Ph.D. Colloquium 1,,pads2017.txt
+31,2017,session,Ph.D. Colloquium 2,Philip A. Wilsey,,,pads2017.txt
+31,2017,poster,Adaptive non-blocking coordination algorithms in multi-core platforms,Romolo Marotta,Ph.D. Colloquium 2,,pads2017.txt
+31,2017,poster,A domain-specific modeling language for simulating linked lives,Oliver Reinhardt,Ph.D. Colloquium 2,,pads2017.txt
+31,2017,poster,Hybrid simulation of supply chain,Wen Jun Tan,Ph.D. Colloquium 2,,pads2017.txt
+31,2017,session,Keynote 1,Wentong Cai,,,pads2017.txt
+31,2017,keynote,Towards Simulating the Human Brain,Marc-Oliver Gewaltig,Keynote 1,,pads2017.txt
+31,2017,session,Parallel Simulation I,Richard M. Fujimoto,,,pads2017.txt
+31,2017,paper,Multi-tier Priority Queues and 2-tier Ladder Queue for Managing Pending Events in Sequential and Optimistic Parallel Simulations,Julius Higiro; Meseret Gebre; Dhananjai Madhava Rao,Parallel Simulation I,,pads2017.txt
+31,2017,paper,A Conflict-Resilient Lock-Free Calendar Queue for Scalable Share-Everything PDES Platforms,Romolo Marotta; Mauro Ianni; Alessandro Pellegrini; Francesco Quaglia,Parallel Simulation I,,pads2017.txt
+31,2017,paper,Quantitative Driven Optimization of a Time Warp Kernel,Sounak Gupta; Philip A. Wilsey,Parallel Simulation I,,pads2017.txt
+31,2017,session,Keynote 2,Dong Jin,,,pads2017.txt
+31,2017,keynote,An Integrated Human Decision Making Model under Extended Belief-Desire-Intention Framework,Young-Jun Son,Keynote 2,,pads2017.txt
+31,2017,session,Parallel Simulation II,Dhananjai Madhava Rao,,,pads2017.txt
+31,2017,paper,Dealing with Reversibility of Shared Libraries in PDES,Davide Cingolani; Alessandro Pellegrini; Markus Schordan; Francesco Quaglia; David R. Jefferson,Parallel Simulation II,,pads2017.txt
+31,2017,paper,Exposing Inter-Process Information for Efficient Parallel Discrete Event Simulation of Spatial Stochastic Systems,Jonatan Lindén; Pavol Bauer; Stefan Engblom; Bengt Jonsson,Parallel Simulation II,,pads2017.txt
+31,2017,paper,Efficient Parallel Simulation over Social Contact Network with Skewed Degree Distribution,Yulin Wu; Xiangting Hou; Wen Jun Tan; Zengxiang Li; Wentong Cai,Parallel Simulation II,,pads2017.txt
+31,2017,session,Performance Modeling and Simulation,David M. Nicol,,,pads2017.txt
+31,2017,paper,Power Efficient Distributed Simulation,Richard M. Fujimoto; Michael Hunter; Aradhya Biswas; Mark Jackson; Sabra Neal,Performance Modeling and Simulation,,pads2017.txt
+31,2017,paper,A Performance Model of Composite Synchronization,David M. Nicol,Performance Modeling and Simulation,,pads2017.txt
+31,2017,paper,Durango: Scalable Synthetic Workload Generation for Extreme-Scale Application Performance Modeling and Simulation,Christopher D. Carothers; Jeremy S. Meredith; Mark P. Blanco; Jeffrey S. Vetter; Misbah Mubarak; Justin M. LaPre; Shirley Moore,Performance Modeling and Simulation,,pads2017.txt
+31,2017,session,GPU and Hardware Acceleration,Francesco Quaglia,,,pads2017.txt
+31,2017,paper,Time Warp on the GPU: Design and Assessment,Xinhu Liu; Philipp Andelfinger,GPU and Hardware Acceleration,,pads2017.txt
+31,2017,paper,Performance Characterization of Parallel Discrete Event Simulation on Knights Landing Processor,Barry Williams; Dmitry Ponomarev; Nael B. Abu-Ghazaleh; Philip A. Wilsey,GPU and Hardware Acceleration,,pads2017.txt
+31,2017,paper,PDES-A: a Parallel Discrete Event Simulation Accelerator for FPGAs,Shafiur Rahman; Nael B. Abu-Ghazaleh; Walid A. Najjar,GPU and Hardware Acceleration,,pads2017.txt
+31,2017,session,Simulation Application I: Networking and Communication,Nael B. Abu-Ghazaleh,,,pads2017.txt
+31,2017,paper,Towards Simulating the Communication Behavior of Real-Time Interactive Applications,Tim Humernbrum; Christian Ahlbrand; Sergei Gorlatch,Simulation Application I: Networking and Communication,,pads2017.txt
+31,2017,paper,Simulation of a Software-Defined Network as One Big Switch,Jiaqi Yan; Xin Liu; Dong Jin,Simulation Application I: Networking and Communication,,pads2017.txt
+31,2017,paper,Code-transparent Discrete Event Simulation for Time-accurate Wireless Prototyping,Martin Serror; Jörg Christian Kirchhof; Mirko Stoffers; Klaus Wehrle; James Gross,Simulation Application I: Networking and Communication,,pads2017.txt
+31,2017,session,Modeling and Simulation Methods,Christopher D. Carothers,,,pads2017.txt
+31,2017,paper,Efficient Simulation of Nested Hollow Sphere Intersections: for Dynamically Nested Compartmental Models in Cell Biology,Till Köster; Kalyan S. Perumalla; Adelinde M. Uhrmacher,Modeling and Simulation Methods,,pads2017.txt
+31,2017,paper,GDS: Gradient Based Density Spline Surfaces For Multiobjective Optimization In Arbitrary Simulations,Patrick Lange; René Weller; Gabriel Zachmann,Modeling and Simulation Methods,,pads2017.txt
+31,2017,paper,A Framework for Validation of Network-based Simulation Models: an Application to Modeling Interventions of Pandemics,Sichao Wu; Henning S. Mortveit; Sandeep Gupta,Modeling and Simulation Methods,,pads2017.txt
+31,2017,session,Simulation Application II,Jiaqi Yan,,,pads2017.txt
+31,2017,paper,A Graph Partitioning Algorithm for Parallel Agent-Based Road Traffic Simulation,Yadong Xu; Wentong Cai; David Eckhoff; Suraj Nair; Alois C. Knoll,Simulation Application II,,pads2017.txt
+31,2017,paper,Lightweight WebSIM Rendering Framework Based on Cloud-Baking,Chang Liu; Jinyuan Jia; Qian Zhang; Lei Zhao,Simulation Application II,,pads2017.txt
+31,2017,paper,Analyzing Emergency Evacuation Strategies for Mass Gatherings using Crowd Simulation And Analysis framework: Hajj Scenario,Imran Mahmood; Muhammad Haris; Hessam S. Sarjoughian,Simulation Application II,,pads2017.txt
+31,2017,session,Miscellaneous,Jared S. Ivey,,,pads2017.txt
+31,2017,paper,Online Analysis of Simulation Data with Stream-based Data Mining,Niclas Feldkamp; Sören Bergmann; Steffen Strassburger,Miscellaneous,,pads2017.txt
+31,2017,paper,Spatial and Temporal Charging Infrastructure Planning Using Discrete Event Simulation,Marco Pruckner; Reinhard German; David Eckhoff,Miscellaneous,,pads2017.txt
+31,2017,paper,Automatic State Saving and Rollback in ns-3,Euna Kim; George F. Riley,Miscellaneous,,pads2017.txt
+31,2017,paper,Towards a Benchmark for the Quantitative Evaluation of Traffic Simulators,Priya Toshniwal; Masatoshi Hanai; Elvis S. Liu,Miscellaneous,,pads2017.txt
+32,2018,session,Ph.D. Colloquium,,,,pads2018.txt
+32,2018,poster,Power and energy efficient Time Warp,Stefano Conoci,Ph.D. Colloquium,,pads2018.txt
+32,2018,poster,Performance Prediction of Large Scale Parallel Applications and Systems using HPC Simulation and Analysis based Modeling,Mohammad Abu Obaida,Ph.D. Colloquium,,pads2018.txt
+32,2018,session,TOMACS to PADS Initiative,,,,pads2018.txt
+32,2018,journal,Scalable Cloning on Large-Scale GPU Platforms with Application to Time-Stepped Simulations on Grids,Srikanth B. Yoginath; Kalyan S. Perumalla,TOMACS to PADS Initiative,,pads2018.txt
+32,2018,session,Analysis and Characterization,,,,pads2018.txt
+32,2018,paper,Simulation Study to Identify the Characteristics of Markov Chain Properties,Atiqur Rahman; Peter Kemper,Analysis and Characterization,,pads2018.txt
+32,2018,paper,Sampling Simulation Model Profile Data for Analysis,Patrick Crawford; Peter D. Barnes Jr.; Stephan J. Eidenbenz; Philip A. Wilsey,Analysis and Characterization,,pads2018.txt
+32,2018,paper,An SDN-inspired Model for Faster Network Experimentation,Eder Leão Fernandes; Gianni Antichi; Ignacio Castro; Steve Uhlig,Analysis and Characterization,,pads2018.txt
+32,2018,paper,ML-Aided Simulation: A Conceptual Framework for Integrating Simulation Models with Machine Learning,Mahmoud Elbattah; Owen Molloy,Analysis and Characterization,,pads2018.txt
+32,2018,session,Modeling and Prediction Approaches,,,,pads2018.txt
+32,2018,paper,Performance comparison of Cross Memory Attach capable MPI vs. Multithreaded Optimistic Parallel Simulations,Dhananjai Madhava Rao,Modeling and Prediction Approaches,,pads2018.txt
+32,2018,paper,Parallel Application Performance Prediction Using Analysis Based Models and HPC Simulations,Mohammad Abu Obaida; Jason Liu; Gopinath Chennupati; Nandakishore Santhi; Stephan J. Eidenbenz,Modeling and Prediction Approaches,,pads2018.txt
+32,2018,paper,Formal Abstract Modeling of Dynamic Multiplex Networks,Cristina Ruiz Martin; Gabriel A. Wainer; Adolfo López-Paredes,Modeling and Prediction Approaches,,pads2018.txt
+32,2018,session,Keynote Speech 1,,,,pads2018.txt
+32,2018,keynote,Modeling the Next-Generation High Performance Schedulers,Michela Taufer,Keynote Speech 1,,pads2018.txt
+32,2018,session,Model Execution I,,,,pads2018.txt
+32,2018,paper,The Ultimate Share-Everything PDES System,Mauro Ianni; Romolo Marotta; Davide Cingolani; Alessandro Pellegrini; Francesco Quaglia,Model Execution I,,pads2018.txt
+32,2018,paper,Zero Energy Synchronization of Distributed Simulations,Aradhya Biswas; Richard M. Fujimoto,Model Execution I,,pads2018.txt
+32,2018,paper,A Power Cap Oriented Time Warp Architecture,Stefano Conoci; Davide Cingolani; Pierangelo di Sanzo; Bruno Ciciani; Alessandro Pellegrini; Francesco Quaglia,Model Execution I,,pads2018.txt
+32,2018,paper,Adaptive Ladder Queue: Achieving O(1) Amortized Access Time in Practice,Angelo Furfaro; Ludovica Sacco,Model Execution I,,pads2018.txt
+32,2018,session,Agent-based Simulation and Virtual Environments,,,,pads2018.txt
+32,2018,paper,Comparing Dead Reckoning Algorithms for Distributed Car Simulations,Youfu Chen; Elvis S. Liu,Agent-based Simulation and Virtual Environments,,pads2018.txt
+32,2018,paper,Fast-Forwarding Agent States to Accelerate Microscopic Traffic Simulations,Philipp Andelfinger; Yadong Xu; Wentong Cai; David Eckhoff; Alois C. Knoll,Agent-based Simulation and Virtual Environments,,pads2018.txt
+32,2018,paper,A Binary Search Enhanced Sort-based Interest Matching Algorithm,Tianlin Li; Wenjie Tang; Yiping Yao; Feng Zhu,Agent-based Simulation and Virtual Environments,,pads2018.txt
+32,2018,paper,Evaluation of Conflict Resolution Methods for Agent-Based Simulations on the GPU,Mingyu Yang; Philipp Andelfinger; Wentong Cai; Alois C. Knoll,Agent-based Simulation and Virtual Environments,,pads2018.txt
+32,2018,session,Keynote Speech 2,,,,pads2018.txt
+32,2018,keynote,Runtime Aware Architectures,Mateo Valero Cortés,Keynote Speech 2,,pads2018.txt
+32,2018,session,Hybrid Simulation and Co-Simulation,,,,pads2018.txt
+32,2018,paper,Hybrid Simulation of Dynamic Reaction Networks in Multi-Level Models,Tobias Helms; Pia Wilsdorf; Adelinde M. Uhrmacher,Hybrid Simulation and Co-Simulation,,pads2018.txt
+32,2018,paper,Co-simulation of FMUs and Distributed Applications with SimGrid,Benjamin Camus; Anne-Cécile Orgerie; Martin Quinson,Hybrid Simulation and Co-Simulation,,pads2018.txt
+32,2018,paper,Calling Sequence Calculation for Sequential Co-simulation Master,Slaven Glumac; Zdenko Kovacic,Hybrid Simulation and Co-Simulation,,pads2018.txt
+32,2018,paper,Handling Dynamic Sets of Reactions in Stochastic Simulation Algorithms,Till Köster; Adelinde M. Uhrmacher,Hybrid Simulation and Co-Simulation,,pads2018.txt
+32,2018,session,Model Execution II,,,,pads2018.txt
+32,2018,paper,Granular Cloning: Intra-Object Parallelism in Ensemble Studies,Philip Pecher; John Crittenden; Zhongming Lu; Richard M. Fujimoto,Model Execution II,,pads2018.txt
+32,2018,paper,Porting Event &Cross-State Synchronization to the Cloud,Matteo Principe; Tommaso Tocci; Alessandro Pellegrini; Francesco Quaglia,Model Execution II,,pads2018.txt
+32,2018,paper,Adaptive Methods for Irregular Parallel Discrete Event Simulation Workloads,Eric Mikida; Laxmikant V. Kalé,Model Execution II,,pads2018.txt
+32,2018,paper,Fine-Grained Local Dynamic Load Balancing in PDES,Jonatan Lindén; Pavol Bauer; Stefan Engblom; Bengt Jonsson,Model Execution II,,pads2018.txt
+33,2019,session,Keynote 1,Dong Jin,,,pads2019.txt
+33,2019,keynote,Practical PDES: Using PDES to Better Understand HPC Systems,Robert B. Ross,Keynote 1,,pads2019.txt
+33,2019,session,HPC and Parallel Simulation,Jason Liu,,,pads2019.txt
+33,2019,paper,Analyzing Cost-Performance Tradeoffs of HPC Network Designs under Different Constraints using Simulations,Abhinav Bhatele; Nikhil Jain; Misbah Mubarak; Todd Gamblin,HPC and Parallel Simulation,,pads2019.txt
+33,2019,paper,Scalable Performance Prediction of Codes with Memory Hierarchy and Pipelines,Gopinath Chennupati; Nandakishore Santhi; Stephan J. Eidenbenz,HPC and Parallel Simulation,,pads2019.txt
+33,2019,paper,An Adaptive Non-Blocking GVT Algorithm,Eric Mikida; Laxmikant V. Kalé,HPC and Parallel Simulation,,pads2019.txt
+33,2019,session,Network Simulation/Emulation,Philippe J. Giabbanelli,,,pads2019.txt
+33,2019,paper,Simulation-based Analysis of Network Rules Matching,David M. Nicol,Network Simulation/Emulation,,pads2019.txt
+33,2019,paper,Virtual Time Machine for Reproducible Network Emulation,Jin Chen; Jiang Liu; Tao Huang; Jason Liu,Network Simulation/Emulation,,pads2019.txt
+33,2019,paper,A Distributed Virtual Time System on Embedded Linux for Evaluating Cyber-Physical Systems,Christopher Hannon; Jiaqi Yan; Yuan-An Liu; Dong Jin,Network Simulation/Emulation,,pads2019.txt
+33,2019,session,Agent Based Simulation,Wentong Cai,,,pads2019.txt
+33,2019,paper,CoFluences: Simulating the Spread of Social Influences via a Hybrid Agent-Based/Fuzzy Cognitive Maps Architecture,Philippe J. Giabbanelli; Michele Fattoruso; Max L. Norman,Agent Based Simulation,,pads2019.txt
+33,2019,paper,An Agent-Based Simulation API for Speculative PDES Runtime Environments,Andrea Piccione; Matteo Principe; Alessandro Pellegrini; Francesco Quaglia,Agent Based Simulation,,pads2019.txt
+33,2019,paper,Round-based Super-Individuals - Balancing Speed and Accuracy,Pia Wilsdorf; Maria E. Pierce; Jane Hillston; Adelinde M. Uhrmacher,Agent Based Simulation,,pads2019.txt
+33,2019,paper,Modeling Human Temporal Dynamics in Agent-Based Simulations,James Flamino; Weike Dai; Boleslaw K. Szymanski,Agent Based Simulation,,pads2019.txt
+33,2019,session,Keynote 2,Laxmikant V. Kalé,,,pads2019.txt
+33,2019,keynote,The Post Bandwidth Era: Modeling an Internet Nutrition Label,Anita Nikolich,Keynote 2,,pads2019.txt
+33,2019,session,Applications,Christopher D. Carothers,,,pads2019.txt
+33,2019,paper,Mechanisms for Cell-to-cell and Cell-free Spread of HIV-1 in Cellular Automata Models,Philippe J. Giabbanelli; Cole Freeman; Joshua A. Devita; Nicholas Rosso; Zabrina L. Brumme,Applications,,pads2019.txt
+33,2019,paper,Transitioning Spiking Neural Network Simulators to Heterogeneous Hardware,Quang Anh Pham Nguyen; Philipp Andelfinger; Wentong Cai; Alois C. Knoll,Applications,,pads2019.txt
+33,2019,paper,Scaffolded Training Environment for Physics Programming (STEPP): Modeling High School Physics using Concept Maps and State Machines,Midori Kitagawa; Paul A. Fishwick; Michael Kesden; Mary Urquhart; Rosanna E. Guadagno; Rong Jin; Ngoc Tran; Erik Omogbehin; Aditya Prakash; Priyanka Awaraddi; Baily Hale; Ken Suura; Aniket Raj; James Stanfield; Henry Vo,Applications,,pads2019.txt
+33,2019,session,Ph.D. Colloquium: Lightning Talks,,,,pads2019.txt
+33,2019,poster,Analyzing the effect of virtual time on Blockchain emulation,Xiaoliang Wu,Ph.D. Colloquium: Lightning Talks,,pads2019.txt
+33,2019,poster,In Situ Performance Analysis of Parallel Discrete Event Simulations,Caitlin Ross,Ph.D. Colloquium: Lightning Talks,,pads2019.txt
+33,2019,poster,Higher-level programmability abstraction for distributed speculative PDES systems,Andrea Piccione,Ph.D. Colloquium: Lightning Talks,,pads2019.txt
+33,2019,poster,A new CA Model of HIV using point accepted mutations and cell-free viral transmission,Cole Freeman,Ph.D. Colloquium: Lightning Talks,,pads2019.txt
+33,2019,session,Ph.D. Colloquium: Social and Biological Models,,,,pads2019.txt
+33,2019,poster,Efficient Simulation of Cell-Biological Multi-Level Models,Till Köster,Ph.D. Colloquium: Social and Biological Models,,pads2019.txt
+33,2019,poster,A data-driven computational epidemic modeling to assess the risk of disease outbreaks at global mass gatherings,Sultanah Al-Shammari,Ph.D. Colloquium: Social and Biological Models,,pads2019.txt
+33,2019,poster,Artificial intelligence planning techniques for emulating agents with application in social services and other social simulations,Bart Gajderowicz,Ph.D. Colloquium: Social and Biological Models,,pads2019.txt
+33,2019,poster,Methods for combining Fuzzy Cognitive Maps (FCMs) and Agent-Based Modeling (ABM),Christopher Davis,Ph.D. Colloquium: Social and Biological Models,,pads2019.txt
+33,2019,session,Ph.D. Colloquium: Parallel Simulations and High-Performance Computing,,,,pads2019.txt
+33,2019,poster,CQSim: An Event-Driven HPC Scheduling Simulator,Yuping Fan,Ph.D. Colloquium: Parallel Simulations and High-Performance Computing,,pads2019.txt
+33,2019,poster,Transparent techniques for improved PDES programmability provisioning,Matteo Principe,Ph.D. Colloquium: Parallel Simulations and High-Performance Computing,,pads2019.txt
+33,2019,poster,Adaptive Techniques for Scalable Optimistic Parallel Discrete Event Simulation,Eric Mikida,Ph.D. Colloquium: Parallel Simulations and High-Performance Computing,,pads2019.txt
+33,2019,poster,Towards simulating Exascale HPC Systems,Xin Wang,Ph.D. Colloquium: Parallel Simulations and High-Performance Computing,,pads2019.txt
+33,2019,poster,Parallel Simulations of Train Communication Network,Xin Liu,Ph.D. Colloquium: Parallel Simulations and High-Performance Computing,,pads2019.txt
+33,2019,session,Ph.D. Colloquium: Machine Learning,,,,pads2019.txt
+33,2019,poster,"Statistical Modeling Based Online Prediction, Detection and Classification of Anomalies in Distribution Power Grids",Christopher Hannon,Ph.D. Colloquium: Machine Learning,,pads2019.txt
+33,2019,poster,Enabling Generalizable Machine Learned Scientific Named Entity Recognition,Roselyne Tchoua,Ph.D. Colloquium: Machine Learning,,pads2019.txt
+33,2019,session,Network Simulation/Emulation II,Navonil Mustafee,,,pads2019.txt
+33,2019,paper,Fit Fly: A Case Study on Interconnect Innovation through Parallel Simulation,Neil McGlohon; Noah Wolfe; Misbah Mubarak; Christopher D. Carothers,Network Simulation/Emulation II,,pads2019.txt
+33,2019,paper,Virtual-Time-Accelerated Emulation for Blockchain Network and Application Evaluation,Xiaoliang Wu; Jiaqi Yan; Dong Jin,Network Simulation/Emulation II,,pads2019.txt
+33,2019,paper,Modeling and Analysis of Application Interference on Dragonfly+,Yao Kang; Xin Wang; Neil McGlohon; Misbah Mubarak; Sudheer Chunduri; Zhiling Lan,Network Simulation/Emulation II,,pads2019.txt
+33,2019,session,Modeling Methodology,Zhiling Lan,,,pads2019.txt
+33,2019,paper,From Effects to Causes: Reversible Simulation and Reverse Exploration of Microscopic Traffic Models,Philipp Andelfinger; Jordan Ivanchev; David Eckhoff; Wentong Cai; Alois C. Knoll,Modeling Methodology,,pads2019.txt
+33,2019,paper,Capturing and Reporting Provenance Information of Simulation Studies Based on an Artifact-Based Workflow Approach,Andreas Ruscheinski; Pia Wilsdorf; Marcus Dombrowsky; Adelinde M. Uhrmacher,Modeling Methodology,,pads2019.txt
+33,2019,paper,Using Scientific Visualization Techniques to Visualize Parallel Network Simulations,Caitlin Ross; Noah Wolfe; Mark Plagge; Christopher D. Carothers; Misbah Mubarak; Robert B. Ross,Modeling Methodology,,pads2019.txt
+33,2019,paper,Proactive Service Recovery in Emergency Departments: A Hybrid Modelling Approach using Forecasting and Real-Time Simulation,Alison Harper; Navonil Mustafee,Modeling Methodology,,pads2019.txt
+34,2020,session,Simulations and Artificial Intelligence,Piper Jackson,,,pads2020.txt
+34,2020,paper,A Method for Robustness Optimization Using Generative Adversarial Networks,Sören Bergmann; Niclas Feldkamp; Florian Conrad; Steffen Strassburger,Simulations and Artificial Intelligence,,pads2020.txt
+34,2020,paper,ABIDES: Towards High-Fidelity Multi-Agent Market Simulation,David Byrd; Maria Hybinette; Tucker Hybinette Balch,Simulations and Artificial Intelligence,,pads2020.txt
+34,2020,session,Parallel Discrete Event Simulations,Dhananjai Madhava Rao,,,pads2020.txt
+34,2020,paper,Approximated Rollbacks,Matteo Principe; Andrea Piccione; Alessandro Pellegrini; Francesco Quaglia,Parallel Discrete Event Simulations,,pads2020.txt
+34,2020,paper,Demand-Driven PDES: Exploiting Locality in Simulation Models,Ali Eker; Barry Williams; Kenneth Chiu; Dmitry Ponomarev,Parallel Discrete Event Simulations,,pads2020.txt
+34,2020,paper,Exploiting Inter-Processor-Interrupts for Virtual-Time Coordination in Speculative Parallel Discrete Event Simulation,Emiliano Silvestri; Cristian Milia; Romolo Marotta; Alessandro Pellegrini; Francesco Quaglia,Parallel Discrete Event Simulations,,pads2020.txt
+34,2020,session,Keynote 1,Simon J. E. Taylor,,,pads2020.txt
+34,2020,keynote,System and Application Performance Modeling and Simulation in the AI Era,Adolfy Hoisie,Keynote 1,,pads2020.txt
+34,2020,session,Accelerating Simulations,Christopher D. Carothers,,,pads2020.txt
+34,2020,paper,Fast-Forwarding of Vehicle Clusters in Microscopic Traffic Simulations,Philipp Andelfinger; David Eckhoff; Wentong Cai; Alois C. Knoll,Accelerating Simulations,,pads2020.txt
+34,2020,paper,Optimizing Discrete Simulations of the Spread of HIV-1 to Handle Billions of Cells on a Workstation,Philippe J. Giabbanelli; Joshua A. Devita; Till Köster; Jared A. Kohrt,Accelerating Simulations,,pads2020.txt
+34,2020,paper,Runtime Abstraction-Level Conversion of Discrete-Event Wafer-fabrication Models for Simulation Acceleration,Moon Gi Seok; Chew Wye Chan; Wentong Cai; Hessam S. Sarjoughian; Daejin Park,Accelerating Simulations,,pads2020.txt
+34,2020,session,Large-Scale and Energy-Efficient Computing,Jason Liu,,,pads2020.txt
+34,2020,paper,Autonomic Power Management in Speculative Simulation Runtime Environments,Stefano Conoci; Mauro Ianni; Romolo Marotta; Alessandro Pellegrini,Large-Scale and Energy-Efficient Computing,,pads2020.txt
+34,2020,paper,Simulation of Auction Mechanism Model for Energy-Efficient High Performance Computing,Kishwar Ahmed; Samia Tasnim; Kazutomo Yoshii,Large-Scale and Energy-Efficient Computing,,pads2020.txt
+34,2020,paper,Evaluation of Link Failure Resilience in Multirail Dragonfly-Class Networks through Simulation,Neil McGlohon; Robert B. Ross; Christopher D. Carothers,Large-Scale and Energy-Efficient Computing,,pads2020.txt
+34,2020,session,Agent-Based Models,Alessandro Pellegrini,,,pads2020.txt
+34,2020,paper,Pedal to the Bare Metal: Road Traffic Simulation on FPGAs Using High-Level Synthesis,Jiajian Xiao; Görkem Kilinç; Philipp Andelfinger; David Eckhoff; Wentong Cai; Alois C. Knoll,Agent-Based Models,,pads2020.txt
+34,2020,paper,Efficient Direct Agent Interaction in Optimistic Distributed Multi-Agent-System Simulations,Shuyi Chen; Masatoshi Hanai; Zhengchang Hua; Nikos Tziritas; Georgios Theodoropoulos,Agent-Based Models,,pads2020.txt
+34,2020,paper,"An Agent-Based Model of Crowd Evacuation: Combining Individual, Social and Technological Aspects",Kashif Zia; Alois Ferscha,Agent-Based Models,,pads2020.txt
+34,2020,paper,Probing the Performance of the Edinburgh Bike Sharing System using SSTL,Justin Noah Kreikemeyer; Jane Hillston; Adelinde M. Uhrmacher,Agent-Based Models,,pads2020.txt
+34,2020,session,Keynote 2 and Panel,Philippe J. Giabbanelli,,,pads2020.txt
+34,2020,keynote,High Performance Simulations to Support Real-time COVID19 Response,Madhav V. Marathe,Keynote 2 and Panel,,pads2020.txt
+34,2020,panel,How will the Coronavirus (SARS-CoV-2) Change Modeling & Simulation?,Paul A. Fishwick (moderator); Madhav V. Marathe; David Fishwick; Nigel Gilbert; Andreas Tolk; David Bell; Navonil Mustafee,Keynote 2 and Panel,,pads2020.txt
+34,2020,session,Ph.D. Colloquium,Dong Jin,,,pads2020.txt
+34,2020,keynote,Keynote of the Ph.D. Colloquium,Adelinde M. Uhrmacher,Ph.D. Colloquium,,pads2020.txt
+34,2020,poster,Simulations in Health Behavior Research and Interventions,Samvel Mkhitaryan,Ph.D. Colloquium,,pads2020.txt
+34,2020,poster,"NorthCOVID-19: A Comprehensive Model for Thunder Bay Regional Health Sciences Centre, Ontario",Andrew Fisher,Ph.D. Colloquium,,pads2020.txt
+34,2020,poster,Investigating Cloud-Based Distributed Simulation for Large-Scale Systems,Nura Tijjani Abubakar,Ph.D. Colloquium,,pads2020.txt
+34,2020,poster,Real-time Decision Making for Manufacturing Processes Using Deep Reinforcement Learning,Timo P. Gros,Ph.D. Colloquium,,pads2020.txt
+34,2020,session,Network Models and Emulation,Kishwar Ahmed,,,pads2020.txt
+34,2020,paper,Partial Evaluation via Code Generation for Static Stochastic Reaction Network Models,Till Köster; Tom Warnke; Adelinde M. Uhrmacher,Network Models and Emulation,,pads2020.txt
+34,2020,paper,Precise Virtual Time Advancement for Network Emulation,Vignesh Babu; David M. Nicol,Network Models and Emulation,,pads2020.txt
+34,2020,paper,Parallel Simulation of Quantum Key Distribution Networks,Xiaoliang Wu; Bo Zhang; Dong Jin,Network Models and Emulation,,pads2020.txt
+34,2020,session,Reproducibility Reports,,,,pads2020.txt
+34,2020,paper,Reproducibility Report for the Paper: Approximated Rollbacks,Jiajian Xiao,Reproducibility Reports,,pads2020.txt
+34,2020,paper,Reproducibility Report for the Paper: : Optimizing DiscreteSimulations of the Spread of HIV-1 to Handle Billions of Cells ona Workstation,Andrea Piccione,Reproducibility Reports,,pads2020.txt
+34,2020,paper,Reproducibility Report for the Paper: Probing the Performance of the Edinburgh Bike Sharing System using SSTL,Matteo Principe,Reproducibility Reports,,pads2020.txt
+34,2020,paper,Reproducibility Report for the Paper: Partial Evaluation via Code Generation for Static Stochastic Reaction Network Models,Stefano Carnà,Reproducibility Reports,,pads2020.txt
+35,2021,session,Machine Learning and Simulation,Nathalie Japkowicz,,,pads2021.txt
+35,2021,paper,Data-driven Microscopic Traffic Modelling and Simulation using Dynamic LSTM,Htet Naing; Wentong Cai; Nan Hu; Tiantian Wu; Liang Yu,Machine Learning and Simulation,,pads2021.txt
+35,2021,paper,Comparing Implementations of Cellular Automata as Images: A Novel Approach to Verification by Combining Image Processing and Machine Learning,Maciej K. Wozniak; Philippe J. Giabbanelli,Machine Learning and Simulation,,pads2021.txt
+35,2021,paper,Differentiable Agent-Based Simulation for Gradient-Guided Simulation-Based Optimization,Philipp Andelfinger,Machine Learning and Simulation,,pads2021.txt
+35,2021,session,Agent-Based Models,Derek Groen,,,pads2021.txt
+35,2021,paper,Multi-Agent Systems and Digital Twins for Smarter Cities,Thomas Clemen; Nima Ahmady-Moghaddam; Ulfia A. Lenfers; Florian Ocker; Daniel Osterholz; Jonathan Ströbele; Daniel Glake,Agent-Based Models,,pads2021.txt
+35,2021,paper,Causality and Consistency of State Update Schemes in Synchronous Agent-based Simulations,Wen Jun Tan; Philipp Andelfinger; David Eckhoff; Wentong Cai; Alois C. Knoll,Agent-Based Models,,pads2021.txt
+35,2021,paper,When the Wisdom of Crowd is Able to Overturn an Unpopular Norm? Lessons Learned from an Agent-Based Simulation,Kashif Zia; Umar Farooq; Alois Ferscha,Agent-Based Models,,pads2021.txt
+35,2021,session,Keynote 1,Saikou Diallo,,,pads2021.txt
+35,2021,keynote,"Music, Biology, and Math: An Evolutionary Play in the Ecological Theater",Jon C. Cline,Keynote 1,,pads2021.txt
+35,2021,session,Ph.D. Colloquium: Parallel Computing,Hamdi Kavak,,,pads2021.txt
+35,2021,poster,Threading Event Scheduling in Discrete Event Simulations,Brandon Waddell; James Leathrum,Ph.D. Colloquium: Parallel Computing,,pads2021.txt
+35,2021,poster,Towards Parallel DEVS Simulation Executions on Heterogeneous Platforms,Guillermo Trabes; Veronica Gil-Costa; Gabriel A. Wainer,Ph.D. Colloquium: Parallel Computing,,pads2021.txt
+35,2021,poster,Integrating I/O Time to Virtual Time System for High Fidelity Container-Based Network Emulation,Gong Chen; Dong Jin,Ph.D. Colloquium: Parallel Computing,,pads2021.txt
+35,2021,session,Ph.D. Colloquium: Agent-Based Modeling,Hamdi Kavak,,,pads2021.txt
+35,2021,poster,Simulating Urban Shrinkage in Detroit via Agent-Based Modeling,Na Jiang; Andrew Crooks; Wenjing Wang; Yichun Xie,Ph.D. Colloquium: Agent-Based Modeling,,pads2021.txt
+35,2021,poster,BEAUT: An Explainable Deep Learning Model for Agent-Based Populations with Poor Data,Andrew Fisher; Bart Gajderowicz; Eric Latimer; Tim Aubry; Vijay Kumar Mago,Ph.D. Colloquium: Agent-Based Modeling,,pads2021.txt
+35,2021,poster,Explainable models with feature selection and cooperative game theory,Gayane Grigoryan; Andrew Collins,Ph.D. Colloquium: Agent-Based Modeling,,pads2021.txt
+35,2021,poster,Computational Modeling of the Social Complexity in Göbekli Tepe,Niloofar Bagheri-Jebelli,Ph.D. Colloquium: Agent-Based Modeling,,pads2021.txt
+35,2021,session,Ph.D. Colloquium: Advanced Techniques in Modeling & Simulation,Hamdi Kavak,,,pads2021.txt
+35,2021,poster,5G New Radio Wireless Channel Sounding using Machine Learning,Ben Earle; Ala'A Al-Habashna; Gabriel A. Wainer,Ph.D. Colloquium: Advanced Techniques in Modeling & Simulation,,pads2021.txt
+35,2021,poster,Epistemology and Ontology using Experimental Frames,Talal Qamar; Gabriel A. Wainer,Ph.D. Colloquium: Advanced Techniques in Modeling & Simulation,,pads2021.txt
+35,2021,poster,Natural Language Understanding in Support of Semi-Automatic Model Development,David Shuttleworth; Jose Padilla,Ph.D. Colloquium: Advanced Techniques in Modeling & Simulation,,pads2021.txt
+35,2021,poster,Increasing speed and granularity of product-based scenario development through Fuzzy Cognitive system modeling and Machine Learning,Christopher Davis,Ph.D. Colloquium: Advanced Techniques in Modeling & Simulation,,pads2021.txt
+35,2021,session,Breakfast with the Editor 1,Philippe J. Giabbanelli,,,pads2021.txt
+35,2021,invited,Breakfast with the editor 1,Anthony Chang,Breakfast with the Editor 1,,pads2021.txt
+35,2021,session,Breakfast with the Editor 2,Krzysztof J. Rechowicz,,,pads2021.txt
+35,2021,invited,Breakfast with the editor 2,Navonil Mustafee,Breakfast with the Editor 2,,pads2021.txt
+35,2021,session,Advances in Simulation Execution,Dhananjai Madhava Rao,,,pads2021.txt
+35,2021,paper,Speculative Parallel Execution for Local Timestepping,Maximilian H. Bremer; John Bachan; Cy P. Chan; Clint Dawson,Advances in Simulation Execution,,pads2021.txt
+35,2021,paper,Load-Aware Dynamic Time Synchronization in Parallel Discrete Event Simulation,Ali Eker; Yehia Arafa; Abdel-Hameed A. Badawy; Nandakishore Santhi; Stephan J. Eidenbenz; Dmitry Ponomarev,Advances in Simulation Execution,,pads2021.txt
+35,2021,paper,A Parallel Hierarchical Sort-based Interest Matching Algorithm,Wenjie Tang; Yiping Yao; Feng Zhu; Bin Chen; Wentong Cai,Advances in Simulation Execution,,pads2021.txt
+35,2021,session,Distributed Environments,Christopher D. Carothers,,,pads2021.txt
+35,2021,paper,An IoT-oriented Multiple Data Replicas Placement Strategy in Hybrid Fog-Cloud Environment,Noura Ben Salah; Narjès Bellamine Ben Saoud,Distributed Environments,,pads2021.txt
+35,2021,paper,Hot Area Targeting Dead Reckoning for Distributed Virtual Environments,Youfu Chen; Wentong Cai; Elvis S. Liu,Distributed Environments,,pads2021.txt
+35,2021,session,Keynote 2,Andreas Tolk,,,pads2021.txt
+35,2021,keynote,The Digital Patient and the Digital Neighborhood: Implications for Modeling and Simulation in Healthcare,C. Donald Combs,Keynote 2,,pads2021.txt
+35,2021,session,Discrete Event Simulations,Rhys Goldstein,,,pads2021.txt
+35,2021,paper,DEVS-based Evaluation of UAVs-based Target-search Strategies in Realistically-modeled Missions,Juan Bautista Bordón-Ruiz; Eva Besada-Portas; José Luis Risco-Martín; José Antonio López Orozco,Discrete Event Simulations,,pads2021.txt
+35,2021,paper,High-Performance PDES on Manycore Clusters,Barry Williams; Ali Eker; Kenneth Chiu; Dmitry Ponomarev,Discrete Event Simulations,,pads2021.txt
+35,2021,paper,COSIDIA: An Approach for Real-Time Parallel Discrete Event Simulations Tailored for Wireless Networks,Christina Obermaier; Raphael Riebl; Christian Facchi; Ali H. Al-Bayatti; Sarmad Ullah Khan,Discrete Event Simulations,,pads2021.txt
+35,2021,session,Reproducibility Reports,,,,pads2021.txt
+35,2021,paper,"Reproducibility Report for the Paper: ""Differentiable Agent-Based Simulation for Gradient-Guided Simulation-Based Optimization""",Emilio Incerto; Matteo Principe,Reproducibility Reports,,pads2021.txt
+36,2022,paper,Resource-Mediated Consensus Formation,Omar Malik; James Flamino; Boleslaw K. Szymanski,,,pads2022.txt
+36,2022,session,Keynote 1,Kalyan S. Perumalla,,,pads2022.txt
+36,2022,keynote,Community Research Priorities for Next-Generation Scientific Computing and Parallel Discrete Event Simulation,Hal Finkel,Keynote 1,,pads2022.txt
+36,2022,session,Paper Session 1,Philipp Andelfinger,,,pads2022.txt
+36,2022,paper,Temporally synchronized emulation of devices with simulation of networks,Vignesh Babu; David M. Nicol,Paper Session 1,,pads2022.txt
+36,2022,paper,Adaptive Partitioning for Distributed Multi-Agent Simulations,Daniel Glake; Florian Ocker; Ulfia A. Lenfers; Thomas Clemen,Paper Session 1,,pads2022.txt
+36,2022,session,TOMACS Session 1,Francesco Quaglia,,,pads2022.txt
+36,2022,journal,Modeling Resources to Simulate Business Process Reliability,Paolo Bocciarelli; Andrea D'Ambrogio; Andrea Giglio; Emiliano Paglia,TOMACS Session 1,,pads2022.txt
+36,2022,journal,Reflective Nested Simulations Supporting Optimizations within Sequential Railway Traffic Simulators,Roman Divis; Antonín Kavicka,TOMACS Session 1,,pads2022.txt
+36,2022,session,Tutorial 1,Dong Jin,,,pads2022.txt
+36,2022,talk,"Tutorial: Introduction to SeQUeNCe, a Customizable Discrete-Event Simulator of Quantum Networks",Rajkumar Kettimuthu; Joaquin Chung; Alexander Kolar,Tutorial 1,,pads2022.txt
+36,2022,session,Ph.D. Colloquium Keynote,Christopher D. Carothers,,,pads2022.txt
+36,2022,keynote,Leveraging Discrete-event Simulations in Advanced Network and Storage Systems Co-Design,Misbah Mubarak,Ph.D. Colloquium Keynote,,pads2022.txt
+36,2022,session,Ph.D. Colloquium 1,Neil McGlohon,,,pads2022.txt
+36,2022,poster,Addressing White-box Modeling and Simulation Challenges in Parallel Computing,Ayesha Afzal; Gerhard Wellein; Georg Hager,Ph.D. Colloquium 1,,pads2022.txt
+36,2022,poster,Explainable Artificial Intelligence: Requirements for Explainability,Gayane Grigoryan,Ph.D. Colloquium 1,,pads2022.txt
+36,2022,poster,Data Assimilation of Opinion Dynamics Based on Particle Filter,Jiefan Zhu; Wenjie Tang; Haoming Zhang,Ph.D. Colloquium 1,,pads2022.txt
+36,2022,poster,Towards an Open Repository for Reproducible Performance Comparison of Parallel and Distributed Discrete-Event Simulators,Till Köster; Adelinde M. Uhrmacher; Philipp Andelfinger,Ph.D. Colloquium 1,,pads2022.txt
+36,2022,session,Keynote 2,Kalyan S. Perumalla,,,pads2022.txt
+36,2022,keynote,Modeling and Simulating Social Systems,Boleslaw K. Szymanski,Keynote 2,,pads2022.txt
+36,2022,session,Paper Session 2,Till Köster,,,pads2022.txt
+36,2022,paper,A Data-Driven Approach for Pedestrian Intention Prediction in Large Public Places,Bo Zhang; Jinghui Zhong; Wentong Cai,Paper Session 2,,pads2022.txt
+36,2022,paper,Integrating I/O Time to Virtual Time System for High Fidelity Container-based Network Emulation,Gong Chen; Zheng Hu; Dong Jin,Paper Session 2,,pads2022.txt
+36,2022,session,Tutorial 2,Peter D. Barnes Jr.,,,pads2022.txt
+36,2022,talk,Tutorial: Introduction to the HELICS Co-Simulation Platform for Multi-System Modeling and Simulation,Trevor Hardy; Dheepak Krishnamurthy,Tutorial 2,,pads2022.txt
+36,2022,session,CPS Panel,Kalyan S. Perumalla,,,pads2022.txt
+36,2022,panel,M&S for Industrial Cyber-Physical Systems,Juan Lopez Jr. (moderator); Kenneth Carnes; Pini Huber; Donald Reising,CPS Panel,,pads2022.txt
+36,2022,session,Ph.D. Colloquium 2,Neil McGlohon,,,pads2022.txt
+36,2022,poster,ACESO: A 3D Agent-Based Simulation of the Interaction Between Immune and Tumor Cells,Alexander R. Webber; Simon R. Phillpot; Duy T. Nguyen; Eric O. McGhee; W. Gregory Sawyer; Paul D. Gader,Ph.D. Colloquium 2,,pads2022.txt
+36,2022,poster,Effective simulation of on-demand mobility services,Grace O. Kagho,Ph.D. Colloquium 2,,pads2022.txt
+36,2022,poster,Simulation of Entanglement Generation and Distribution - Towards Practical Quantum Networks,Allen Zang,Ph.D. Colloquium 2,,pads2022.txt
+36,2022,poster,Comparing Different Event Set Management Strategies in Speculative PDES,Andrea Piccione,Ph.D. Colloquium 2,,pads2022.txt
+36,2022,poster,Formal Methods for Modeling and Simulation of Emergent Behavior in Complex Adaptive Systems,Daniel Foguelman,Ph.D. Colloquium 2,,pads2022.txt
+36,2022,poster,Cyber-Physical Simulation Testbed for MadIoT Attack Detection and Mitigation,Gong Chen; Yanfeng Qu; Dong Jin,Ph.D. Colloquium 2,,pads2022.txt
+36,2022,session,Paper Session 3,Dhananjai Madhava Rao,,,pads2022.txt
+36,2022,paper,Hyperparameter Tunning in Simulation-based Optimization for Adaptive Digital-Twin Abstraction Control of Smart Manufacturing System,Moon Gi Seok; Wen Jun Tan; Boyi Su; Wentong Cai,Paper Session 3,,pads2022.txt
+36,2022,paper,Evaluating Performance of Spintronics-Based Spiking Neural Network Chips using Parallel Discrete Event Simulation,Elkin Cruz-Camacho; Siyuan Qian; Ankit Shukla; Neil McGlohon; Shaloo Rakheja; Christopher D. Carothers,Paper Session 3,,pads2022.txt
+36,2022,paper,Spatial/Temporal Locality-based Load-sharing in Speculative Discrete Event Simulation on Multi-core Machines,Federica Montesano; Romolo Marotta; Francesco Quaglia,Paper Session 3,,pads2022.txt
+36,2022,paper,Speculative Distributed Simulation of Very Large Spiking Neural Networks,Adriano Pimpini; Andrea Piccione; Bruno Ciciani; Alessandro Pellegrini,Paper Session 3,,pads2022.txt
+36,2022,session,Invited Papers,Margaret Loper,,,pads2022.txt
+36,2022,paper,Applying AI Deep Learning to the DOD's big simulation and training projects,Roger Smith,Invited Papers,,pads2022.txt
+36,2022,paper,Challenges in Simulating Communication Systems: State of the art and open challenges in simulating network and communications systems,Peter D. Barnes Jr.,Invited Papers,,pads2022.txt
+36,2022,paper,Applied Mathematics Challenge: Simulation of Power Electronics in Future Power Grid,Suman Debnath; Phani R. V. Marthi; Jongchan Choi,Invited Papers,,pads2022.txt
+36,2022,session,Tutorial 3,Christopher D. Carothers,,,pads2022.txt
+36,2022,talk,"Tutorial: Introduction to AIHWKIT, a Simulation Platform for Next Generation Analog AI Hardware Acceleration",Kaoutar El Maghraoui,Tutorial 3,,pads2022.txt
+36,2022,session,TOMACS Session 2,Francesco Quaglia,,,pads2022.txt
+36,2022,journal,ChunkedTejas: A Chunking-based Approach to Parallelizing a Trace-Driven Architectural Simulator,Rajshekar Kalayappan; Avantika Chhabra; Smruti R. Sarangi,TOMACS Session 2,,pads2022.txt
+36,2022,journal,Inhomogeneous CTMC Birth-and-Death Models Solved by Uniformization with Steady-State Detection,Maciej Rafal Burak; Przemyslaw Korytkowski,TOMACS Session 2,,pads2022.txt
+36,2022,journal,A Language for Agent-based Discrete-event Modeling and Simulation of Linked Lives,Oliver Reinhardt; Tom Warnke; Adelinde M. Uhrmacher,TOMACS Session 2,,pads2022.txt
+36,2022,session,Reproducibility Reports,,,,pads2022.txt
+36,2022,paper,"Reproducibility Report for the Paper: ""Spatial/Temporal Locality-based Load-sharing in Speculative Discrete Event Simulation on Multi-core Machines""",Till Köster,Reproducibility Reports,,pads2022.txt
+36,2022,paper,"Reproducibility Report for the Paper: ""Evaluating Performance of Spintronics-Based Spiking Neural Network Chips using Parallel Discrete Event Simulation""",Adriano Pimpini,Reproducibility Reports,,pads2022.txt
+36,2022,paper,"Reproducibility Report for the Paper: ""Speculative Distributed Simulation of Very Large Spiking Neural Networks""",Till Köster,Reproducibility Reports,,pads2022.txt
+37,2023,session,Keynote,Christopher D. Carothers,,,pads2023.txt
+37,2023,keynote,Research Opportunities in Simulation and Artificial Intelligence (AI),Kalyan S. Perumalla,Keynote,,pads2023.txt
+37,2023,session,Simulation Methodology,Steffen Strassburger,,,pads2023.txt
+37,2023,paper,Zero Lookahead? Zero Problem. The Window Racer Algorithm,Philipp Andelfinger; Till Köster; Adelinde M. Uhrmacher,Simulation Methodology,,pads2023.txt
+37,2023,paper,"Towards Discrete-Event, Aggregating, and Relational Control Interfaces for Traffic Simulation",Zhuoxiao Meng; Anibal Siguenza-Torres; Mingyue Gao; Margherita Grossi; Alexander Wieder; Xiaorui Du; Stefano Bortoli; Christoph Sommer; Alois C. Knoll,Simulation Methodology,,pads2023.txt
+37,2023,session,Network Simulation,Jason Liu,,,pads2023.txt
+37,2023,paper,Workload Interference Prevention with Intelligent Routing and Flexible Job Placement on Dragonfly,Yao Kang; Xin Wang; Zhiling Lan,Network Simulation,,pads2023.txt
+37,2023,paper,Enhancing Fidelity of P4-Based Network Emulation with a Lightweight Virtual Time System,Gong Chen; Zheng Hu; Dong Jin,Network Simulation,,pads2023.txt
+37,2023,session,Ph.D. Colloquium,Alessandro Pellegrini,,,pads2023.txt
+37,2023,poster,Towards a Performance-Aware Partitioning Algorithm for Cloud-Based Microscopic Vehicle Traffic Simulations,Anibal Siguenza-Torres; Wentong Cai; Alois C. Knoll,Ph.D. Colloquium,,pads2023.txt
+37,2023,poster,Efficient Execution for Domain Specific Languages: Comparing Two Approaches for Demography and Cellular Biology,Till Köster; Adelinde M. Uhrmacher,Ph.D. Colloquium,,pads2023.txt
+37,2023,poster,Autonomous Agent for Beyond Visual Range Air Combat: A Deep Reinforcement Learning Approach,Joao P. A. Dantas; Marcos R. O. A. Máximo; Takashi Yoneyama,Ph.D. Colloquium,,pads2023.txt
+37,2023,poster,"Storage System Trace Characterization, Compression, and Synthesis using Machine Learning - An Extended Abstract",Pratik Poudel,Ph.D. Colloquium,,pads2023.txt
+37,2023,poster,Combining Power Simulation and Programmable Network Emulation for Smart Grid Security Application Evaluation,Gong Chen; Zheng Hu; Yanfeng Qu; Dong Jin,Ph.D. Colloquium,,pads2023.txt
+37,2023,poster,DeepSim: A Transformer Based Model For Fast Simulation And Exploring Computer System Design Space,Hamed Najafi; Xiaoyang Lu,Ph.D. Colloquium,,pads2023.txt
+37,2023,poster,Exploring Machine Learning Models with Spatial-Temporal Information for Interconnect Network Traffic Forecasting,Xiongxiao Xu,Ph.D. Colloquium,,pads2023.txt
+37,2023,poster,A Study of Simulating Heterogeneous Workloads on Large-scale Interconnect Network,Xin Wang,Ph.D. Colloquium,,pads2023.txt
+37,2023,poster,Towards accessible Parallel Discrete Event Simulation of Spiking Neural Networks,Adriano Pimpini,Ph.D. Colloquium,,pads2023.txt
+37,2023,session,Cyber-Physical System Simulation,Zhiling Lan,,,pads2023.txt
+37,2023,paper,Equipment-centric Data-driven Reliability Assessment of Complex Manufacturing Systems,Jonas Friederich; Wentong Cai; Boon-Ping Gan; Sanja Lazarova-Molnar,Cyber-Physical System Simulation,,pads2023.txt
+37,2023,paper,Automatic Model Generation and Data Assimilation Framework for Cyber-Physical Production Systems,Wen Jun Tan; Moon Gi Seok; Wentong Cai,Cyber-Physical System Simulation,,pads2023.txt
+37,2023,session,Tutorial,Dong Jin,,,pads2023.txt
+37,2023,talk,"Tutorial: Introduction to SeQUeNCe, a Customizable Discrete-Event Simulator of Quantum Networks",Rajkumar Kettimuthu; Alexander Kolar,Tutorial,,pads2023.txt
+37,2023,session,Simulation from Theory to Practice,Georgios Theodoropoulos,,,pads2023.txt
+37,2023,paper,Hybrid Speculative Synchronisation for Parallel Discrete Event Simulation,Andrea Piccione; Philipp Andelfinger; Alessandro Pellegrini,Simulation from Theory to Practice,,pads2023.txt
+37,2023,paper,From Explainable AI to Explainable Simulation: Using Machine Learning and XAI to understand System Robustness,Niclas Feldkamp; Steffen Strassburger,Simulation from Theory to Practice,,pads2023.txt
+37,2023,paper,Effective Access to the Committed Global State in Speculative Parallel Discrete Event Simulation on Multi-core Machines,Romolo Marotta; Federica Montesano; Francesco Quaglia,Simulation from Theory to Practice,,pads2023.txt
+37,2023,paper,SymBChainSim: A Novel Simulation Tool for Dynamic and Adaptive Blockchain Management and its Trilemma Tradeoff,Georgios Diamantopoulos; Rami Bahsoon; Nikos Tziritas; Georgios Theodoropoulos,Simulation from Theory to Practice,,pads2023.txt
+37,2023,session,Best of TOMACS,Philipp Andelfinger,,,pads2023.txt
+37,2023,journal,A General Framework to Simulate Diffusions with Discontinuous Coefficients and Local Times,Kailin Ding; Zhenyu Cui,Best of TOMACS,,pads2023.txt
+37,2023,journal,Simulating the Impact of Dynamic Rerouting on Metropolitan-Scale Traffic Systems,Cy P. Chan; Anu Kuncheria; Jane MacFarlane,Best of TOMACS,,pads2023.txt
+37,2023,journal,Virtual Time III: Unification of Conservative and Optimistic Synchronization,David R. Jefferson; Peter D. Barnes Jr.,Best of TOMACS,,pads2023.txt
+37,2023,session,Short Papers,Hui Lin,,,pads2023.txt
+37,2023,paper,Hybrid PDES Simulation of HPC Networks Using Zombie Packets,Elkin Cruz-Camacho; Kevin A. Brown; Xin Wang; Xiongxiao Xu; Kai Shu; Zhiling Lan; Robert B. Ross; Christopher D. Carothers,Short Papers,,pads2023.txt
+37,2023,paper,Machine Learning for Interconnect Network Traffic Forecasting: Investigation and Exploitation,Xiongxiao Xu; Xin Wang; Elkin Cruz-Camacho; Christopher D. Carothers; Kevin A. Brown; Robert B. Ross; Zhiling Lan; Kai Shu,Short Papers,,pads2023.txt
+37,2023,paper,HELICSAuto: Automating the Development of Cyber-Physical Co-Simulation Framework for Smart Grids,Sayeb Mohammad Tadvin; Dong Jin; Hui Lin,Short Papers,,pads2023.txt
+37,2023,paper,Learning to Calibrate Hybrid Hyperparameters: a Study on Traffic Simulation,Wanpeng Xu; Hua Wei,Short Papers,,pads2023.txt
+37,2023,session,Reproducibility Reports,,,,pads2023.txt
+37,2023,paper,"Reproducibility Report for the Paper: ""Hybrid PDES Simulation of HPC Networks Using Zombie Packets""",Wen Jun Tan,Reproducibility Reports,,pads2023.txt
+37,2023,paper,"Reproducibility Report for the Paper: ""Workload Interference Prevention with Intelligent Routing and Flexible Job Placement on Dragonfly""",Till Köster,Reproducibility Reports,,pads2023.txt
+37,2023,paper,"Reproducibility Report for the Paper: ""Hybrid Speculative Synchronisation for Parallel Discrete Event Simulation""",Elsa Gonsiorowski,Reproducibility Reports,,pads2023.txt
+37,2023,paper,"RCR Report of ""Zero Lookahead? Zero Problem. The Window Racer Algorithm""",Romolo Marotta,Reproducibility Reports,,pads2023.txt
+38,2024,session,Keynote 1,Margaret Loper,,,pads2024.txt
+38,2024,keynote,Powering Progress in Leadership Computing in the Era of Generative AI and Energy Constraints,Georgia D. Tourassi,Keynote 1,,pads2024.txt
+38,2024,session,Predictive Modeling and Simulation,Adelinde M. Uhrmacher,,,pads2024.txt
+38,2024,journal,A Toolset for Predicting Performance of Legacy Real-Time Software Based on the RAST Approach,Juri Tomak; Sergei Gorlatch,Predictive Modeling and Simulation,,pads2024.txt
+38,2024,paper,DRackSim: Simulating CXL-enabled Large-Scale Disaggregated Memory Systems,Amit Puri; Kartheek Bellamkonda; Kailash Narreddy; John Jose; Venkatesh Tamarapalli; Vijaykrishnan Narayanan,Predictive Modeling and Simulation,,pads2024.txt
+38,2024,journal,Parallel Simulation of Quantum Networks with Distributed Quantum State Management,Xiaoliang Wu; Alexander Kolar; Joaquin Chung; Dong Jin; Martin Suchara; Rajkumar Kettimuthu,Predictive Modeling and Simulation,,pads2024.txt
+38,2024,session,Applications of Advanced Discrete Simulation Methods,Srikanth B. Yoginath,,,pads2024.txt
+38,2024,paper,AsaPy: A Python Library for Aerospace Simulation Analysis,Joao P. A. Dantas; Samara R. Silva; Vitor Conrado Faria Gomes; Andre N. Costa; Adrisson R. Samersla; Diego Geraldo; Marcos R. O. A. Máximo; Takashi Yoneyama,Applications of Advanced Discrete Simulation Methods,,pads2024.txt
+38,2024,paper,Contested Communication in C2 Multi-agent Simulations,Huey Pretila; Benjamin Campbell; Claudia Szabo,Applications of Advanced Discrete Simulation Methods,,pads2024.txt
+38,2024,paper,Modeling Central Bank Digital Currency over Payment Channels: A Parallel ROSS-based Approach,Giuseppe Galano; Sara Giammusso; Matteo Nardelli,Applications of Advanced Discrete Simulation Methods,,pads2024.txt
+38,2024,session,Test of Time Awards,Alessandro Pellegrini,,,pads2024.txt
+38,2024,invited,Test of Time Award: A component-based simulation layer for JAMES (PADS 2004),Jan Himmelspach; Adelinde M. Uhrmacher,Test of Time Awards,,pads2024.txt
+38,2024,invited,Test of Time Award: TimeKeeper: a lightweight virtual time system for Linux (PADS 2014),Jereme Lamps; David M. Nicol; Matthew Caesar,Test of Time Awards,,pads2024.txt
+38,2024,session,Keynote 2,Alessandro Pellegrini,,,pads2024.txt
+38,2024,keynote,Data-driven Simulation Optimization in the Age of Digital Twins,Enlu Zhou,Keynote 2,,pads2024.txt
+38,2024,session,Time Warp,Nael B. Abu-Ghazaleh,,,pads2024.txt
+38,2024,paper,Devastator: A Scalable Parallel Discrete Event Simulation Framework for Modern C++,John Bachan; Jianlan Ye; Xuan Jiang; Tan Nguyen; Mahesh Natarajan; Maximilian H. Bremer; Cy P. Chan,Time Warp,,pads2024.txt
+38,2024,paper,Follow the Leader: Alternating CPU/GPU Computations in PDES,Romolo Marotta; Alessandro Pellegrini; Philipp Andelfinger,Time Warp,,pads2024.txt
+38,2024,paper,Efficient Non-Blocking Event Management for Speculative Parallel Discrete Event Simulation,Andrea Piccione; Alessandro Pellegrini,Time Warp,,pads2024.txt
+38,2024,session,Ph.D. Colloquium,Gong Chen,,,pads2024.txt
+38,2024,poster,Towards A GUI-Based Automated Model Generation Framework,Lekshmi Premkumar,Ph.D. Colloquium,,pads2024.txt
+38,2024,poster,Explainable Artificial Intelligence for Simulation Models,Gayane Grigoryan,Ph.D. Colloquium,,pads2024.txt
+38,2024,poster,Loyal Wingman Assessment: Social Navigation for Human-Autonomous Collaboration in Simulated Air Combat,Joao P. A. Dantas; Marcos R. O. A. Máximo; Takashi Yoneyama,Ph.D. Colloquium,,pads2024.txt
+38,2024,poster,Towards the Optimization of Memory and Data Management in Speculative PDES on Multi-Core Machines,Federica Montesano,Ph.D. Colloquium,,pads2024.txt
+38,2024,poster,Deep Learning Surrogate Models for Network Simulation,Matthew T. Dearing,Ph.D. Colloquium,,pads2024.txt
+38,2024,poster,Federated Digital Twins as an Enabling Technology for Collaborative Decision-Making,Christian Roberto Vergara; Georgios Theodoropoulos; Rami Bahsoon; Wendy Yánez; Nikos Tziritas,Ph.D. Colloquium,,pads2024.txt
+38,2024,poster,Synchronized Power Simulation and Programmable Network Emulation Testbed for SCADA System Security Evaluation,Zheng Hu; Luke Waind; Yanfeng Qu; Dong Jin,Ph.D. Colloquium,,pads2024.txt
+38,2024,poster,Accurate HPC Network Simulations Using Application-Level Approximation,Elkin Cruz-Camacho; Christopher D. Carothers,Ph.D. Colloquium,,pads2024.txt
+38,2024,poster,Development of an open-source library for supply chain modeling and optimization,Tushar Mohanrao Lone,Ph.D. Colloquium,,pads2024.txt
+38,2024,poster,Towards LLM Augmented Discrete Event Simulation of Blockchain Systems,Georgios Diamantopoulos; Georgios Theodoropoulos; Nikos Tziritas; Rami Bahsoon,Ph.D. Colloquium,,pads2024.txt
+38,2024,poster,Comparative Analysis and Evaluation of P4-Based Network Emulation Testing Environments,Luke Waind; Gong Chen; Zheng Hu; Dong Jin,Ph.D. Colloquium,,pads2024.txt
+38,2024,poster,Designing a Time-Driven Simulation Framework for Large-Scale Traffic Networks,Xuan Jiang,Ph.D. Colloquium,,pads2024.txt
+38,2024,session,Learning Approaches in Simulation,Margaret Loper,,,pads2024.txt
+38,2024,paper,Detecting Emergent Behavior in Complex Systems: A Machine Learning Approach,Simranjeet Singh Dahia; Claudia Szabo,Learning Approaches in Simulation,,pads2024.txt
+38,2024,paper,Towards Learning Stochastic Population Models by Gradient Descent,Justin Noah Kreikemeyer; Philipp Andelfinger; Adelinde M. Uhrmacher,Learning Approaches in Simulation,,pads2024.txt
+38,2024,paper,Surrogate Modeling for HPC Application Iteration Times Forecasting with Network Features,Xiongxiao Xu; Kevin A. Brown; Tanwi Mallick; Xin Wang; Elkin Cruz-Camacho; Robert B. Ross; Christopher D. Carothers; Zhiling Lan; Kai Shu,Learning Approaches in Simulation,,pads2024.txt
+38,2024,session,Traffic Simulation,Dong Jin,,,pads2024.txt
+38,2024,paper,Simulating Data Flows of Very Large Scale Intelligent Transportation Systems,Nagacharan Teja Tangirala; Christoph Sommer; Alois C. Knoll,Traffic Simulation,,pads2024.txt
+38,2024,paper,VEhicular Secure Network Open Simulator (VESNOS): A Cyber-security oriented co-simulation platform for connected and automated driving,Ahmed Abdo; Guoyuan Wu; Nael B. Abu-Ghazaleh,Traffic Simulation,,pads2024.txt
+38,2024,paper,Building Verisimilitude in VR With High-Fidelity Local Action Models: A Demonstration Supporting Road-Crossing Experiments,Ryan Kim; Paul M. Torrens,Traffic Simulation,,pads2024.txt
+38,2024,session,Advanced Techniques for Efficient System Evaluation,Philipp Andelfinger,,,pads2024.txt
+38,2024,journal,Adaptive Synchronization and Pacing Control for Visual Interactive Simulation,Zhuoxiao Meng; Mingyue Gao; Margherita Grossi; Anibal Siguenza-Torres; Stefano Bortoli; Christoph Sommer; Alois C. Knoll,Advanced Techniques for Efficient System Evaluation,,pads2024.txt
+38,2024,journal,SpecSims: A Scalable Speculative Tree-based Simulation Cloning Framework for Finite Memory Machines,Srikanth B. Yoginath; Pratishtha Shukla; James J. Nutaro; Sudip K. Seal,Advanced Techniques for Efficient System Evaluation,,pads2024.txt
+38,2024,journal,ENHANCE: Multilevel Heterogeneous Performance-Aware Re-Partitioning Algorithm for Microscopic Vehicle Traffic Simulation,Anibal Siguenza-Torres; Alexander Wieder; Zhuoxiao Meng; Santiago Narvaez Rivas; Mingyue Gao; Margherita Grossi; Xiaorui Du; Stefano Bortoli; Wentong Cai; Alois C. Knoll,Advanced Techniques for Efficient System Evaluation,,pads2024.txt
+38,2024,session,Reproducibility Reports,,,,pads2024.txt
+38,2024,paper,Reproducibility Report for the Paper: Efficient Non-Blocking Event Management for Speculative Parallel Discrete Event Simulation,Lorenzo Rossi; Andrea Vandin,Reproducibility Reports,,pads2024.txt
+38,2024,paper,Reproducibility Report for the Paper: Simulating Data Flows of Very Large Scale Intelligent Transportation Systems,Fabrizio Fornari,Reproducibility Reports,,pads2024.txt
+38,2024,paper,Reproducibility Report for the Paper: Follow the Leader: Alternating CPU/GPU Computations in PDES,Omar Inverso,Reproducibility Reports,,pads2024.txt
+38,2024,paper,Reproducibility Report for the Paper: Modeling Central Bank Digital Currency over Payment Channels: A Parallel ROSS-based Approach,Federica Montesano; Pia Wilsdorf,Reproducibility Reports,,pads2024.txt
+38,2024,paper,Reproducibility Report for the Paper: DRackSim: Simulating CXL-enabled Large-Scale Disaggregated Memory Systems,Michela Quadrini,Reproducibility Reports,,pads2024.txt
+39,2025,session,Keynote,Wentong Cai,,,pads2025.txt
+39,2025,keynote,"Phase transitions in Balinese time, music and irrigation management",John Stephen Lansing; Vibeke Sørensen,Keynote,,pads2025.txt
+39,2025,session,Applications,Matt Koehler,,,pads2025.txt
+39,2025,paper,Autonomic Partition-Aware Malleable Microscopic Traffic Simulation,Anibal Siguenza-Torres; Santiago Narvaez Rivas; Alexander Wieder; Andrea Piccione; Stefano Bortoli; Wentong Cai; Hans-Joachim Bungartz; Alois C. Knoll,Applications,,pads2025.txt
+39,2025,paper,Generative Discrete Event Process Simulation for Hidden Markov Models to Predict Competitor Time-to-Market,Nandakishore Santhi; Stephan J. Eidenbenz; Brian Key; George Tompkins,Applications,,pads2025.txt
+39,2025,paper,A Transformer-Enhanced Stochastic Bounded Confidence Model for Opinion Dynamics,Jiao Luo; Yiping Yao; Yu Xuan Peng; Wenjie Tang,Applications,,pads2025.txt
+39,2025,paper,Agent-based modeling in Economics by Process Algebra,Max Tschaikowski,Applications,,pads2025.txt
+39,2025,paper,A New Discrete Event Simulation of Large-Scale Car Traffic at Microscopic Level,Thi Phuong Kieu; Maâmar El-Amine Hamri; Hassan Haghighi,Applications,,pads2025.txt
+39,2025,session,Modeling Methods I,Adelinde M. Uhrmacher,,,pads2025.txt
+39,2025,paper,DESL: A Literate Programming Language Framework for Interoperable Parallel Discrete Event Simulation,Simone Bauco; Romolo Marotta; Alessandro Pellegrini,Modeling Methods I,,pads2025.txt
+39,2025,paper,Model reduction of infinite rule-based models,Jerome Feret,Modeling Methods I,,pads2025.txt
+39,2025,session,Modeling Methods II,Jerome Feret,,,pads2025.txt
+39,2025,poster,Synopsis: Using (Not-so) Large Language Models to Generate Simulation Models in a Formal DSL: A Study on Reaction Networks,Justin Noah Kreikemeyer; Milosz Jankowski; Pia Wilsdorf; Adelinde M. Uhrmacher,Modeling Methods II,,pads2025.txt
+39,2025,paper,Towards dialectic models for documenting and conducting simulation studies: A vision,Steffen Zschaler; Pia Wilsdorf; Thomas Godfrey; Adelinde M. Uhrmacher,Modeling Methods II,,pads2025.txt
+39,2025,session,Visualization,Drew Hamilton,,,pads2025.txt
+39,2025,poster,Synopsis: Interactive geospatial stories for flood management,Artem Konev; Bernhard Sadransky; Silvana Rauer-Zechmeister; Daniel Cornel; Ingo Schwerdorf; Jürgen Waser; Milena Vuckovic,Visualization,,pads2025.txt
+39,2025,paper,Visualizing Feature Importance of Time Series Data in Discrete-Event Simulations using Shapley Additive Explanations,Samuele Giussani; Rafael Messias Martins; Amílcar Soares; Mauro Caporuscio; Diego Perez-Palacin,Visualization,,pads2025.txt
+39,2025,session,Ph.D. Colloquium Flash Talks,Justin Noah Kreikemeyer,,,pads2025.txt
+39,2025,poster,Looking for Answers: Gaze and Brain Activity as Simulation Outputs,Ryan Kim; Kaishuu Shinozaki-Conefrey; Paul M. Torrens,Ph.D. Colloquium Flash Talks,,pads2025.txt
+39,2025,poster,Performance measures and sim-to-real gap assessment of human-autonomy teaming in obstacle avoidance,Rene Mai; Katherine Sears; Agung Julius; Sandipan Mishra,Ph.D. Colloquium Flash Talks,,pads2025.txt
+39,2025,poster,Towards Heterogeneous-Performance Aware Elastic Microscopic Traffic Simulation,Anibal Siguenza-Torres,Ph.D. Colloquium Flash Talks,,pads2025.txt
+39,2025,poster,Automatic Generation of Simulators for Processors with Accelerators Running in a Virtualized Environment,Swapneel C. Mhatre,Ph.D. Colloquium Flash Talks,,pads2025.txt
+39,2025,session,Test of Time Awards,Jason Liu,,,pads2025.txt
+39,2025,invited,Reflection Test of Time: RINSE: the real-time immersive network simulation environment for network security exercises,David M. Nicol,Test of Time Awards,,pads2025.txt
+39,2025,invited,Test of Time Award: Transparently Mixing Undo Logs and Software Reversibility for State Recovery in Optimistic PDES,Davide Cingolani; Alessandro Pellegrini; Francesco Quaglia,Test of Time Awards,,pads2025.txt
+39,2025,session,Privacy and Risk,David M. Nicol,,,pads2025.txt
+39,2025,paper,"A Theory to Estimate, Bound, and Manage Systemic Cyber-Risk",Ranjan Pal; Konnie Duan; Rohan Xavier Sequeira,Privacy and Risk,,pads2025.txt
+39,2025,poster,Synopsis: Privacy Meets Performance: Enhancing Distributed Simulation-based Federated Multi-agent Learning with Privacy-preserving Surrogate Model✱,Bo Zhang; Wen Jun Tan; Wentong Cai; Allan N. Zhang,Privacy and Risk,,pads2025.txt
+39,2025,paper,Development of a Digital Twin Software for SCADA Focused Anomaly and Intrusion Detection Systems Research,Keith Alan Crabb; Hugh Coleman; Drew Hamilton,Privacy and Risk,,pads2025.txt
+39,2025,session,Simulation Algorithms and Methods I,Philipp Andelfinger,,,pads2025.txt
+39,2025,paper,Out of Order and Causally Correct: Ready-Event Discovery through Data-Dependence Analysis,Erik John Jensen; James Leathrum; Christopher J. Lynch; Katherine Smith; Ross Gore,Simulation Algorithms and Methods I,,pads2025.txt
+39,2025,paper,Improving the Efficiency of Coordinating Timed Events in Distributed Systems,Byeong-Gil Jun; Edward A. Lee; Marten Lohstroh; Hokeun Kim,Simulation Algorithms and Methods I,,pads2025.txt
+39,2025,session,Simulation Algorithms and Methods II,Alessandro Pellegrini,,,pads2025.txt
+39,2025,paper,Directing PDES and Surrogate Models in Loosely Coupled Hybrid Simulations,Kevin A. Brown; Elkin Cruz-Camacho; Kazutomo Yoshii; Xin Wang; Zhiling Lan; Christopher D. Carothers; Robert B. Ross,Simulation Algorithms and Methods II,,pads2025.txt
+39,2025,paper,Slight Stochastic Shifts Suffice: Cross-Trajectory Vectorized Estimation of Simulation Gradients,Philipp Andelfinger; Wentong Cai,Simulation Algorithms and Methods II,,pads2025.txt
+39,2025,session,Simulation of Computer Networks,Dong Jin,,,pads2025.txt
+39,2025,poster,Synopsis: MFNetSim: A Multi-Fidelity Network Simulation Framework for Multi-Traffic Modeling of Dragonfly Systems,Xin Wang; Kevin A. Brown; Robert B. Ross; Christopher D. Carothers; Zhiling Lan,Simulation of Computer Networks,,pads2025.txt
+39,2025,paper,Toward a Steady-State Fluid Model of HPC Networks,Kevin A. Brown; Andres Lopez; Jason Liu,Simulation of Computer Networks,,pads2025.txt
+39,2025,paper,Simulation Framework Architecture for Assessing Dynamic Distributed Network Task Coordination Implementations,Marika Colby; Claudia Szabo,Simulation of Computer Networks,,pads2025.txt
+39,2025,session,Food for Thoughts,Ernest H. Page,,,pads2025.txt
+39,2025,journal,"Context, Composition, Automation, and Communication: The C2AC Roadmap for Modeling and Simulation",Adelinde M. Uhrmacher; Peter I. Frazier; Reiner Hähnle; Franziska Klügl; Fabian Lorig; Bertram Ludäscher; Laura Nenzi; Cristina Ruiz Martin; Bernhard Rumpe; Claudia Szabo; Gabriel A. Wainer; Pia Wilsdorf,Food for Thoughts,,pads2025.txt
+39,2025,talk,Intelligent Modeling and Simulation LifeCycle,Philipp Andelfinger; Alessandro Pellegrini; Christopher D. Carothers; Margaret Loper; Wen Jun Tan; Verena Wolf; Wentong Cai,Food for Thoughts,,pads2025.txt
+39,2025,session,Digital Twins,Srikanth B. Yoginath,,,pads2025.txt
+39,2025,paper,CQSim+: Symbiotic Simulation for Multi-Resource Scheduling in High-Performance Computing,Yash Kurkure; Shambhawi Sharma; Xin Wang; Michael E. Papka; Zhiling Lan,Digital Twins,,pads2025.txt
+39,2025,paper,A Digital Twin of Scalable Quantum Clouds,Waylon Luo; Betis Baheri; Travis S. Humble; Jiapeng Zhao; Tong Zhan; Rajan Maharjan; Qiang Guan,Digital Twins,,pads2025.txt
+39,2025,paper,RBlockSim: Parallel and Distributed Simulation for Blockchain Benchmarking,Adriano Pimpini; Alessandro Pellegrini,Digital Twins,,pads2025.txt
+39,2025,session,Reproducibility Reports,,,,pads2025.txt
+39,2025,paper,"Reproducibility Report for the Paper: ""Out of Order and Causally Correct: Ready-Event Discovery through Data-Dependence Analysis""",Andrea Piccione,Reproducibility Reports,,pads2025.txt
+39,2025,paper,"Reproducibility Report for the Paper: ""A New Discrete Event Simulation of Large-Scale Car Traffic at Microscopic Level""",Bo Zhang,Reproducibility Reports,,pads2025.txt
+39,2025,paper,"Reproducibility Report for the Paper: ""A Digital Twin of Scalable Quantum Clouds""",Martina Baiardi,Reproducibility Reports,,pads2025.txt
+39,2025,paper,"Reproducibility Report for the Paper: ""Improving the Efficiency of Coordinating Timed Events in Distributed Systems""",Federica Montesano,Reproducibility Reports,,pads2025.txt
+39,2025,paper,"Reproducibility Report for the Paper: ""Towards dialectic models for documenting and conducting simulation studies: A vision""",Simone Bauco,Reproducibility Reports,,pads2025.txt
+39,2025,paper,"Reproducibility Report for the Paper: ""RBlockSim: Parallel and Distributed Simulation for Blockchain Benchmarking""",Gong Chen; Xiaoyu Guo,Reproducibility Reports,,pads2025.txt
+39,2025,paper,"Reproducibility Report for the Paper: ""DESL: A Literate Programming Language Framework for Interoperable Parallel Discrete Event Simulation""",Anibal Siguenza-Torres,Reproducibility Reports,,pads2025.txt
+39,2025,paper,"Reproducibility Report for the Paper: ""CQSim+: Symbiotic Simulation for Multi-Resource Scheduling in High-Performance Computing""",Adriano Pimpini,Reproducibility Reports,,pads2025.txt
+40,2026,session,Keynote 1,Nikolas Popper,,,pads2026.txt
+40,2026,keynote,The future of infectious disease modelling and the Lancet Commission on Strengthening the Use of Epidemiological Modelling of Emerging and Pandemic Infectious Diseases,Mark Jit,Keynote 1,,pads2026.txt
+40,2026,session,Modeling Methodology I,Martin Bicher; Joachim Denil,,,pads2026.txt
+40,2026,paper,Bernstein Polynomial Blends for Smooth Rule-Based Flocking,Jeyaprakash Chelladurai; Haklin Kimm,Modeling Methodology I,,pads2026.txt
+40,2026,paper,On the Modelling of Aggregated Behaviour for Simulation: An Event-Based Architecture,Adam Banham; Claudia Szabo; Ryan Beruldsen,Modeling Methodology I,,pads2026.txt
+40,2026,session,Modeling Methodology II,Martin Bicher; Joachim Denil,,,pads2026.txt
+40,2026,paper,A Comparative Analysis of Internal Migration Models: Traditional Gravity versus Constrained Machine Learning Approaches,Alexander Jell; Daniele Giannandrea; Nikolas Popper; Martin Bicher,Modeling Methodology II,,pads2026.txt
+40,2026,paper,A Discrete Event Simulation Framework for Short-Term Forecasting of Emergency Department Arrivals and Discharges,Nirmani Amarasinghe; Laura M. Boyle; Adele H. Marshall,Modeling Methodology II,,pads2026.txt
+40,2026,session,Computational Social Sciences & Epidemiology,Tyll Krüger; Kai Nagel,,,pads2026.txt
+40,2026,journal,A Framework for Efficient Individual-Level Longitudinal Outcomes Estimation for Agent-Based Simulations,Soham Das; Varun Ramamohan; Parmeet Singh Chani; Ajeet Joshi,Computational Social Sciences & Epidemiology,,pads2026.txt
+40,2026,paper,Mathematical Modeling Framework for Comparison of Vaccination Strategies for Different Diseases,Martin Bicher; Claire Rippinger; Christoph Urach; Günther Zauner; Melanie Zechmeister; Nikolas Popper,Computational Social Sciences & Epidemiology,,pads2026.txt
+40,2026,session,Cybersecurity & Risk,David M. Nicol; Ranjan Pal; Cynthia Zhang; Karim Khalil,,,pads2026.txt
+40,2026,paper,DDoSimu5G: A Simulator to Model D2D Botnet DDoS Traffic Loads on 5G Components,Karim Khalil; Christian Gehrmann; Sara Ramezanian; Jakob Sternby,Cybersecurity & Risk,,pads2026.txt
+40,2026,paper,Attack Graph driven Discrete Event Simulation for Security Assessment in Power Systems,Davide Savarro; Davide Cerotti; Daniele Codetta Raiteri; Lavinia Egidi; Giuliana Franceschinis; Luigi Portinale; Giovanna Dondossola; Roberta Terruggia,Cybersecurity & Risk,,pads2026.txt
+40,2026,paper,A Strategic Lens for Sharing Threat Intelligence in Networks,Ranjan Pal; Konnie Duan; Cynthia Zhang; Peihan Liu,Cybersecurity & Risk,,pads2026.txt
+40,2026,session,Ph.D. Colloquium,Steffen Strassburger; Justin Noah Kreikemeyer,,,pads2026.txt
+40,2026,poster,Simulating Disruptions in Resource-Constrained Project Scheduling Problems with time-varying Resources,Dominik Brunmeir,Ph.D. Colloquium,,pads2026.txt
+40,2026,poster,Hiding Service Latency: A Deterministic Asynchronous Execution Paradigm for Agent-Based Transport Simulations,Paul Heinrich; Kai Nagel,Ph.D. Colloquium,,pads2026.txt
+40,2026,poster,HPC Congestion Analysis via Programmable Data-Plane Network Emulation,Xiaoyu Guo; Kevin A. Brown; Luke Waind; Dong Jin,Ph.D. Colloquium,,pads2026.txt
+40,2026,poster,Challenges in calibrating simulation models with stylized facts,Jan Niklas Martin; Adelinde M. Uhrmacher,Ph.D. Colloquium,,pads2026.txt
+40,2026,poster,Towards Benchmarking Methods for Learning Chemical Reaction Networks from Time Series Data,Glenn Skrzypczak; Adelinde M. Uhrmacher,Ph.D. Colloquium,,pads2026.txt
+40,2026,poster,An Iterative Calibration and Validation Methodology for Large-Scale Traffic Simulations in SUMO,Juan Alberto Gallardo-Gómez; Fernando Díaz-del-Río; María José Morón-Fernández; Jose-Luis Guisado-Lizar,Ph.D. Colloquium,,pads2026.txt
+40,2026,session,Panels,Ingrid Zechmeister,,,pads2026.txt
+40,2026,panel,The healthcare system under pressure: how data and simulation can help when resources are limited,Nikolas Popper (moderator); Katharina Reich; Tanja Stamm; Michael Müller; Elisabeth Bräutigam,Panels,,pads2026.txt
+40,2026,panel,"Shaping Health Futures with Simulation and AI: A Digital Humanism Perspective, From Epidemiology to Policy",Mark Jit; Tyll Krüger; Adelinde M. Uhrmacher; Peter Knees; Nikolas Popper; Erich Prem,Panels,,pads2026.txt
+40,2026,session,Simulation-based Optimization,Philipp Andelfinger; Wei Xie,,,pads2026.txt
+40,2026,paper,Dimensional Peeking for Low-Variance Gradients in Zeroth-Order Discrete Optimization via Simulation,Philipp Andelfinger; Wentong Cai,Simulation-based Optimization,,pads2026.txt
+40,2026,paper,Optimizing Interventions for Agent-Based Infectious Disease Simulations,Anja Wolpers; Johannes Ponge; Adelinde M. Uhrmacher,Simulation-based Optimization,,pads2026.txt
+40,2026,session,Simulation Algorithms I,Alessandro Pellegrini,,,pads2026.txt
+40,2026,journal,Continuous Fluid Modeling of Credit-Based Flow Control for HPC Interconnection Networks,Andres Lopez; Kevin A. Brown; Jason Liu,Simulation Algorithms I,,pads2026.txt
+40,2026,paper,Event Detection in Hybrid Simulation,Priom Biswas; Thomas Kuhn; Dishant Mahajan; Philipp Zech; Pedram Mirelmi,Simulation Algorithms I,,pads2026.txt
+40,2026,session,Simulation Algorithms II,Alessandro Pellegrini,,,pads2026.txt
+40,2026,paper,Grid Checkpointing in Speculative Simulation,Andrea Mazzucchi; Francesco Quaglia,Simulation Algorithms II,,pads2026.txt
+40,2026,paper,EBA: an Event-Buffer Allocator Specifically Suited for Parallel Discrete Event Simulation,Francesco Quaglia,Simulation Algorithms II,,pads2026.txt
+40,2026,session,Automation in Modeling and Simulation,Natasa Miskov-Zivanov; Pia Wilsdorf,,,pads2026.txt
+40,2026,journal,"Sense, Think, Act, Reflect: Distilling Fast and Interpretable Decision Functions from LLM-Driven Crowds",Yichi Zhang; Philipp Andelfinger; Wen Jun Tan; Wentong Cai,Automation in Modeling and Simulation,,pads2026.txt
+40,2026,paper,On Integrating Resilience and Human Oversight into LLM-Assisted Modeling Workflows for Digital Twins,Lekshmi Premkumar; Neha V. Karanjkar,Automation in Modeling and Simulation,,pads2026.txt
+40,2026,session,Keynote 2,Adelinde M. Uhrmacher,,,pads2026.txt
+40,2026,keynote,Monitoring Spatially Distributed Cyber-Physical Systems,Ezio Bartocci,Keynote 2,,pads2026.txt
+40,2026,session,Test of Time Award,Srikanth B. Yoginath,,,pads2026.txt
+40,2026,invited,Test of Time Award: Automatic Generation of Reversible C++ Code and Its Performance in a Scalable Kinetic Monte-Carlo Application (PADS 2016),Markus Schordan; Tomas Oppelstrup; David R. Jefferson; Peter D. Barnes Jr.; Daniel J. Quinlan,Test of Time Award,,pads2026.txt
+40,2026,session,Digital Twins,Dong Jin; Wes Brewer,,,pads2026.txt
+40,2026,paper,Data-Plane Programmable Network Emulation Testbed with Dynamic Hardware Offloading,Luke Waind; Dong Jin,Digital Twins,,pads2026.txt
+40,2026,paper,Accelerating Work-Building Assignments for Large-Scale Urban Digital Twins Using Regression Models,Bricen Raynold; Dhananjai Madhava Rao,Digital Twins,,pads2026.txt
+40,2026,paper,Frequency-Based Partitioning for Modular Validation of Stochastic Petri Net Digital Twin Models,Ashkan Zare; Sanja Lazarova-Molnar,Digital Twins,,pads2026.txt
+40,2026,session,Reproducibility Reports,,,,pads2026.txt
+40,2026,paper,"Reproducibility Report for the Paper: ""EBA: an Event-Buffer Allocator Specifically Suited for Parallel Discrete Event Simulation""",Luca Pepè Sciarria,Reproducibility Reports,,pads2026.txt
+40,2026,paper,"RCR Report for the Paper: ""On the Modelling of Aggregated Behaviour for Simulation: An Event-Based Architecture""",Justin Noah Kreikemeyer,Reproducibility Reports,,pads2026.txt
+40,2026,paper,"Reproducibility Report for the Paper: ""Grid Checkpointing in Speculative Simulation'",Luca Pepè Sciarria,Reproducibility Reports,,pads2026.txt
+40,2026,paper,"Reproducibility Report for the Paper: ""Optimizing Interventions for Agent-Based Infectious Disease Simulations""",Federica Montesano,Reproducibility Reports,,pads2026.txt
+40,2026,paper,Reproducibility Report: Attack Graph driven Discrete Event Simulation for Security Assessment in Power Systems,Matteo Ciccaglione,Reproducibility Reports,,pads2026.txt
+40,2026,paper,"Reproducibility Report for the Paper: ""Dimensional Peeking for Low-Variance Gradients in Zeroth-Order Discrete Optimization via Simulation""",Matteo Federico,Reproducibility Reports,,pads2026.txt
+40,2026,paper,"Reproducibility Report for the Paper: ""On Integrating Resilience and Human Oversight into LLM-Assisted Modeling Workflows for Digital Twins""",Matteo Federico,Reproducibility Reports,,pads2026.txt
+40,2026,paper,"Reproducibility Report for the Paper: ""Modeling and Simulation of Internal Migration using Machine Learning Regression and the Gravity Model of Migration""",Yichi Zhang,Reproducibility Reports,,pads2026.txt
+40,2026,paper,"Reproducibility Report for the Paper: ""DDoSimu5G: A Simulator to Model D2D Botnet DDoS Traffic Loads on 5G Components""",Simone Bauco,Reproducibility Reports,,pads2026.txt
+40,2026,paper,"Reproducibility Report for the Paper: ""Mathematical Modeling Framework for Comparison of Vaccination Strategies for Different Diseases""",Ameya Shrikant,Reproducibility Reports,,pads2026.txt

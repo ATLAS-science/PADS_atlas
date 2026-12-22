@@ -1,0 +1,29 @@
+# Settings of this atlas. The tools and the web page are the same in every conference atlas;
+# only this file and the data differ. See CONFERENCE-ATLAS.md for the shared format.
+id: pads                      # short id, lower case; ids of papers start with it ("pads2025:004")
+short: "PADS"
+name: ACM SIGSIM Conference on Principles of Advanced Discrete Simulation
+edition_word: conference      # "workshop" or "symposium" or "conference"
+repo: https://github.com/ATLAS-science/PADS_atlas
+site: https://atlas-science.github.io/PADS_atlas/
+intro: >-
+  Every circle is a person who took part in PADS, the ACM SIGSIM Conference on Principles of Advanced Discrete Simulation.
+  "Discrete simulation" means playing out a real process in a computer event by event: a car reaches a crossing,
+  a message arrives, a patient enters a hospital. When there are too many events for one computer, many computers
+  share the work and must agree on the order of the events; PADS began with this question.
+  The first meeting was the conference Distributed Simulation of 1985. From 1988 to 2012 PADS was the Workshop on
+  Parallel and Distributed Simulation (later: on Principles of Advanced and Distributed Simulation). In 2013 it became
+  a conference and kept its short name; it is one series of 40 meetings.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  Circles that touch nothing are people who wrote alone at PADS, or who chaired a session or gave a talk there.
+  The papers and their authors come from dblp, the computer science bibliography, which gives every
+  author an id of their own, so two people with the same name stay two circles.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 1985 and 1988-1992; the sessions and chairs of 1993-1997, 1999, 2003-2005 and
+  2007-2011; the chairs of 2000-2002, 2006, 2012 and 2018.
+talks_note: >-
+  Posters, journal papers presented at the conference, keynotes, invited talks, tutorials, panels and session chairs
+  are shown with a label and counted apart from the papers; choose what to see in the list “Show”.

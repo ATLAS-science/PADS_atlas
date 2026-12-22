@@ -1,0 +1,22 @@
+{
+ "year": 2010,
+ "source": "https://doi.org/10.1109/PADS.2010.5471649",
+ "read": "2026-12-22",
+ "note": "only the second keynote speaker is known (from Crossref); the sessions are not found yet",
+ "sessions": [
+  {
+   "title": "Keynote II",
+   "chairs": [],
+   "items": [
+    {
+     "kind": "keynote",
+     "title": "Keynote II",
+     "authors": [
+      "James Lara"
+     ]
+    }
+   ]
+  }
+ ],
+ "dblp": {}
+}
